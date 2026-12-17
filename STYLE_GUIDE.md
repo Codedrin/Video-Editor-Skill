@@ -182,7 +182,7 @@ Dadagdagan pa ito kapag may bagong sample.
 1. I-crop o i-scale papuntang 1080×1920 (9:16).
 2. Auto-transcribe (Whisper) para makuha ang timing ng bawat salita.
 3. Word-by-word captions na may puti, berde o pula ayon sa keyword.
-4. Watermark.
+4. Watermark na `@DAILYIDOLS` (galing sa `config.json`).
 5. Color grade (contrast, saturation, sharpen).
 6. Transitions (flash, blur zoom) na may SFX mula sa `sounds/sfx/`.
 7. Background music mula sa `sounds/music/`, mahina sa ilalim ng boses (ducking), at compression para pantay ang lakas.

@@ -1,0 +1,15 @@
+{
+  "channel_name": "dailyidols",
+  "watermark": "@DAILYIDOLS",
+  "watermark_position": "bottom-center",
+  "output_resolution": [1080, 1920],
+  "output_fps": 30,
+  "caption_colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  }
+}

@@ -1,6 +1,8 @@
 # Drin Video Editor
 
-Video editor para sa YouTube Shorts, na susunod sa isang reference style.
+Video editor para sa YouTube Shorts ng **dailyidols** (watermark: `@DAILYIDOLS`), na susunod sa Deagzz Shorts na style.
+
+Ang mga setting (watermark, kulay ng caption, resolution) ay nasa `config.json`.
 
 ## Mga folder
 
