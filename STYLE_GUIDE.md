@@ -105,6 +105,63 @@ Dadagdagan pa ito kapag may bagong sample.
 - **Malakas pa rin at pantay ang audio** (mga -11 dB RMS), may tuloy-tuloy na background music.
 - Mas mahaba (51s) pero may **emotional arc** kaya tinatapos pa rin ng tao.
 
+## Reference #3: `Speed_Finally_Fought_Back_359M.mp4` ⭐ PINAKA-VIRAL (359M views)
+
+- Haba: **56.9 segundo**, 720×960, 30 fps
+- Pamagat: "iShowSpeed Finally Fought Back in 2026"
+- Kuwento: **underdog o revenge arc na tatlong taon.** 2024: binugbog siya. 2025: binugbog ulit. 2026: lumaban na siya at nanalo.
+- **Compilation ng mga clip mula sa ibang tao** (WWE broadcast, phone footage), hindi sariling kuha.
+
+### Istruktura
+
+| Oras | Kabanata | Edit |
+|---|---|---|
+| 0–1.4 | Title card: "ISHOWSPEED IN WWE **(2024)**" + WWE logo | Dilaw na title, logo sa ilalim. Kilala agad kung ano ang video. |
+| 1.5 | Pulang flash | |
+| 2.7–4.8 | Tinamaan siya habang nakasuot ng Prime bottle costume | **Pulang glow o outline sa katawan** ng tinamaan |
+| 5–7 | "\*BARK\*" | Dilaw na sound-effect caption |
+| 7.2–10.2 | "RKO ON THE TABLE!" / "THE DOG IS DEAD" | Dilaw, tapos **pula** para sa malalang sandali |
+| 10.3–11.4 | "\*AFTER GETTING RKO\*" | Larawan niyang naka-neck brace + **arrow** na nakaturo sa kanya. Ito ang comedy beat. |
+| 11.5 | Puting flash | |
+| 11.8–13.4 | "ISHOWSPEED IN WWE **(2025)**" | Parehong title card format |
+| 13.5–15 | Entrance | **Mabilis na color flicker** (asul, pula, pink) |
+| 15–17 | "\*WAIT FOR IT\*" | Pulang caption = may paparating. Build-up ito. |
+| 17–20.5 | Tinamaan ulit: "OH MY GOD!" | Motion blur, punch-in zoom |
+| 20.7–25.5 | "\*INSTANT REPLAY\*" | Top-down replay + **pulang glow sa katawan** + slow-motion |
+| 25.7–26.8 | "\*AFTER GETTING SPEARED\*" | Naka-saklay at neck brace + arrow. Parehong comedy beat. |
+| 27 | Orange flash | |
+| 27.3–28.8 | "ISHOWSPEED IN WWE **(2026)**" | Pangatlong title card. Ngayon, payback na. |
+| 29–30.5 | **Name tags**: "LA KNIGHT", "ISHOWSPEED" | Parang sports broadcast, may maliit na arrow |
+| 30.7–35 | Backflip: "\*PERFECT BACKFLIP\*" | **Berdeng flash**, berdeng caption. Berde = panalo siya. |
+| 36–39.3 | Atake + sigaw | Pulang flash, **cinematic letterbox bars** sa 39.25 |
+| 39.5 | B&W flash | |
+| 42–45 | "\*SPINS AROUND\*" / "\*UNO REVERSED\*" | Dilaw at berde, meme-style na caption |
+| 46–47.5 | "\*FINISHER INCOMING\*" | B&W flash papasok, pulang caption. Build-up ulit. |
+| 49–50.3 | "SUUUUUUIII!!!" | Berdeng caption, color flash |
+| 50.5–54.3 | Talon mula sa taas papunta sa mesa | Mabagal na wide shot para ramdam ang taas. Ito ang climax. |
+| 54.5–56.9 | Ending: 😭 + "\*BRO'S UNSTOPPABLE NOW\*" | Blur, darken, emoji, pulang caption, fade. Pareho ang formula. |
+
+### Bakit 359M views ito
+
+1. **Underdog at comeback na kuwento.** Ito ang pinakamalakas na emosyon sa storytelling. Dalawang beses siyang natalo bago nanalo, kaya sobrang satisfying ang payoff.
+2. **Malinaw na istruktura gamit ang title cards (2024 → 2025 → 2026).** Kahit hindi mo kilala si Speed o ang WWE, gets mo agad ang kuwento.
+3. **Dalawang malaking fandom ang nagsama:** iShowSpeed at WWE. Doble ang audience.
+4. **Pattern na inulit, tapos binaligtad:** "after getting RKO" → "after getting speared" → tapos *siya* na ang nanakit. Nahuhulaan ng utak ang pattern, kaya sarap nang binaligtad.
+5. **Comedy sa gitna ng action:** ang neck brace at saklay na may arrow. Natatawa ang nanonood, kaya mas sine-share.
+6. **"\*WAIT FOR IT\*" at "\*FINISHER INCOMING\*"** ay nag-uudyok na huwag mag-scroll, kaya mataas ang retention.
+7. **Halos walang dialogue, puro music at caption.** Gumagana sa kahit anong wika at bansa, kaya global ang abot.
+8. **Napakabilis ng cuts sa action** (55 cut sa 57 segundo), may slow-motion replay sa mahahalagang sandali.
+
+### Mga bagong teknik dito
+
+- **Title card na may taon at logo** bilang chapter marker
+- **Glow o outline sa katawan** ng taong tinamaan (pulang silhouette)
+- **Instant replay:** ibang anggulo + slow-motion + highlight
+- **Name tags** na may arrow, parang broadcast
+- **Cinematic letterbox bars** sa pinaka-dramatic na sandali
+- **Mabilis na color flicker** sa entrance
+- **Music-driven:** mas tahimik ang average (mga -17 dB) dahil puro hype music, kaunti lang ang boses
+
 ## Mga laging pareho (ang "Deagzz formula")
 
 1. **Hook sa unang 1–2 segundo:** isang linyang nagpapakilala ng kuwento ("we have something here", "this is the girl from the boat").
