@@ -70,6 +70,56 @@ Dadagdagan pa ito kapag may bagong sample.
 7. **Trending na tao o content.** Reaction o clip ng sikat na creator, may built-in na audience.
 8. **Watermark sa gitna-ibaba.** Mahirap i-crop, kaya brand awareness kahit i-repost.
 
+## Reference #2: `He_Really_Changed_Her_Life.mp4`
+
+- Haba: **50.9 segundo**, 720×960, **60 fps**
+- Kuwento (wholesome): babae mula sa "boat" na natutong mag-Chinese dahil sa streamer → nagkita ulit → "you changed my life" → binigyan siya ng handmade gift → "\*KINDEST STREAMER EVER\*".
+- **Pinagtagpi-tagpi mula sa iba't ibang clip at araw** (bangka, kalye, kotse), na-edit para maging isang tuloy-tuloy na kuwento.
+
+### Timeline (buod)
+
+| Oras | Bahagi | Edit |
+|---|---|---|
+| 0–1.7 | Hook: "Chat, this is the girl from the boat" | Magenta na caption, diretso sa kuwento |
+| 1.75 | Flash → **flashback** sa bangka | Puting flash |
+| 2–6 | "Say *Pikachu*" / "She sound *identical*" | Dilaw na keyword, **Pikachu emoji** na naka-pop + dilaw na color flash sa 3.25 |
+| 6.0 | Bumalik sa present | Puting flash |
+| 6–12.5 | "Oh my god!" / "Now I can speak *Chinese*" / "I learned it because… so I can talk to you directly" | Halo-halong kulay: dilaw, berde, magenta, pula |
+| 12.75 | Bagong eksena (kalye) | **Orange o light-leak** na flash |
+| 13–17.3 | "Can I go with you?" / "Yes!" / "Your Chinese is so good" / "Thank you" | 2 linya ng caption, magkaibang kulay ang bawat linya |
+| 17.5 | Lipat sa kotse | **Black and white na flash** |
+| 18–24 | "I'm so glad to see you again" / "Because you **changed my life**" / \*taking no credit\* | Ang pinaka-emotional na linya ay magenta, at may sarcastic na \*asterisk\* caption |
+| 24 → 33 | Flashback ulit sa bangka: "That's your real voice?" / "Some people don't like this voice" / "You have a nice voice" | B&W flash sa 26.75, **magenta tint flash** sa 29.75 kasabay ng reaksyong "NAH" |
+| 33–36 | Payo: "You just gotta keep doing you in life… don't listen to other people" | B&W flash papasok, pula ang "OTHER PEOPLE" |
+| 36.5–48 | Gift: "I have some gift" / "Merry Christmas" / "You made this?" / "One by one" / "Thank you so much" | **Berdeng tint flash** sa 44.75 sa "Oh my god!" |
+| 48.25 | Climax | **Blur o glitch** transition |
+| 48.5–50.9 | Ending | ❤️ emoji + "\*KINDEST STREAMER EVER\*" na berde, mabagal na zoom, darken at fade |
+
+### Mga bago kumpara sa #1
+
+- **Mas maraming kulay ng caption:** magenta, dilaw, cyan at orange bukod sa berde, pula at puti. Pinapalitan ang kulay depende sa mood ng linya.
+- **2-linya na caption:** magkaibang kulay ang bawat linya (hal. puting "YOU JUST GOTTA KEEP" at dilaw na "DOING YOU IN LIFE").
+- **Color-tinted flash transitions:** puti, dilaw, orange, B&W, magenta, berde. Lumalabas ito sa bawat **lipat ng lugar o panahon** at sa malalaking reaksyon.
+- **B&W flash = flashback o emosyonal na sandali.**
+- **Napakabilis ng cuts:** mga 40 cut sa 51 segundo, kaya halos **1.3 segundo bawat shot**.
+- **Malakas pa rin at pantay ang audio** (mga -11 dB RMS), may tuloy-tuloy na background music.
+- Mas mahaba (51s) pero may **emotional arc** kaya tinatapos pa rin ng tao.
+
+## Mga laging pareho (ang "Deagzz formula")
+
+1. **Hook sa unang 1–2 segundo:** isang linyang nagpapakilala ng kuwento ("we have something here", "this is the girl from the boat").
+2. **Kuwento na may twist o emotional payoff:** hindi random na clip, kundi may simula, gitna at dulo.
+3. **Word-by-word na makapal na captions** na ALL CAPS, nasa gitna, may glow, at kulay ayon sa emosyon.
+4. **Keyword highlighting:** isa o dalawang salita bawat linya ang may ibang kulay o nasa "quotes".
+5. **\*Asterisk captions\*** para sa aksyon, sound effect o sarcasm (\*NOT WORKING\*, \*taking no credit\*, \*KINDEST STREAMER EVER\*).
+6. **Emoji o PNG pop-up** sa mga mahalagang sandali (RC car, Pikachu, 😂, ❤️).
+7. **Flash transitions na may SFX** tuwing may lipat ng eksena, twist, o malaking reaksyon.
+8. **Mabilis na cuts:** 1 hanggang 2 segundo bawat shot, at tinatanggal lahat ng patay na bahagi.
+9. **Color grade:** mataas ang contrast at saturation, matalas.
+10. **Malakas at pantay na audio** na may tuloy-tuloy na background music.
+11. **Ending formula:** blur o glitch transition, darken o vignette, emoji, punchline caption, tapos fade to black.
+12. **Watermark** `@DEAGZZZSHORTS` sa ibabang gitna, buong video.
+
 ## Ang gagawin ng editor (plano)
 
 1. I-crop o i-scale papuntang 1080×1920 (9:16).
