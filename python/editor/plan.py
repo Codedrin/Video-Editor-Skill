@@ -31,6 +31,8 @@ the a an and or but so to of in on at for with is are was were be been am i you 
 it we they me my your his her our their this that these those do does did have has had
 just like um uh oh ah ang ng sa na ay si ni mga ko mo niya ka ako ikaw siya kami tayo
 sila ito iyan iyon po ba pa din rin lang naman
+it's i'm that's what's you're we're they're there's here's he's she's i'll you'll we'll i've you've
+can will would could should what when where who how why then than there here also very really
 """.split())
 
 EMOJI_RULES = [
@@ -78,13 +80,14 @@ SENT_COLOR = {"positive": "green", "negative": "red", "emotional": "magenta", "n
 
 
 # ---------------------------------------------------------------- captions
-def _phrases(words: list[dict], max_words: int = 7, gap: float = 0.45) -> list[list[dict]]:
+def _phrases(words: list[dict], max_words: int = 5, gap: float = 0.3) -> list[list[dict]]:
     out, cur = [], []
     for w in words:
         if cur and (
             len(cur) >= max_words
             or w["start"] - cur[-1]["end"] > gap
-            or re.search(r"[.!?]$", cur[-1]["text"])
+            or re.search(r"[.!?,]$", cur[-1]["text"])
+            or cur[-1].get("eos")
         ):
             out.append(cur)
             cur = []
@@ -94,8 +97,8 @@ def _phrases(words: list[dict], max_words: int = 7, gap: float = 0.45) -> list[l
     return out
 
 
-def _split_lines(phrase: list[dict], max_chars: int = 16) -> list[list[dict]]:
-    if len(phrase) <= 3 and sum(len(w["text"]) + 1 for w in phrase) <= max_chars + 2:
+def _split_lines(phrase: list[dict], max_chars: int = 18) -> list[list[dict]]:
+    if len(phrase) <= 4 and sum(len(w["text"]) + 1 for w in phrase) <= max_chars + 1:
         return [phrase]
     best, best_score = 1, 1e9
     for i in range(1, len(phrase)):
@@ -110,9 +113,15 @@ def _split_lines(phrase: list[dict], max_chars: int = 16) -> list[list[dict]]:
 def _color_line(line: list[dict], sentiment: str) -> list[dict]:
     cleaned = [_clean(w["text"]) for w in line]
     colors = ["white"] * len(line)
-    accent = SENT_COLOR[sentiment]
-    if len(line) <= 2 and sentiment != "neutral":
-        colors = [accent] * len(line)
+    line_sent = _sentiment([w["text"] for w in line])
+    # kulay ng keyword: ayon sa emosyon ng linyang ito; dilaw kung neutral
+    accent = SENT_COLOR[line_sent] if line_sent != "neutral" else SENT_COLOR[sentiment]
+    if line_sent == "neutral" and len(line) > 1:
+        accent = SENT_COLOR["neutral"]
+    if len(line) <= 2 and line_sent != "neutral":
+        colors = [SENT_COLOR[line_sent]] * len(line)
+    elif len(line) == 1:
+        colors = [accent]
     else:
         # keyword: salitang nasa listahan, kung wala ang pinakamahabang hindi stopword
         cand = [i for i, c in enumerate(cleaned) if c in POSITIVE | NEGATIVE | EMOTIONAL]
@@ -123,7 +132,9 @@ def _color_line(line: list[dict], sentiment: str) -> list[dict]:
             )[:1]
         for i in cand[:2]:
             colors[i] = accent
-            # sabay na kulayan ang kasunod na salita kung bahagi ng parirala (hal. "THE REVERSE")
+            # isama ang "THE"/"MY" bago ang keyword (hal. "THE REVERSE", "MY MISSION")
+            if i > 0 and cleaned[i - 1] in {"the", "my", "your", "his", "her", "so", "too", "very"}:
+                colors[i - 1] = accent
     return [
         {"text": w["text"].upper().strip(), "start": w["start"], "end": w["end"], "color": c}
         for w, c in zip(line, colors)

@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import re
+import subprocess
+
+import numpy as np
 from pathlib import Path
 
 from .common import write_json
@@ -12,16 +15,25 @@ def transcribe(video: Path, out: Path, model: str = "small", language: str | Non
 
     print(f"  loading whisper model '{model}' ...")
     m = WhisperModel(model, device="cpu", compute_type="int8")
+    # ffmpeg ang magde-decode ng audio (iwas sa problema ng PyAV version)
+    raw = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(video),
+         "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+        check=True, capture_output=True,
+    ).stdout
+    samples = np.frombuffer(raw, dtype=np.float32)
     segments, info = m.transcribe(
-        str(video), word_timestamps=True, language=language, vad_filter=True,
+        samples, word_timestamps=True, language=language, vad_filter=True,
     )
     print(f"  language: {info.language} ({info.language_probability:.0%})")
     words = []
     for seg in segments:
-        for w in seg.words or []:
-            text = w.word.strip()
-            if text:
-                words.append({"text": text, "start": round(w.start, 3), "end": round(w.end, 3)})
+        seg_words = [w for w in (seg.words or []) if w.word.strip()]
+        for i, w in enumerate(seg_words):
+            item = {"text": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)}
+            if i == len(seg_words) - 1:
+                item["eos"] = True  # dulo ng pangungusap/segment
+            words.append(item)
     write_json(out, words)
     return words
 
