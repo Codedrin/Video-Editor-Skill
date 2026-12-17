@@ -162,6 +162,61 @@ Dadagdagan pa ito kapag may bagong sample.
 - **Mabilis na color flicker** sa entrance
 - **Music-driven:** mas tahimik ang average (mga -17 dB) dahil puro hype music, kaunti lang ang boses
 
+## Reference #4: `He_Even_Got_It_Cleaned.mp4`
+
+- Haba: **60 segundo**, 720×960, 30 fps
+- Pamagat: "He even got it cleaned, mad respect @treverhatch"
+- Kuwento: **mission o quest.** Nawala ang hikaw ni Speed sa tubig habang nagbo-boxing. May ibang creator na naghanap nito, nabigo, bumalik na may mas magandang gamit, nahanap ito, pinalinis, lumipad papuntang ibang bansa, at ibinigay kay Speed.
+- **Dalawang creator ang pinagsama:** clip ni Speed (ang problema) at vlog ni Trever Hatch (ang solusyon).
+
+### Istruktura
+
+| Oras | Bahagi | Edit |
+|---|---|---|
+| 0–2 | Boxing sa ibabaw ng tubig | **Video-game HP hearts** (❤️❤️❤️) sa ulo ng kalaban, nababawasan kapag tinatamaan. May name tag na "ISHOWSPEED". |
+| 1.0 | Tinamaan | Pulang flash |
+| 2–4.8 | Nahulog sa tubig | |
+| 5.0–6.6 | "Your **earring's** gone?" | Pulang flash → **B&W**. Malungkot na sandali. |
+| 6.7–10 | "Oh my f—" / "My earrings are gone" / "Damn it's gone bro" | Pula = problema. Na-censor ang mura sa caption. |
+| 10.2–12.7 | Ipinakilala ang bagong tao: "This is the spot where **ISHOWSPEED** lost his earring" | Pula ang pangalan |
+| 13–14.8 | "So I made it **my mission to find his earring**" | **Pulang arrow + pulang bilog** sa tubig kung saan nahulog |
+| 15–16.8 | "Before he goes back to the US" | Flashback na clip ni Speed. Ito ang **deadline o stakes**. |
+| 17–19 | "Speed's gonna leave Asia soon" / "So we have to hurry" | B&W papasok. Urgency. |
+| 19–27.5 | "Let's go!" → "\*STARTS SEARCHING\*" → "Just thick mud" → "Just not what we are looking for" | Berde para sa simula, pula para sa problema |
+| 27.7 | Puting glitch flash | |
+| 28–30.5 | "I think we done the best we can" / "We just gotta come back with better equipment" | **Unang pagkabigo**: madilim, gabi na |
+| 31–34.3 | "We got a **metal detector** here" / "\*SEARCHING AGAIN\*" | Cyan na keyword, dilaw na asterisk caption |
+| 34.5 | **Berdeng flash** | |
+| 34.7–36.3 | "**We finally found the earring**" | Berde = panalo |
+| 36.5–39.8 | "There's only one thing left to do" / "\*CLEANING EARRING\*" / "\*ALL CLEANED UP\*" | Close-up ng hikaw, berdeng flash |
+| 40–41.3 | "\*BOOKED A FLIGHT\*" | Dilaw |
+| 41.5–43 | **Animated na mapa**: "\*THAILAND TO CAMBODIA\*" | Eroplanong lumilipad sa mapa, may kulay ang bansa |
+| 43–44 | "\*LANDED IN CAMBODIA\*" | **Bandila ng bansa** sa likod ng caption |
+| 44–46.8 | "\*FINDING ISHOWSPEED\*" / "That's your boy" | |
+| 47–52.3 | "Yo Speed!" / "Yo I have your earring bro" / "I brought your freaking earring from Thailand" / "On God!" / "This is it bro" | Mabilis na palitan ng kulay |
+| 52.5 | **Berdeng light-leak flash** | |
+| 52.7–55.9 | "\*SO HAPPY\*" / "Yo he actually came—" | Berde |
+| 57.2 | Blur transition | |
+| 57.5–60 | Ending: yakap, ❤️ + "\*W HATCH\*" | Pareho ang formula: blur, emoji, berdeng asterisk caption, fade |
+
+### Mga bagong teknik dito
+
+- **Video-game UI**: HP hearts na nababawasan, at name tag sa ulo
+- **Spot marker**: pulang bilog o ellipse sa lupa o tubig + arrow
+- **Animated na mapa** na may eroplano para sa biyahe
+- **Bandila ng bansa** sa likod ng caption
+- **Censor ng mura** sa caption ("OH MY FU-")
+- **Time-skip captions** na naka-asterisk para laktawan ang boring na bahagi (\*BOOKED A FLIGHT\*, \*CLEANING EARRING\*)
+
+### Bakit ito gumagana
+
+1. **Problema sa unang 5 segundo:** nawala ang hikaw. Agad may tanong ang nanonood: mahahanap ba?
+2. **May deadline:** "before he goes back to the US". Dahil dito, may tensyon.
+3. **Nabigo muna bago nagtagumpay.** Gaya ng #3, mas sulit ang panalo kapag may pagkatalo muna.
+4. **Mabait na gawain (wholesome):** tumutulong sa iba, pinalinis pa. Kaya "mad respect" ang pamagat at maraming positibong comment.
+5. **Mabilis ang takbo ng mahabang kuwento:** nilalaktawan ang paghahanap, paglinis at biyahe gamit ang asterisk captions at mapa.
+6. **Dalawang creator ang pinagsama**, kaya dalawang audience ang naaabot.
+
 ## Mga laging pareho (ang "Deagzz formula")
 
 1. **Hook sa unang 1–2 segundo:** isang linyang nagpapakilala ng kuwento ("we have something here", "this is the girl from the boat").
