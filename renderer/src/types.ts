@@ -1,0 +1,81 @@
+// Ang hugis ng edit.json (ginagawa ng python/editor/plan.py)
+
+export type ColorName = "white" | "green" | "red" | "yellow" | "magenta" | "cyan" | string;
+
+export type Word = {
+  text: string;
+  start: number;
+  end: number;
+  color: ColorName;
+  emoji?: string; // hal. "❌" sa dulo ng salita
+  src?: string | null;
+};
+
+export type Caption = {
+  start: number;
+  end: number;
+  y: number; // 0..1 ng taas (center ng unang linya)
+  style: "normal" | "action" | "quote";
+  sentiment?: string;
+  lines: Word[][];
+  size?: number; // multiplier ng font size (default 1)
+};
+
+export type EmojiItem = {
+  emoji: string;
+  src?: string | null;
+  start: number;
+  end: number;
+  x: number;
+  y: number;
+  size: number; // fraction ng LAPAD
+};
+
+export type FlashType = "white" | "red" | "green" | "yellow" | "orange" | "magenta" | "bw" | "blur" | "glitch";
+
+export type Flash = { time: number; type: FlashType; duration: number; zoom?: boolean };
+
+export type Arrow = { start: number; end: number; x: number; y: number; angle: number; size?: number; color?: ColorName };
+
+export type Keyframe = { t: number; x: number; y: number };
+export type Circle = { start: number; end: number; keyframes: Keyframe[]; size?: number; color?: ColorName };
+
+export type Ellipse = { start: number; end: number; x: number; y: number; w: number; h: number; color?: ColorName };
+
+export type NameTag = {
+  start: number;
+  end: number;
+  text: string;
+  x: number;
+  y: number;
+  color?: ColorName;
+  hearts?: number;
+  heartLoss?: number[]; // mga oras kung kailan nababawasan ang puso
+};
+
+export type TitleCard = { start: number; end: number; line1: string; line2?: string; logo?: string };
+
+export type Zoom = { start: number; end: number; scale: number; x?: number; y?: number };
+
+export type Ending = { start: number; text: string; emoji: string; src?: string | null; color: ColorName };
+
+export type EditPlan = {
+  name: string;
+  video: string;
+  width: number;
+  height: number;
+  fps: number;
+  duration: number;
+  watermark: string;
+  colors: Record<string, string>;
+  captions: Caption[];
+  emojis: EmojiItem[];
+  flashes: Flash[];
+  arrows: Arrow[];
+  circles: Circle[];
+  ellipses: Ellipse[];
+  nameTags: NameTag[];
+  titleCards: TitleCard[];
+  zooms: Zoom[];
+  ending: Ending | null;
+};

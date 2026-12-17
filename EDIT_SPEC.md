@@ -4,6 +4,8 @@ Sinukat mula sa mga frame ng 4 na reference gamit ang 10% grid.
 Lahat ng numero ay para sa **1080×1920** (9:16) na output.
 Ang `%` ay porsyento ng taas (Y) o lapad (X) ng screen. Ang Y=0% ay itaas.
 
+> **Paalala sa pag-convert:** 3:4 (720×960) ang mga reference file. Sa 9:16 na output, ang mga **laki** (font, emoji) ay sinusukat batay sa **lapad**, at ang mga Y na posisyon ay kinonvert na parang nakagitna ang 3:4 frame sa 9:16. Halimbawa, ang watermark na 84% sa 3:4 ay nagiging **76%** sa 9:16. Ang aktwal na mga numerong ginagamit ay nasa `renderer/src/components/`: captions 0.088×lapad (~95 px), emoji 0.18×lapad, watermark Y=76%, ending emoji Y=53%, ending text Y=61%.
+
 ## 1. Mga layer (mula ibaba pataas)
 
 1. Video (may color grade)

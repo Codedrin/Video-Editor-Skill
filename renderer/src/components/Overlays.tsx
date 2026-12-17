@@ -1,0 +1,271 @@
+import React from "react";
+import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { FONT, resolveColor, textGlow } from "../style";
+import type { Arrow, Circle, Ellipse, EmojiItem, NameTag, TitleCard } from "../types";
+
+type P = { palette: Record<string, string> };
+
+const usePop = (start: number, end: number) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const visible = t >= start && t < end;
+  const s = spring({ frame: frame - Math.round(start * fps), fps, config: { damping: 9, stiffness: 220, mass: 0.7 } });
+  const out = interpolate(t, [end - 0.12, end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return { visible, s, out, t, frame, fps };
+};
+
+// ------------------------------------------------------------ Emoji / PNG pop-up
+export const EmojiView: React.FC<{ e: EmojiItem }> = ({ e }) => {
+  const { visible, s, out, t } = usePop(e.start, e.end);
+  const { width, height } = useVideoConfig();
+  if (!visible || !e.src) return null;
+  const size = e.size * width;
+  const bob = 1 + 0.03 * Math.sin((t - e.start) * 6);
+  return (
+    <Img
+      src={staticFile(e.src)}
+      style={{
+        position: "absolute",
+        width: size,
+        height: size,
+        left: e.x * width - size / 2,
+        top: e.y * height - size / 2,
+        transform: `scale(${s * bob * out})`,
+        filter: "drop-shadow(0 0 18px rgba(255,255,255,0.35)) drop-shadow(0 8px 14px rgba(0,0,0,0.6))",
+      }}
+    />
+  );
+};
+
+// ------------------------------------------------------------ Arrow
+export const ArrowView: React.FC<{ a: Arrow } & P> = ({ a, palette }) => {
+  const { visible, s, out, t } = usePop(a.start, a.end);
+  const { width, height } = useVideoConfig();
+  if (!visible) return null;
+  const len = (a.size ?? 0.15) * width;
+  const color = resolveColor(a.color ?? "red", palette);
+  const bounce = Math.sin((t - a.start) * 9) * len * 0.06; // gumagalaw papunta sa target
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: a.x * width,
+        top: a.y * height,
+        width: 0,
+        height: 0,
+        transform: `rotate(${a.angle}deg)`,
+      }}
+    >
+      <svg
+        width={len}
+        height={len * 0.55}
+        viewBox="0 0 100 55"
+        style={{
+          position: "absolute",
+          left: -len - bounce,
+          top: -(len * 0.55) / 2,
+          transform: `scale(${s * out})`,
+          transformOrigin: "100% 50%",
+          filter: `drop-shadow(0 0 10px ${color}) drop-shadow(0 6px 8px rgba(0,0,0,0.6))`,
+          overflow: "visible",
+        }}
+      >
+        <path d="M2 20 L62 20 L62 4 L98 27.5 L62 51 L62 35 L2 35 Z" fill={color} stroke="#fff" strokeWidth={4} strokeLinejoin="round" />
+      </svg>
+    </div>
+  );
+};
+
+// ------------------------------------------------------------ Tracking circle
+const interpKey = (k: Circle["keyframes"], t: number) => {
+  if (k.length === 1) return k[0];
+  const ts = k.map((p) => p.t);
+  return {
+    t,
+    x: interpolate(t, ts, k.map((p) => p.x), { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+    y: interpolate(t, ts, k.map((p) => p.y), { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  };
+};
+
+export const CircleView: React.FC<{ c: Circle } & P> = ({ c, palette }) => {
+  const { visible, s, out, t } = usePop(c.start, c.end);
+  const { width, height } = useVideoConfig();
+  if (!visible) return null;
+  const d = (c.size ?? 0.25) * width;
+  const p = interpKey(c.keyframes, t);
+  const color = resolveColor(c.color ?? "green", palette);
+  const stroke = width * 0.012;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: p.x * width - d / 2,
+        top: p.y * height - d / 2,
+        width: d,
+        height: d,
+        borderRadius: "50%",
+        border: `${stroke}px solid ${color}`,
+        boxShadow: `0 0 ${stroke * 2}px ${color}, inset 0 0 ${stroke * 2}px ${color}, 0 0 0 ${stroke * 0.35}px rgba(0,0,0,0.6)`,
+        transform: `scale(${interpolate(s, [0, 1], [1.6, 1]) * out})`,
+        opacity: Math.min(1, s * 2) * out,
+      }}
+    />
+  );
+};
+
+// ------------------------------------------------------------ Spot ellipse (sa sahig/tubig)
+export const EllipseView: React.FC<{ e: Ellipse } & P> = ({ e, palette }) => {
+  const { visible, s, out } = usePop(e.start, e.end);
+  const { width, height } = useVideoConfig();
+  if (!visible) return null;
+  const color = resolveColor(e.color ?? "red", palette);
+  const w = e.w * width;
+  const h = e.h * height;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: e.x * width - w / 2,
+        top: e.y * height - h / 2,
+        width: w,
+        height: h,
+        borderRadius: "50%",
+        background: color,
+        opacity: 0.85 * out,
+        boxShadow: `0 0 40px ${color}`,
+        transform: `scale(${s})`,
+      }}
+    />
+  );
+};
+
+// ------------------------------------------------------------ Name tag + HP hearts
+export const NameTagView: React.FC<{ n: NameTag } & P> = ({ n, palette }) => {
+  const { visible, s, out, t } = usePop(n.start, n.end);
+  const { width, height } = useVideoConfig();
+  if (!visible) return null;
+  const color = resolveColor(n.color ?? "cyan", palette);
+  const px = 0.062 * width;
+  const lost = (n.heartLoss ?? []).filter((x) => t >= x).length;
+  const hearts = n.hearts ?? 0;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: n.x * width,
+        top: n.y * height,
+        transform: `translate(-50%, -100%) scale(${s * out})`,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        fontFamily: FONT,
+        fontWeight: 900,
+        fontSize: px,
+        color,
+        textShadow: textGlow(color, px, true),
+        whiteSpace: "nowrap",
+      }}
+    >
+      {hearts > 0 ? (
+        <div style={{ display: "flex", gap: px * 0.12, marginBottom: px * 0.25 }}>
+          {Array.from({ length: hearts }, (_, i) => (
+            <svg key={i} width={px * 1.1} height={px} viewBox="0 0 24 22" style={{ filter: "drop-shadow(0 0 6px rgba(255,0,0,0.8))" }}>
+              <path d="M12 21 L2.5 11.5 A5.5 5.5 0 0 1 12 4 A5.5 5.5 0 0 1 21.5 11.5 Z" fill={i < hearts - lost ? "#FF1E3C" : "#222"} stroke="#000" strokeWidth={1.5} />
+            </svg>
+          ))}
+        </div>
+      ) : null}
+      <div>{n.text.toUpperCase()}</div>
+      <div style={{ width: 0, height: 0, borderLeft: `${px * 0.4}px solid transparent`, borderRight: `${px * 0.4}px solid transparent`, borderTop: `${px * 0.5}px solid ${color}`, marginTop: px * 0.15, filter: `drop-shadow(0 0 6px ${color})` }} />
+    </div>
+  );
+};
+
+// ------------------------------------------------------------ Title card (hal. "ISHOWSPEED IN WWE (2024)")
+export const TitleCardView: React.FC<{ c: TitleCard } & P> = ({ c, palette }) => {
+  const { visible, s, out } = usePop(c.start, c.end);
+  const { width, height } = useVideoConfig();
+  if (!visible) return null;
+  const px = 0.07 * width;
+  const y1 = resolveColor("yellow", palette);
+  const r = resolveColor("red", palette);
+  return (
+    <AbsoluteFill style={{ opacity: out }}>
+      <div style={{ position: "absolute", top: 0.475 * height, left: 0, right: 0, textAlign: "center", transform: `translateY(-50%) scale(${s})`, fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: px, color: y1, textShadow: textGlow(y1, px, true), letterSpacing: "0.03em" }}>
+        {c.line1.toUpperCase()}
+      </div>
+      {c.line2 ? (
+        <div style={{ position: "absolute", top: 0.475 * height + px * 1.15, left: 0, right: 0, textAlign: "center", transform: `translateY(-50%) scale(${s})`, fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: px, color: r, textShadow: textGlow(r, px, true) }}>
+          {c.line2}
+        </div>
+      ) : null}
+      {c.logo ? (
+        <Img src={staticFile(c.logo)} style={{ position: "absolute", width: 0.18 * width, left: 0.41 * width, top: 0.475 * height + px * 2.1, transform: `scale(${s})`, filter: "drop-shadow(0 0 12px rgba(0,0,0,0.7))" }} />
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------ Watermark
+export const Watermark: React.FC<{ text: string }> = ({ text }) => {
+  const { width, height } = useVideoConfig();
+  if (!text) return null;
+  const px = 0.036 * width;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 0.76 * height, // = 84% ng 3:4 frame ni Deagzz, ligtas sa YouTube UI
+        left: 0,
+        right: 0,
+        textAlign: "center",
+        transform: "translateY(-50%)",
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: px,
+        letterSpacing: "0.02em",
+        color: "rgba(255,255,255,0.92)",
+        textShadow: "0 2px 4px rgba(0,0,0,0.85), 0 0 2px #000",
+      }}
+    >
+      {text}
+    </div>
+  );
+};
+
+// ------------------------------------------------------------ Ending (emoji + punchline + fade)
+export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string } } & P> = ({ e, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height, durationInFrames } = useVideoConfig();
+  const t = frame / fps;
+  if (t < e.start) return null;
+  const s = spring({ frame: frame - Math.round((e.start + 0.15) * fps), fps, config: { damping: 9, stiffness: 200 } });
+  const color = resolveColor(e.color, palette);
+  const px = 0.075 * width;
+  const size = 0.18 * width;
+  const bob = 1 + 0.03 * Math.sin((t - e.start) * 5);
+  const fade = interpolate(frame, [durationInFrames - Math.round(0.5 * fps), durationInFrames - 1], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.in(Easing.quad),
+  });
+  // letter-by-letter na paglabas ng punchline
+  const shown = Math.floor(interpolate(t, [e.start + 0.2, e.start + 0.7], [0, e.text.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  return (
+    <AbsoluteFill>
+      {e.src ? (
+        <Img
+          src={staticFile(e.src)}
+          style={{ position: "absolute", width: size, height: size, left: width / 2 - size / 2, top: 0.53 * height - size / 2, transform: `scale(${s * bob})`, filter: "drop-shadow(0 0 22px rgba(255,255,255,0.45)) drop-shadow(0 8px 14px rgba(0,0,0,0.6))" }}
+        />
+      ) : null}
+      {e.text ? (
+        <div style={{ position: "absolute", top: 0.61 * height, left: 0, right: 0, textAlign: "center", transform: "translateY(-50%)", fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: Math.min(px, (0.9 * width) / (e.text.length * 0.78)), letterSpacing: "0.03em", color, textShadow: textGlow(color, px, true), whiteSpace: "nowrap" }}>
+          {e.text.slice(0, shown)}
+        </div>
+      ) : null}
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,6 @@
+node_modules/
+renderer/public/work/
+renderer/public/emoji/
+__pycache__/
+*.pyc
+.venv/

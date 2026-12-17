@@ -1,8 +1,12 @@
 # Drin Video Editor
 
-Video editor para sa YouTube Shorts ng **dailyidols** (watermark: `@DAILYIDOLS`), na susunod sa Deagzz Shorts na style.
+Video editor para sa YouTube Shorts ng **dailyidols** (watermark: `@DAILYIDOLS`), na sumusunod sa style ng Deagzz Shorts.
 
-Ang mga setting (watermark, kulay ng caption, resolution) ay nasa `config.json`.
+- **Python**: paghahanda ng video, transcription (word timing), pagpaplano ng edit, audio mix
+- **Node.js (Remotion)**: animated na captions, emoji, arrows, circles, flashes, ending
+
+Ang mga setting (watermark, kulay ng caption, resolution, color grade) ay nasa `config.json`.
+Ang style at eksaktong sukat ay nasa `STYLE_GUIDE.md` at `EDIT_SPEC.md`.
 
 ## Mga folder
 
@@ -10,8 +14,119 @@ Ang mga setting (watermark, kulay ng caption, resolution) ay nasa `config.json`.
 |---|---|
 | `raw-videos/` | Mga raw na video na ie-edit |
 | `results/` | Ang mga final na edited video |
-| `sounds/music/` | Background music |
-| `sounds/sfx/` | Sound effects (whoosh, pop, ding, atbp.) |
-| `references/` | Sample na video ng style na gagayahin |
+| `sounds/music/` | Background music (ang unang file ang default) |
+| `sounds/sfx/` | Sound effects. **Mahalaga ang pangalan ng file**, tingnan sa ibaba. |
+| `references/` | Mga sample video ng style na ginagaya |
+| `python/` | Python pipeline (`edit.py`) |
+| `renderer/` | Node.js / Remotion renderer |
 
-> Paalala: may 100 MB limit kada file ang GitHub. Kapag mas malaki ang video, gumamit ng Git LFS o i-compress muna.
+> May 100 MB limit kada file ang GitHub. Kapag mas malaki ang video, i-compress muna o gumamit ng Git LFS.
+
+## Pangalan ng SFX files
+
+Awtomatikong pinipili ang SFX ayon sa salita sa pangalan ng file:
+
+| Kapag may ganitong salita sa filename | Ginagamit sa |
+|---|---|
+| `whoosh`, `swoosh`, `swish`, `transition` | Mga transition |
+| `flash`, `camera`, `shutter` | Puting flash |
+| `impact`, `boom`, `hit`, `punch`, `bass` | Pulang flash, gulat |
+| `pop`, `bubble`, `click`, `ding` | Paglabas ng emoji |
+| `riser`, `rise`, `build` | Build-up |
+| `glitch`, `static` | Glitch transition |
+
+Halimbawa: `sounds/sfx/whoosh_1.mp3`, `sounds/sfx/impact_bass.wav`, `sounds/sfx/pop.mp3`
+
+## Setup (isang beses lang)
+
+Kailangan: Python 3.10+, Node.js 18+, ffmpeg
+
+```bash
+pip install -r python/requirements.txt
+cd renderer && npm install && cd ..
+```
+
+Sa unang takbo, ida-download ng whisper ang speech model mula sa huggingface.co (mga 500 MB para sa `small`).
+
+## Paggamit
+
+```bash
+# Buong proseso: raw video -> results/my_video.mp4
+python python/edit.py all raw-videos/my_video.mp4 --name my_video \
+    --ending "KINDEST STREAMER EVER" --ending-emoji "❤️"
+
+# Ilang clip na pagdudugtungin (para sa kuwento o compilation)
+python python/edit.py all raw-videos/part1.mp4 raw-videos/part2.mp4 --name story
+
+# Landscape na video: ipakita ang buong frame na may malabong background
+python python/edit.py all raw-videos/wide.mp4 --name wide --fit blur
+
+# Bahagi lang ng video (segundo 10 hanggang 45)
+python python/edit.py all raw-videos/long.mp4 --name clip --start 10 --end 45
+```
+
+Iba pang option: `--language tl` o `en`, `--model medium` (mas tumpak, mas mabagal), `--music sounds/music/x.mp3`,
+`--ending-color red`, `--srt subs.srt` (sariling subtitles imbes na whisper), `--plan-only`.
+
+## Detalyadong edit (mano-mano)
+
+1. Gumawa ng plano nang hindi pa nire-render:
+   ```bash
+   python python/edit.py all raw-videos/my_video.mp4 --name my_video --plan-only
+   ```
+2. Buksan ang `renderer/public/work/my_video/edit.json` at baguhin o dagdagan. Ang `x`/`y` ay fraction ng screen (0 = kaliwa/itaas, 1 = kanan/ibaba), at ang oras ay nasa segundo.
+3. I-render:
+   ```bash
+   python python/edit.py render --name my_video
+   ```
+4. Para makita habang ine-edit: `cd renderer && npm run studio`
+
+### Mga puwedeng ilagay sa `edit.json`
+
+```jsonc
+// Caption: ilipat (y), palitan ang kulay ng salita, gawing *action* (italic)
+{"start": 5.5, "end": 7.2, "y": 0.5, "style": "action",
+ "lines": [[{"text": "*NOT", "start": 5.5, "end": 5.8, "color": "red"},
+            {"text": "WORKING*", "start": 5.8, "end": 6.2, "color": "red"}]]}
+
+// ❌/✅ sa dulo ng salita
+{"text": "CAR", "start": 17.0, "end": 17.2, "color": "red", "emoji": "❌"}
+
+// Emoji o pop-up (size = fraction ng lapad)
+"emojis":   [{"emoji": "😂", "start": 17.0, "end": 19.0, "x": 0.5, "y": 0.42, "size": 0.18}]
+
+// Pulang arrow (x,y = dulo ng arrow; angle = direksyon sa degrees, 90 = pababa)
+"arrows":   [{"start": 5.5, "end": 7.2, "x": 0.6, "y": 0.62, "angle": 45}]
+
+// Berdeng bilog na sumusunod sa bagay
+"circles":  [{"start": 9.2, "end": 10.5, "keyframes": [{"t": 9.2, "x": 0.45, "y": 0.8}, {"t": 10.5, "x": 0.6, "y": 0.6}]}]
+
+// Pulang spot sa sahig o tubig
+"ellipses": [{"start": 13, "end": 15, "x": 0.5, "y": 0.8, "w": 0.7, "h": 0.06}]
+
+// Name tag sa ulo, may HP hearts na nababawasan
+"nameTags": [{"start": 0, "end": 2, "text": "ISHOWSPEED", "x": 0.3, "y": 0.24, "color": "red", "hearts": 4, "heartLoss": [1.0]}]
+
+// Title card / kabanata
+"titleCards": [{"start": 0, "end": 1.5, "line1": "SPEED IN MANILA", "line2": "(2026)"}]
+
+// Flash transition: white, red, green, yellow, orange, magenta, bw, blur, glitch
+"flashes":  [{"time": 7.3, "type": "bw", "duration": 0.4, "zoom": true}]
+
+// Punch-in zoom
+"zooms":    [{"start": 12.0, "end": 13.5, "scale": 1.2, "x": 0.5, "y": 0.4}]
+
+// SFX sa tiyak na oras
+"sfx":      [{"time": 7.25, "file": "sounds/sfx/whoosh_1.mp3", "volume": 0.8}]
+```
+
+Mga kulay: `white`, `green`, `red`, `yellow`, `magenta`, `cyan`, `orange` (o anumang `#hex`).
+
+## Emoji
+
+3D emoji mula sa [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT license), awtomatikong dina-download.
+Nasa `python/editor/emoji.py` ang listahan. Magdagdag doon kung may kulang.
+
+## Lisensya ng Remotion
+
+Libre ang Remotion para sa mga indibidwal at kumpanyang may 3 empleyado o mas kaunti. Tingnan ang remotion.dev/license.
