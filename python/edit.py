@@ -89,7 +89,7 @@ def main() -> None:
     a = sub.add_parser("all", help="raw video -> final video")
     a.add_argument("inputs", nargs="+", help="raw video(s), pagdudugtungin ayon sa pagkakasunod")
     a.add_argument("--name", required=True, help="pangalan ng project/output")
-    a.add_argument("--fit", choices=["crop", "blur"], default="crop", help="paano gagawing 9:16")
+    a.add_argument("--fit", choices=["crop", "blur", "face"], default="crop", help="paano gagawing 9:16 (face = sundan ang mukha)")
     a.add_argument("--start", type=float, help="simula ng trim (segundo)")
     a.add_argument("--end", type=float, help="dulo ng trim (segundo)")
     a.add_argument("--model", default="small", help="whisper model: tiny/base/small/medium/large-v3")

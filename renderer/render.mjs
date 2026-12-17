@@ -36,7 +36,7 @@ await renderMedia({
   composition,
   inputProps,
   codec: "h264",
-  crf: 17,
+  crf: 19,
   muted: true,
   outputLocation: outPath,
   browserExecutable,

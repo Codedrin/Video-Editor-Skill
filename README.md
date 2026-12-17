@@ -61,12 +61,52 @@ python python/edit.py all raw-videos/part1.mp4 raw-videos/part2.mp4 --name story
 # Landscape na video: ipakita ang buong frame na may malabong background
 python python/edit.py all raw-videos/wide.mp4 --name wide --fit blur
 
+# Landscape na video: sundan ang mukha ng nagsasalita
+python python/edit.py all raw-videos/wide.mp4 --name wide --fit face
+
 # Bahagi lang ng video (segundo 10 hanggang 45)
 python python/edit.py all raw-videos/long.mp4 --name clip --start 10 --end 45
 ```
 
 Iba pang option: `--language tl` o `en`, `--model medium` (mas tumpak, mas mabagal), `--music sounds/music/x.mp3`,
 `--ending-color red`, `--srt subs.srt` (sariling subtitles imbes na whisper), `--plan-only`.
+
+## Auto-clipper (gaya ng Opus Clip)
+
+Bigyan ng mahabang video (stream, vlog, podcast) at hahanapin nito ang mga bahaging may potensyal mag-viral.
+
+```bash
+# Top 5 clips (raw cut) -> results/clips/stream/
+python python/clip.py raw-videos/stream.mp4 --name stream
+
+# Top 3 clips, awtomatikong ie-edit sa Deagzz style -> results/stream_clip01.mp4 ...
+python python/clip.py raw-videos/stream.mp4 --name stream --top 3 --edit
+
+# 30-60 segundo lang, Tagalog
+python python/clip.py raw-videos/vlog.mp4 --name vlog --min 30 --max 60 --language tl
+```
+
+Sa `results/clips/<name>/` makikita ang:
+- `clip_01_score63.mp4`: ang clip, at ang numero ay ang viral score (0-100)
+- `REPORT.md`: listahan ng clips, oras, score, **kung bakit napili**, at transcript
+- `clip_NN.words.json`: transcript ng clip, para hindi na ulitin ang whisper kapag ie-edit
+
+Paano binibigyan ng score ang bawat clip (laging nagsisimula at nagtatapos sa buong pangungusap):
+
+| Bahagi | Bigat | Ano ang hinahanap |
+|---|---|---|
+| hook | 24% | Malakas na simula sa unang 3s: tanong, "wait", "oh my god", "grabe", malakas na boses |
+| energy | 18% | Lakas ng boses, sigawan, tawanan |
+| emotion | 18% | Emosyonal na salita (panalo, problema, gulat), tawa, tandang padamdam |
+| payoff | 14% | Tumataas ang energy papunta sa dulo (twist o climax) |
+| pace | 10% | Tuloy-tuloy ang salita, walang patay na bahagi |
+| motion | 8% | Galaw sa video |
+| length | 8% | 20-45 segundo ang pinakamainam |
+
+Ang `--edit` ay gumagamit ng `--fit face` bilang default: **sinusundan ng crop ang mukha** ng nagsasalita kapag landscape ang video (auto-reframe).
+Puwede rin ito sa `edit.py`: `python python/edit.py all video.mp4 --name x --fit face`
+
+**Limitasyon:** boses at transcript ang pangunahing batayan, kaya mas mahina ito sa mga clip na puro aksyon at walang salita.
 
 ## Detalyadong edit (mano-mano)
 
