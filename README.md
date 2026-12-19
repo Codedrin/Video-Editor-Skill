@@ -225,7 +225,7 @@ python3 python/sfx_chop.py apply
 ```
 - Bawat sound ay ini-normalize sa -3 dBFS at pinapangalanang `<uri>_<detalye>_NN.wav`.
 - **Duplicate check:** bago isama, ikinukumpara ang "fingerprint" ng tunog sa lahat ng nasa `sounds/sfx/` (kahit iba ang lakas, format o may konting katahimikan). Kapag ≥90% pareho, hindi na isasama.
-- Ang unang salita ng pangalan ang uri na ginagamit ng editor: `whoosh`, `impact`, `pop`, `ding`, `riser`, `typing`, `flash`, `glitch`, `drone`, `meme`.
+- Ang unang salita ng pangalan ang uri na ginagamit ng editor: `whoosh`, `impact`, `pop`, `ding`, `riser`, `typing`, `flash`, `glitch`, `drone`, `buzzer`, `meme`.
 - `meme_*` (laugh, get out, yooo) at `drone_*` ay hindi awtomatikong inilalagay: ilagay nang manual sa `sfx` ng `edit.json` sa tamang moment.
 
 

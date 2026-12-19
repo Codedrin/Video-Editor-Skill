@@ -61,6 +61,7 @@ SFX_KEYS = {
     "riser": ["riser", "rise", "build"],
     "glitch": ["glitch", "static"],
     "drone": ["drone", "hum"],      # tension/background, hindi awtomatikong ginagamit
+    "buzzer": ["buzzer"],           # "wrong answer" buzzer (ginagamit sa *FAILED*)
     "meme": ["meme"],               # boses/meme sounds (laugh, get out, yooo): manual lang ilagay
 }
 # NOTE: "click" ay sakop ng typing
@@ -324,12 +325,12 @@ def choose_music(music: str | None, mood: str | None, hype: float, total: float)
 ORDINAL = ["FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH", "SIXTH", "SEVENTH", "EIGHTH", "NINTH", "TENTH"]
 ATTEMPT_COLORS = ["green", "yellow", "red", "magenta", "cyan"]
 RESULTS = {  # label, kulay ng text, kulay ng tint (None = walang tint), SFX
-    "failed": ("FAILED", "red", "red", ["impact", "whoosh"]),
-    "fail": ("FAILED", "red", "red", ["impact", "whoosh"]),
+    "failed": ("FAILED", "red", "red", ["buzzer", "impact", "whoosh"]),
+    "fail": ("FAILED", "red", "red", ["buzzer", "impact", "whoosh"]),
     "almost": ("ALMOST", "cyan", None, ["whoosh"]),
     "perfect": ("PERFECT", "green", "green", ["flash", "ding"]),
     "success": ("SUCCESS", "green", "green", ["flash", "ding"]),
-    "failed-again": ("FAILED AGAIN", "red", "red", ["impact", "whoosh"]),
+    "failed-again": ("FAILED AGAIN", "red", "red", ["buzzer", "impact", "whoosh"]),
 }
 ATTEMPT_Y = 0.10  # gaya ng reference: maliit na typing text sa itaas
 ATTEMPT_SIZE = 0.68
