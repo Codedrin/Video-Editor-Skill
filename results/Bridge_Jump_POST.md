@@ -1,6 +1,6 @@
 # Bridge_Jump — Post kit
 
-**Video:** `results/Bridge_Jump.mp4` (25.5s, 1080×1920, -14.6 LUFS)
+**Video:** `results/Bridge_Jump.mp4` (26.3s, 1080×1920, -14.4 LUFS)
 **Thumbnail:** `results/Bridge_Jump_thumbnail.jpg`
 **Raw:** `raw-videos/Jumping_Off_The_Tallest_Bridge.mp4`
 
@@ -30,20 +30,23 @@ ishowspeed, speed, ishowspeed bungee, speed bungee jump, tallest bridge in the w
 "WAKE UP MOM" 3 times 😭💀 would you jump? yes or no 👇
 ```
 
-## Edit breakdown
+## Edit breakdown (v2)
 | Oras | Ano |
 |---|---|
-| 0.0–1.0 | **HOOK**: flash-forward ng sigaw + `*HE WASN'T READY*` + 😱, bass boom, glitch papunta sa simula |
-| 1.0–2.9 | "I'M ABOUT TO JUMP OFF THE TALLEST BRIDGE" (word-by-word), riser build |
-| 2.9–4.3 | `*WAIT FOR IT*` sa wide shot |
-| 4.3–6.3 | B&W flash sa talon, **pulang bilog + "SPEED" label na sumusunod sa kanya habang bumabagsak**, `*HE ACTUALLY JUMPED*` |
-| 6.3 | POV + **bass drop ng music** (AURA! hyper slowed) |
-| 10.75–12.3 | Zoom sa mukha, red flash, vine boom, `*SCREAMING FOR HIS LIFE*` |
-| 12.4–15.9 | "WHAT'S HAPPENING?" ×2, "OH MY GOSH!" 🤯 |
-| 15.9–19.4 | `*BACK ON THE BRIDGE*`, `*BRO IS SHAKING*` 🥶 |
-| 19.4–22.9 | "WAKE UP MOM!" ×3, palaki nang palaki ang zoom at caption, vine boom sa pangatlo 💀 |
-| 23.0–25.5 | **Skull ending** ☠️ `*BRO SAW HIS ANCESTORS*` (freeze) |
+| 0.0–1.4 | **HOOK**: pinakamalakas na sigaw + malaking "SPEED JUMPED / OFF THE / **TALLEST BRIDGE**" (salita-salitang slam) + 😱, zoom sa mukha, bass boom |
+| 1.4–1.9 | **REWIND**: mabilis na pabalik na footage + `*10 SECONDS EARLIER*` + glitch/static |
+| 1.9–3.7 | "I'M ABOUT TO JUMP OFF THE TALLEST BRIDGE IN THE WORLD!" + riser |
+| 3.7–5.2 | `*WAIT FOR IT*` sa wide shot |
+| 5.2–7.2 | B&W flash sa talon, **bilog + "SPEED" label na sumusunod sa kanya**, `*HE ACTUALLY JUMPED*` 😳 |
+| 7.2 | POV + **music drop** (Hype funk) |
+| 11.6–13.5 | Zoom, red flash, vine boom, `*SCREAMING FOR HIS LIFE*` 😱 |
+| 13.5–16.8 | "WHAT'S HAPPENING?" ×2, "OH MY GOSH!" 🤯 |
+| 16.8–20.3 | `*BACK ON THE BRIDGE*`, `*BRO IS SHAKING*` 🥶 |
+| 20.3–23.6 | "WAKE UP MOM!" ×3, palaki nang palaki, vine boom sa huli 😭 |
+| 23.6–26.3 | **Skull ending** ☠️ `*BRO SAW HIS ANCESTORS*` |
+
+Mga emoji: nakadikit na sa caption (gitna, sa ibabaw ng text) gaya ng Deagzz.
 
 ## Paalala
 - ⚠️ Hindi ko ma-verify ang eksaktong pangalan/taas ng tulay, kaya hindi ko inilagay sa video. Si Speed mismo ang nagsabing "tallest bridge in the world".
-- ⚠️ Ang music ("AURA! (hyper slowed)" ni VayzE Framess) ay may copyright — puwedeng ma-Content ID claim. Karaniwan itong pinapayagan sa Shorts, pero puwedeng mawalan ng monetization ang video.
+- ⚠️ Ang music (`03_hype_funk-chaos`) ay galing sa ibang edit at malamang may copyright — puwedeng ma-Content ID claim. Karaniwan itong pinapayagan sa Shorts, pero puwedeng mawalan ng monetization ang video.

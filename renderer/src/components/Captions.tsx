@@ -65,8 +65,37 @@ const CaptionView: React.FC<{ c: Caption; palette: Record<string, string> }> = (
   // mabilis na fade-out sa huling 3 frames
   const out = interpolate(t, [c.end - 3 / fps, c.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
+  // emoji na nakadikit sa caption: nakagitna sa ibabaw ng unang linya, kasabay lumabas/mawala ng text
+  let emojiEl: React.ReactNode = null;
+  if (c.emojiSrc) {
+    const at = c.emojiAt ?? c.start;
+    const ef = Math.round(at * fps);
+    if (frame >= ef) {
+      const size = (c.emojiSize ?? 0.13) * width;
+      const s = spring({ frame: frame - ef, fps, config: { damping: 9, stiffness: 240, mass: 0.6 } });
+      const bob = 1 + 0.03 * Math.sin((t - at) * 6);
+      const top = c.y * height - px * 0.5 - size * 0.12 - size;
+      emojiEl = (
+        <Img
+          src={staticFile(c.emojiSrc)}
+          style={{
+            position: "absolute",
+            width: size,
+            height: size,
+            left: width / 2 - size / 2,
+            top,
+            transform: `scale(${s * bob}) rotate(${interpolate(s, [0, 1], [-12, 0])}deg)`,
+            transformOrigin: "50% 100%",
+            filter: "drop-shadow(0 0 14px rgba(255,255,255,0.35)) drop-shadow(0 6px 10px rgba(0,0,0,0.6))",
+          }}
+        />
+      );
+    }
+  }
+
   return (
     <AbsoluteFill style={{ opacity: out }}>
+      {emojiEl}
       {c.lines.map((line, i) => (
         <div
           key={i}

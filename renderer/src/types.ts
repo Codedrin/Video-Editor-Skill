@@ -21,6 +21,10 @@ export type Caption = {
   size?: number; // multiplier ng font size (default 1)
   typing?: boolean; // letra-letrang paglabas (default: true kapag style = "action")
   typeDuration?: number; // segundo
+  emoji?: string; // emoji na nakadikit sa caption (gitna, sa ibabaw ng unang linya) — gaya ng Deagzz
+  emojiSrc?: string | null;
+  emojiAt?: number; // oras ng paglabas ng emoji (default: simula ng caption)
+  emojiSize?: number; // fraction ng lapad (default 0.13)
 };
 
 export type EmojiItem = {

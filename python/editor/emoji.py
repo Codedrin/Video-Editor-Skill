@@ -64,6 +64,8 @@ def resolve_emojis(plan: dict) -> None:
     for it in items:
         it["src"] = ensure_emoji(it["emoji"])
     for c in plan.get("captions", []):
+        if c.get("emoji"):
+            c["emojiSrc"] = ensure_emoji(c["emoji"])
         for line in c["lines"]:
             for w in line:
                 if w.get("emoji"):

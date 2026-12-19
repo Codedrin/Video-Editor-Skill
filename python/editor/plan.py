@@ -228,16 +228,15 @@ def build_flashes(cuts: list[float], caps: list[dict], total: float, min_gap: fl
 
 # ---------------------------------------------------------------- emoji
 def build_emojis(caps: list[dict], min_gap: float = 5.0) -> list[dict]:
+    """Emoji na NAKADIKIT sa caption (gitna, sa ibabaw ng text) gaya ng Deagzz.
+    Ibinabalik ang mga oras (para sa pop SFX); ang emoji mismo ay nasa caption["emoji"]."""
     out, last = [], -10.0
     for c in caps:
         text = " ".join(w["text"].lower() for l in c["lines"] for w in l)
         for pat, emo in EMOJI_RULES:
             if re.search(pat, text) and c["start"] - last >= min_gap:
-                y = c["y"] - 0.085 if c["y"] >= 0.45 else c["y"] + 0.085 + 0.055 * len(c["lines"])
-                out.append({
-                    "emoji": emo, "start": c["start"], "end": min(c["end"] + 0.3, c["start"] + 1.6),
-                    "x": 0.5, "y": round(y, 3), "size": 0.18,
-                })
+                c["emoji"] = emo
+                out.append({"emoji": emo, "start": c["start"]})
                 last = c["start"]
                 break
     return out
@@ -468,7 +467,7 @@ def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text
         "watermark": cfg.get("watermark", ""),
         "colors": cfg["caption_colors"],
         "captions": caps,
-        "emojis": emojis,
+        "emojis": [],  # malayang emoji (x/y); ang auto-emoji ay nasa captions[].emoji na
         "flashes": flashes,
         "arrows": [],
         "circles": [],
