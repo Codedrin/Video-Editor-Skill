@@ -1,0 +1,878 @@
+{
+  "name": "Bridge_Jump",
+  "video": "work/Bridge_Jump/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 25.476,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "y": 0.62,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*HE",
+            "start": 0.0,
+            "end": 1.0,
+            "color": "red"
+          },
+          {
+            "text": "WASN'T",
+            "start": 0.0,
+            "end": 1.0,
+            "color": "red"
+          },
+          {
+            "text": "READY*",
+            "start": 0.0,
+            "end": 1.0,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.0,
+      "end": 1.94,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 1.0,
+            "end": 1.22,
+            "color": "white"
+          },
+          {
+            "text": "ABOUT",
+            "start": 1.22,
+            "end": 1.32,
+            "color": "white"
+          },
+          {
+            "text": "TO",
+            "start": 1.32,
+            "end": 1.44,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JUMP",
+            "start": 1.44,
+            "end": 1.64,
+            "color": "red"
+          },
+          {
+            "text": "OFF",
+            "start": 1.64,
+            "end": 1.8,
+            "color": "red"
+          },
+          {
+            "text": "THE",
+            "start": 1.8,
+            "end": 1.94,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.94,
+      "end": 2.86,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "TALLEST",
+            "start": 1.94,
+            "end": 2.26,
+            "color": "yellow"
+          },
+          {
+            "text": "BRIDGE",
+            "start": 2.26,
+            "end": 2.68,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.86,
+      "end": 3.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "IN",
+            "start": 2.86,
+            "end": 3.22,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 3.22,
+            "end": 3.36,
+            "color": "white"
+          },
+          {
+            "text": "WORLD!",
+            "start": 3.36,
+            "end": 3.64,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.95,
+      "end": 4.3,
+      "y": 0.27,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*WAIT",
+            "start": 2.95,
+            "end": 4.3,
+            "color": "red"
+          },
+          {
+            "text": "FOR",
+            "start": 2.95,
+            "end": 4.3,
+            "color": "red"
+          },
+          {
+            "text": "IT*",
+            "start": 2.95,
+            "end": 4.3,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.4,
+      "end": 6.25,
+      "y": 0.22,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*HE",
+            "start": 4.4,
+            "end": 6.25,
+            "color": "green"
+          },
+          {
+            "text": "ACTUALLY",
+            "start": 4.4,
+            "end": 6.25,
+            "color": "green"
+          },
+          {
+            "text": "JUMPED*",
+            "start": 4.4,
+            "end": 6.25,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.35,
+      "end": 8.4,
+      "y": 0.62,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*FREE",
+            "start": 6.35,
+            "end": 8.4,
+            "color": "cyan"
+          },
+          {
+            "text": "FALLING*",
+            "start": 6.35,
+            "end": 8.4,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.6,
+      "end": 12.3,
+      "y": 0.62,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*SCREAMING",
+            "start": 10.6,
+            "end": 12.3,
+            "color": "red"
+          },
+          {
+            "text": "FOR",
+            "start": 10.6,
+            "end": 12.3,
+            "color": "red"
+          },
+          {
+            "text": "HIS",
+            "start": 10.6,
+            "end": 12.3,
+            "color": "red"
+          },
+          {
+            "text": "LIFE*",
+            "start": 10.6,
+            "end": 12.3,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.36,
+      "end": 13.6,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHAT'S",
+            "start": 12.36,
+            "end": 12.82,
+            "color": "white"
+          },
+          {
+            "text": "HAPPENING?",
+            "start": 12.82,
+            "end": 13.12,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.72,
+      "end": 14.7,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHAT'S",
+            "start": 13.72,
+            "end": 13.94,
+            "color": "white"
+          },
+          {
+            "text": "HAPPENING?",
+            "start": 13.94,
+            "end": 14.24,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.78,
+      "end": 15.88,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OH",
+            "start": 14.78,
+            "end": 15.06,
+            "color": "white"
+          },
+          {
+            "text": "MY",
+            "start": 15.06,
+            "end": 15.28,
+            "color": "magenta"
+          },
+          {
+            "text": "GOSH!",
+            "start": 15.28,
+            "end": 15.64,
+            "color": "magenta"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.95,
+      "end": 17.6,
+      "y": 0.62,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*BACK",
+            "start": 15.95,
+            "end": 17.6,
+            "color": "green"
+          },
+          {
+            "text": "ON",
+            "start": 15.95,
+            "end": 17.6,
+            "color": "green"
+          },
+          {
+            "text": "THE",
+            "start": 15.95,
+            "end": 17.6,
+            "color": "green"
+          },
+          {
+            "text": "BRIDGE*",
+            "start": 15.95,
+            "end": 17.6,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.65,
+      "end": 19.35,
+      "y": 0.62,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*BRO",
+            "start": 17.65,
+            "end": 19.35,
+            "color": "cyan"
+          },
+          {
+            "text": "IS",
+            "start": 17.65,
+            "end": 19.35,
+            "color": "cyan"
+          },
+          {
+            "text": "SHAKING*",
+            "start": 17.65,
+            "end": 19.35,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.42,
+      "end": 20.8,
+      "y": 0.64,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAKE",
+            "start": 19.42,
+            "end": 19.96,
+            "color": "white"
+          },
+          {
+            "text": "UP",
+            "start": 19.96,
+            "end": 20.22,
+            "color": "white"
+          },
+          {
+            "text": "MOM!",
+            "start": 20.22,
+            "end": 20.46,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.86,
+      "end": 21.85,
+      "y": 0.64,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAKE",
+            "start": 20.86,
+            "end": 21.06,
+            "color": "yellow"
+          },
+          {
+            "text": "UP",
+            "start": 21.06,
+            "end": 21.22,
+            "color": "yellow"
+          },
+          {
+            "text": "MOM!",
+            "start": 21.22,
+            "end": 21.44,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.1
+    },
+    {
+      "start": 21.9,
+      "end": 22.95,
+      "y": 0.64,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAKE",
+            "start": 21.9,
+            "end": 22.1,
+            "color": "red"
+          },
+          {
+            "text": "UP",
+            "start": 22.1,
+            "end": 22.34,
+            "color": "red"
+          },
+          {
+            "text": "MOM!",
+            "start": 22.34,
+            "end": 22.64,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.25
+    }
+  ],
+  "emojis": [
+    {
+      "emoji": "😱",
+      "start": 0.05,
+      "end": 1.0,
+      "x": 0.25,
+      "y": 0.42,
+      "size": 0.17,
+      "src": "emoji/1f631.png"
+    },
+    {
+      "emoji": "😱",
+      "start": 10.75,
+      "end": 12.3,
+      "x": 0.27,
+      "y": 0.45,
+      "size": 0.17,
+      "src": "emoji/1f631.png"
+    },
+    {
+      "emoji": "🤯",
+      "start": 15.3,
+      "end": 15.88,
+      "x": 0.5,
+      "y": 0.5,
+      "size": 0.16,
+      "src": "emoji/1f92f.png"
+    },
+    {
+      "emoji": "🥶",
+      "start": 17.7,
+      "end": 19.35,
+      "x": 0.78,
+      "y": 0.5,
+      "size": 0.15,
+      "src": "emoji/1f976.png"
+    },
+    {
+      "emoji": "💀",
+      "start": 21.95,
+      "end": 22.95,
+      "x": 0.8,
+      "y": 0.52,
+      "size": 0.15,
+      "src": "emoji/1f480.png"
+    }
+  ],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 0.98,
+      "type": "glitch",
+      "duration": 0.25,
+      "zoom": false
+    },
+    {
+      "time": 2.867,
+      "type": "white",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 4.32,
+      "type": "bw",
+      "duration": 0.35,
+      "zoom": false
+    },
+    {
+      "time": 6.3,
+      "type": "white",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 10.75,
+      "type": "red",
+      "duration": 0.25,
+      "zoom": true
+    },
+    {
+      "time": 12.633,
+      "type": "white",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 15.9,
+      "type": "white",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 21.9,
+      "type": "red",
+      "duration": 0.22,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [
+    {
+      "start": 4.4,
+      "end": 6.28,
+      "keyframes": [
+        {
+          "t": 4.4,
+          "x": 0.44,
+          "y": 0.44
+        },
+        {
+          "t": 4.6,
+          "x": 0.42,
+          "y": 0.42
+        },
+        {
+          "t": 4.8,
+          "x": 0.39,
+          "y": 0.44
+        },
+        {
+          "t": 5.0,
+          "x": 0.36,
+          "y": 0.5
+        },
+        {
+          "t": 5.2,
+          "x": 0.39,
+          "y": 0.53
+        },
+        {
+          "t": 5.4,
+          "x": 0.39,
+          "y": 0.54
+        },
+        {
+          "t": 5.6,
+          "x": 0.4,
+          "y": 0.53
+        },
+        {
+          "t": 5.8,
+          "x": 0.42,
+          "y": 0.53
+        },
+        {
+          "t": 6.0,
+          "x": 0.39,
+          "y": 0.58
+        },
+        {
+          "t": 6.25,
+          "x": 0.42,
+          "y": 0.61
+        }
+      ],
+      "size": 0.13,
+      "color": "red"
+    }
+  ],
+  "ellipses": [],
+  "nameTags": [
+    {
+      "start": 4.45,
+      "end": 6.28,
+      "text": "SPEED",
+      "x": 0.44,
+      "y": 0.355,
+      "color": "red",
+      "keyframes": [
+        {
+          "t": 4.4,
+          "x": 0.44,
+          "y": 0.355
+        },
+        {
+          "t": 4.6,
+          "x": 0.42,
+          "y": 0.33499999999999996
+        },
+        {
+          "t": 4.8,
+          "x": 0.39,
+          "y": 0.355
+        },
+        {
+          "t": 5.0,
+          "x": 0.36,
+          "y": 0.415
+        },
+        {
+          "t": 5.2,
+          "x": 0.39,
+          "y": 0.445
+        },
+        {
+          "t": 5.4,
+          "x": 0.39,
+          "y": 0.455
+        },
+        {
+          "t": 5.6,
+          "x": 0.4,
+          "y": 0.445
+        },
+        {
+          "t": 5.8,
+          "x": 0.42,
+          "y": 0.445
+        },
+        {
+          "t": 6.0,
+          "x": 0.39,
+          "y": 0.49499999999999994
+        },
+        {
+          "t": 6.25,
+          "x": 0.42,
+          "y": 0.525
+        }
+      ]
+    }
+  ],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 0.0,
+      "end": 0.98,
+      "scale": 1.18,
+      "x": 0.72,
+      "y": 0.27
+    },
+    {
+      "start": 10.75,
+      "end": 12.3,
+      "scale": 1.15,
+      "x": 0.72,
+      "y": 0.27
+    },
+    {
+      "start": 19.42,
+      "end": 20.8,
+      "scale": 1.08,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 20.86,
+      "end": 21.85,
+      "scale": 1.15,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 21.9,
+      "end": 22.95,
+      "scale": 1.24,
+      "x": 0.5,
+      "y": 0.35
+    }
+  ],
+  "ending": {
+    "start": 23.0,
+    "text": "*BRO SAW HIS ANCESTORS*",
+    "emoji": "",
+    "color": "#FF5A1F",
+    "style": "skull",
+    "freeze": true
+  },
+  "tints": [],
+  "sfx": [
+    {
+      "time": 0.0,
+      "file": "sounds/sfx/impact_boom-bass_01.wav",
+      "volume": 0.9
+    },
+    {
+      "time": 0.02,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 0.9,
+      "file": "sounds/sfx/glitch_digital-stutter_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 2.2,
+      "file": "sounds/sfx/riser_noise-build_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 2.82,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 2.95,
+      "file": "sounds/sfx/typing_digital_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 4.25,
+      "file": "sounds/sfx/whoosh_deep_01.wav",
+      "volume": 0.9
+    },
+    {
+      "time": 4.32,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.85
+    },
+    {
+      "time": 4.45,
+      "file": "sounds/sfx/pop_blip_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 6.22,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 6.3,
+      "file": "sounds/sfx/impact_boom-bass_01.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 10.72,
+      "file": "sounds/sfx/impact_vine-boom_01.wav",
+      "volume": 0.9
+    },
+    {
+      "time": 12.6,
+      "file": "sounds/sfx/whoosh_soft_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 15.3,
+      "file": "sounds/sfx/pop_stab_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 15.86,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.75
+    },
+    {
+      "time": 17.7,
+      "file": "sounds/sfx/ding_soft_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 19.42,
+      "file": "sounds/sfx/pop_boop_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 20.86,
+      "file": "sounds/sfx/impact_clap_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 21.88,
+      "file": "sounds/sfx/impact_vine-boom_01.wav",
+      "volume": 1.0
+    },
+    {
+      "time": 22.85,
+      "file": "sounds/sfx/whoosh_deep_01.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 23.08,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 1.0
+    }
+  ],
+  "music": {
+    "file": "background-music/02_aura_phonk-hyper-slowed_102bpm.mp3",
+    "loop": true,
+    "volume": 0.207,
+    "duck": 0.35,
+    "name": "AURA! (hyper slowed) — VayzE Framess",
+    "start": 0.4
+  },
+  "sceneCuts": [
+    2.833,
+    6.267,
+    12.6
+  ]
+}
