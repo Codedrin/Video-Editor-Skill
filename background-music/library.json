@@ -1,0 +1,41 @@
+{
+  "_info": "Catalog ng background music. 'drop' = segundo sa loob ng kanta kung saan bumabagsak ang beat; itatapat ng editor ito sa climax ng video. 'lufs' = sariling lakas ng file (para ma-level ang volume).",
+  "songs": [
+    {
+      "file": "background-music/01_aura_suelta-el-miedo_108bpm.mp3",
+      "name": "Suelta el Miedo (aura edit)",
+      "title_known": false,
+      "lyrics": "Suelta el miedo, no digas nada, su dolor cuenta la verdad... (Spanish)",
+      "language": "es",
+      "duration": 17.71,
+      "bpm": 108,
+      "drop": 14.72,
+      "lufs": -6.4,
+      "mood": ["aura", "emotional", "cinematic", "build-up", "drop"],
+      "best_for": [
+        "aura / respect moments (\"define aura\")",
+        "pagkikita ng sikat na tao / emotional reunion",
+        "slow-mo o freeze tapos BOOM sa reveal",
+        "ending ng video (drop sa huling 3 segundo)"
+      ],
+      "avoid_for": ["comedy / kalokohan", "mabilis na chaos (mas bagay ang hype)"],
+      "loop": false,
+      "source": "user upload (aura edit audio, cover: 'define aura')"
+    },
+    {
+      "file": "sounds/music/ref_speed_wwe_music.m4a",
+      "name": "Deagzz WWE reference bed",
+      "title_known": false,
+      "language": "none",
+      "duration": 56.85,
+      "bpm": null,
+      "drop": null,
+      "lufs": -15.4,
+      "mood": ["hype", "chaos", "funny", "action"],
+      "best_for": ["chaotic IRL moments", "away/fight/takbuhan", "mahabang clip (56s, puwedeng i-loop)"],
+      "avoid_for": ["emotional na eksena"],
+      "loop": true,
+      "source": "audio ng reference #3 (may Deagzz SFX + crowd; copyrighted)"
+    }
+  ]
+}

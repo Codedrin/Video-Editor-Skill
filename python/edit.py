@@ -52,7 +52,7 @@ def cmd_all(a) -> None:
     print(f"  {len(words)} na salita")
 
     step("3/5 Pinaplano ang edit (captions, emoji, flashes, SFX)")
-    p = plan.build_plan(a.name, prepped, words, cfg, a.ending, a.ending_emoji, a.ending_color, a.music)
+    p = plan.build_plan(a.name, prepped, words, cfg, a.ending, a.ending_emoji, a.ending_color, a.music, a.mood)
     emoji.resolve_emojis(p)
     common.write_json(wd / "edit.json", p)
     print(f"  edit.json: {len(p['captions'])} captions, {len(p['emojis'])} emoji, "
@@ -97,7 +97,8 @@ def main() -> None:
     a.add_argument("--srt", help="gamitin ang .srt imbes na whisper")
     a.add_argument("--words", help="gamitin ang words.json imbes na whisper")
     a.add_argument("--no-captions", action="store_true")
-    a.add_argument("--music", help="path ng music (default: unang file sa sounds/music)")
+    a.add_argument("--music", help="path ng music, o 'auto' para pumili sa background-music/library.json")
+    a.add_argument("--mood", help="aura | emotional | hype | chaos | funny ... (pipili ng kanta sa library ayon dito)")
     a.add_argument("--ending", help="punchline sa dulo, hal. 'KINDEST STREAMER EVER'")
     a.add_argument("--ending-emoji", help="emoji sa dulo, hal. ❤️ 😂 😭")
     a.add_argument("--ending-color", default="green", choices=["green", "red", "yellow", "magenta", "white", "cyan"])

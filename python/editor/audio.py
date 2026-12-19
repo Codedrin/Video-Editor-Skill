@@ -31,16 +31,20 @@ def mix_audio(plan: dict, video: Path, out: Path) -> Path:
 
     music = plan.get("music")
     if music and music.get("file"):
-        seek = music.get("start", 0.0)
-        inputs += ["-ss", f"{seek}", "-stream_loop", "-1", "-i", str(ROOT / music["file"])]
+        seek = max(music.get("start", 0.0), 0.0)
+        delay = max(music.get("delay", 0.0), 0.0)  # music magsisimula sa t=delay (para tumama ang drop)
+        loop = ["-stream_loop", "-1"] if music.get("loop", True) else []
+        inputs += ["-ss", f"{seek}", *loop, "-i", str(ROOT / music["file"])]
         vol = music.get("volume", 0.18)
         duck = music.get("duck", 0.35)  # gaano kalakas ang music habang may nagsasalita (0.35 = 35%)
         speech = _speech_intervals(plan)
         expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
+        ms = int(delay * 1000)
         filters.append(
-            f"[{idx}:a]aresample=48000,atrim=0:{total},asetpts=PTS-STARTPTS,volume={vol},"
-            f"volume='if({expr},{duck},1)':eval=frame,"
-            f"afade=t=in:d=0.3,afade=t=out:st={max(total - 1.0, 0)}:d=1[music]"
+            f"[{idx}:a]aresample=48000,atrim=0:{max(total - delay, 0.1)},asetpts=PTS-STARTPTS,"
+            + (f"adelay={ms}|{ms}," if ms else "")
+            + f"volume={vol},volume='if({expr},{duck},1)':eval=frame,"
+            f"afade=t=in:st={delay}:d=0.3,afade=t=out:st={max(total - 1.0, 0)}:d=1[music]"
         )
         mix.append("[music]")
         idx += 1

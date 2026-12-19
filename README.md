@@ -14,7 +14,8 @@ Ang style at eksaktong sukat ay nasa `STYLE_GUIDE.md` at `EDIT_SPEC.md`.
 |---|---|
 | `raw-videos/` | Mga raw na video na ie-edit |
 | `results/` | Ang mga final na edited video |
-| `sounds/music/` | Background music (ang unang file ang default) |
+| `background-music/` | Library ng background songs + `library.json` (mood, BPM, drop) |
+| `sounds/music/` | Ibang music (hal. audio galing sa reference) |
 | `sounds/sfx/` | Sound effects. **Mahalaga ang pangalan ng file**, tingnan sa ibaba. |
 | `references/` | Mga sample video ng style na ginagaya |
 | `python/` | Python pipeline (`edit.py`) |
@@ -183,3 +184,22 @@ Nasa `python/editor/emoji.py` ang listahan. Magdagdag doon kung may kulang.
 ## Lisensya ng Remotion
 
 Libre ang Remotion para sa mga indibidwal at kumpanyang may 3 empleyado o mas kaunti. Tingnan ang remotion.dev/license.
+
+
+## Background music library (`background-music/`)
+
+Bawat kanta ay naka-catalog sa `background-music/library.json`: mood, BPM, haba, lakas (LUFS) at **drop** (segundo kung saan bumabagsak ang beat).
+
+| File | Mood | BPM | Drop | Bagay sa |
+|---|---|---|---|---|
+| `01_aura_suelta-el-miedo_108bpm.mp3` | aura, emotional, cinematic | 108 | 14.72s | aura/respect moments, pagkikita sa sikat, ending reveal |
+| `sounds/music/ref_speed_wwe_music.m4a` | hype, chaos, funny | – | – | chaotic IRL, mahabang clip |
+
+Gamit:
+```bash
+python3 python/edit.py all raw-videos/x.mp4 --name x --mood aura --ending "BRO HAS AURA" --ending-emoji 🔥
+python3 python/edit.py all raw-videos/x.mp4 --name x --music auto
+```
+Awtomatikong itinatapat ng editor ang **drop** ng kanta sa climax ng video (simula ng ending, o ang flash na malapit sa 70%), nilele-level ang volume ayon sa LUFS, at hinihinaan habang may nagsasalita.
+
+**Pagdagdag ng bagong kanta:** ilagay sa `background-music/` na may pangalang `NN_mood_pangalan_BPMbpm.mp3`, tapos magdagdag ng entry sa `library.json` (o ipagawa kay Claude — pakikinggan/i-a-analyze niya ang BPM, drop, lyrics at mood).

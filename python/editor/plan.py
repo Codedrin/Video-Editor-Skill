@@ -9,7 +9,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from .common import AUDIO_EXT, MUSIC_DIR, SFX_DIR, duration
+from .common import AUDIO_EXT, MUSIC_DIR, ROOT, SFX_DIR, duration, read_json
 
 # ---------------------------------------------------------------- keywords
 POSITIVE = set("""
@@ -255,14 +255,56 @@ def list_sfx() -> dict[str, list[str]]:
     return found
 
 
-def pick_music(explicit: str | None) -> str | None:
-    if explicit:
-        return explicit
-    if MUSIC_DIR.exists():
-        files = sorted(f for f in MUSIC_DIR.iterdir() if f.suffix.lower() in AUDIO_EXT)
-        if files:
-            return str(files[0].relative_to(MUSIC_DIR.parents[1]))
-    return None
+MUSIC_LIBRARY = ROOT / "background-music" / "library.json"
+BED_LUFS = -24.0  # target na lakas ng music bago i-mix (mas mahina sa boses)
+
+
+def _library() -> list[dict]:
+    if MUSIC_LIBRARY.exists():
+        return read_json(MUSIC_LIBRARY).get("songs", [])
+    return []
+
+
+def hype_moment(flashes: list[dict], ending: dict | None, total: float) -> float:
+    """Ang climax ng video: simula ng ending, o ang flash na pinakamalapit sa 70% ng video."""
+    if ending:
+        return ending["start"]
+    if flashes:
+        return min(flashes, key=lambda f: abs(f["time"] - 0.7 * total))["time"]
+    return 0.7 * total
+
+
+def choose_music(music: str | None, mood: str | None, hype: float, total: float) -> dict | None:
+    """--music <path>  -> eksaktong file.
+    --music auto / --mood X -> pipili sa background-music/library.json ayon sa mood,
+    at itatapat ang 'drop' ng kanta sa climax ng video."""
+    if music and music != "auto":
+        song = next((x for x in _library() if x["file"] == music), None)
+        if not song:
+            return {"file": music, "volume": 0.18}
+        songs = [song]
+    else:
+        songs = _library()
+        if not songs:
+            return None
+        if mood:
+            tagged = [x for x in songs if mood in x.get("mood", [])]
+            songs = tagged or songs
+        elif music != "auto":
+            return None
+        # mas gusto ang may drop na kasya bago ang climax
+        songs = sorted(songs, key=lambda x: (x.get("drop") is None, abs((x.get("drop") or 0) - hype)))
+    song = songs[0]
+    out = {"file": song["file"], "loop": song.get("loop", True),
+           "volume": round(min(10 ** ((BED_LUFS - song.get("lufs", -16)) / 20), 1.0), 3), "duck": 0.35}
+    drop = song.get("drop")
+    if drop is not None:
+        if hype >= drop:
+            out["delay"] = round(hype - drop, 3)   # simulan ang kanta mamaya para tumama ang drop
+        else:
+            out["start"] = round(drop - hype, 3)   # laktawan ang simula ng kanta
+    out["name"] = song.get("name", "")
+    return out
 
 
 FLASH_SFX = {"white": ["whoosh", "flash"], "red": ["impact", "whoosh"], "green": ["whoosh", "pop"],
@@ -298,7 +340,8 @@ def build_sfx(flashes, emojis, ending, sfx_lib) -> list[dict]:
 
 # ---------------------------------------------------------------- main
 def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text: str | None,
-               ending_emoji: str | None, ending_color: str, music: str | None) -> dict:
+               ending_emoji: str | None, ending_color: str, music: str | None,
+               mood: str | None = None) -> dict:
     total = duration(video)
     fps = cfg.get("output_fps", 30)
     caps = build_captions(words, total)
@@ -341,6 +384,6 @@ def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text
         "zooms": [],
         "ending": ending,
         "sfx": build_sfx(flashes, emojis, ending, sfx_lib),
-        "music": {"file": music, "volume": 0.18} if music else None,
+        "music": choose_music(music, mood, hype_moment(flashes, ending, total), total),
         "sceneCuts": cuts,
     }
