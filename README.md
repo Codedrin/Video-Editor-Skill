@@ -160,6 +160,19 @@ Puwede rin ito sa `edit.py`: `python python/edit.py all video.mp4 --name x --fit
 "sfx":      [{"time": 7.25, "file": "sounds/sfx/whoosh_1.mp3", "volume": 0.8}]
 ```
 
+
+**Tracking ng name tag** — lagyan ng `keyframes` para sumunod ang text sa tao:
+```json
+"nameTags": [{"start": 0.35, "end": 2.3, "text": "BTS", "color": "cyan",
+  "keyframes": [{"t": 0.35, "x": 0.437, "y": 0.448}, {"t": 1.4, "x": 0.375, "y": 0.402}, {"t": 2.3, "x": 0.15, "y": 0.375}]}]
+```
+Pwede ring auto: `python3 python/track.py <video> --start <sec> --end <sec> --box x,y,w,h --anchor top` (OpenCV tracker, minsan nag-d-drift kapag lumalaki ang tao — i-check at ayusin by hand).
+
+**Background music** na may ducking (humihina kapag may nagsasalita):
+```json
+"music": {"file": "sounds/music/ref_speed_wwe_music.m4a", "start": 0.3, "volume": 0.4, "duck": 0.35}
+```
+
 Mga kulay: `white`, `green`, `red`, `yellow`, `magenta`, `cyan`, `orange` (o anumang `#hex`).
 
 ## Emoji

@@ -147,14 +147,15 @@ export const NameTagView: React.FC<{ n: NameTag } & P> = ({ n, palette }) => {
   if (!visible) return null;
   const color = resolveColor(n.color ?? "cyan", palette);
   const px = 0.062 * width;
+  const pos = n.keyframes && n.keyframes.length ? interpKey(n.keyframes, t) : { x: n.x, y: n.y };
   const lost = (n.heartLoss ?? []).filter((x) => t >= x).length;
   const hearts = n.hearts ?? 0;
   return (
     <div
       style={{
         position: "absolute",
-        left: n.x * width,
-        top: n.y * height,
+        left: pos.x * width,
+        top: pos.y * height,
         transform: `translate(-50%, -100%) scale(${s * out})`,
         display: "flex",
         flexDirection: "column",

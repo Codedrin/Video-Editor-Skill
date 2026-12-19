@@ -6,27 +6,44 @@ from pathlib import Path
 from .common import ROOT, run
 
 
+def _speech_intervals(plan: dict, pad: float = 0.15, merge: float = 0.5) -> list[tuple[float, float]]:
+    """Mga oras na may nagsasalita (galing sa normal captions), para sa ducking ng music."""
+    iv = sorted(
+        (w["start"] - pad, w["end"] + pad)
+        for c in plan.get("captions", []) if c.get("style", "normal") == "normal"
+        for line in c["lines"] for w in line
+    )
+    out: list[list[float]] = []
+    for a, b in iv:
+        if out and a - out[-1][1] <= merge:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([max(a, 0), b])
+    return [(a, b) for a, b in out]
+
+
 def mix_audio(plan: dict, video: Path, out: Path) -> Path:
     total = plan["duration"]
     inputs = ["-i", str(video)]
-    filters = ["[0:a]aresample=48000,volume=1.0,asplit=2[voice][sc]"]
+    filters = ["[0:a]aresample=48000[voice]"]
     mix = ["[voice]"]
     idx = 1
 
     music = plan.get("music")
     if music and music.get("file"):
-        inputs += ["-stream_loop", "-1", "-i", str(ROOT / music["file"])]
+        seek = music.get("start", 0.0)
+        inputs += ["-ss", f"{seek}", "-stream_loop", "-1", "-i", str(ROOT / music["file"])]
         vol = music.get("volume", 0.18)
+        duck = music.get("duck", 0.35)  # gaano kalakas ang music habang may nagsasalita (0.35 = 35%)
+        speech = _speech_intervals(plan)
+        expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
         filters.append(
-            f"[{idx}:a]aresample=48000,atrim=0:{total},volume={vol},"
-            f"afade=t=out:st={max(total - 1.0, 0)}:d=1[m0]"
+            f"[{idx}:a]aresample=48000,atrim=0:{total},asetpts=PTS-STARTPTS,volume={vol},"
+            f"volume='if({expr},{duck},1)':eval=frame,"
+            f"afade=t=in:d=0.3,afade=t=out:st={max(total - 1.0, 0)}:d=1[music]"
         )
-        # ducking: humihina ang music kapag may nagsasalita
-        filters.append("[m0][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[music]")
         mix.append("[music]")
         idx += 1
-    else:
-        filters[0] = "[0:a]aresample=48000[voice]"
 
     for i, s in enumerate(plan.get("sfx", [])):
         inputs += ["-i", str(ROOT / s["file"])]

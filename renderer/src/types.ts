@@ -53,6 +53,7 @@ export type NameTag = {
   color?: ColorName;
   hearts?: number;
   heartLoss?: number[]; // mga oras kung kailan nababawasan ang puso
+  keyframes?: Keyframe[]; // kapag meron: sinusundan ang tao (tracking), papalitan ang x/y
 };
 
 export type TitleCard = { start: number; end: number; line1: string; line2?: string; logo?: string };
