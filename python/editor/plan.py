@@ -60,6 +60,8 @@ SFX_KEYS = {
     "typing": ["typing", "type", "keyboard"],
     "riser": ["riser", "rise", "build"],
     "glitch": ["glitch", "static"],
+    "drone": ["drone", "hum"],      # tension/background, hindi awtomatikong ginagamit
+    "meme": ["meme"],               # boses/meme sounds (laugh, get out, yooo): manual lang ilagay
 }
 # NOTE: "click" ay sakop ng typing
 
@@ -248,6 +250,10 @@ def list_sfx() -> dict[str, list[str]]:
             if f.suffix.lower() not in AUDIO_EXT:
                 continue
             name = f.stem.lower()
+            prefix = name.split("_")[0]
+            if prefix in SFX_KEYS:  # unang salita ng pangalan ang masusunod (hal. drone_bass-hum -> drone)
+                found[prefix].append(str(f.relative_to(SFX_DIR.parents[1])))
+                continue
             for kind, keys in SFX_KEYS.items():
                 if any(k in name for k in keys):
                     found[kind].append(str(f.relative_to(SFX_DIR.parents[1])))
