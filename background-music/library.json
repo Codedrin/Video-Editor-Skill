@@ -11,16 +11,256 @@
       "bpm": 108,
       "drop": 14.72,
       "lufs": -6.4,
-      "mood": ["aura", "emotional", "cinematic", "build-up", "drop"],
+      "mood": [
+        "aura",
+        "emotional",
+        "cinematic",
+        "build-up",
+        "drop"
+      ],
       "best_for": [
         "aura / respect moments (\"define aura\")",
         "pagkikita ng sikat na tao / emotional reunion",
         "slow-mo o freeze tapos BOOM sa reveal",
         "ending ng video (drop sa huling 3 segundo)"
       ],
-      "avoid_for": ["comedy / kalokohan", "mabilis na chaos (mas bagay ang hype)"],
+      "avoid_for": [
+        "comedy / kalokohan",
+        "mabilis na chaos (mas bagay ang hype)"
+      ],
       "loop": false,
       "source": "user upload (aura edit audio, cover: 'define aura')"
+    },
+    {
+      "file": "background-music/02_aura_phonk-hyper-slowed_102bpm.mp3",
+      "name": "AURA! (hyper slowed) — VayzE Framess",
+      "title_known": true,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 16.03,
+      "bpm": 102,
+      "drop": 6.7,
+      "lufs": -10.3,
+      "mood": [
+        "aura",
+        "phonk",
+        "dark",
+        "flex",
+        "drop"
+      ],
+      "best_for": [
+        "aura moment / slow-mo walk",
+        "nangingibabaw / dominating moment",
+        "freeze-frame tapos bass drop"
+      ],
+      "avoid_for": [
+        "emotional/iyakan",
+        "comedy"
+      ],
+      "loop": false,
+      "source": "user upload (tags: title + artist)"
+    },
+    {
+      "file": "background-music/03_hype_funk-chaos_97bpm.mp3",
+      "name": "Hype funk (chaos)",
+      "title_known": false,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 16.51,
+      "bpm": 97,
+      "drop": 4.78,
+      "lufs": -4.2,
+      "mood": [
+        "hype",
+        "chaos",
+        "funny",
+        "funk",
+        "shock",
+        "drop"
+      ],
+      "best_for": [
+        "chaotic/kalokohan na IRL",
+        "gulat / scare / shock reaction",
+        "mabilis na edit, buong energy agad"
+      ],
+      "avoid_for": [
+        "tahimik o emotional na eksena"
+      ],
+      "loop": true,
+      "source": "user upload (cover: skeleton/shock meme)"
+    },
+    {
+      "file": "background-music/04_fight_hard-phonk_136bpm.mp3",
+      "name": "Hard phonk (fight)",
+      "title_known": false,
+      "lyrics": "vocal chops (hindi malinaw na salita)",
+      "language": "none",
+      "duration": 20.42,
+      "bpm": 136,
+      "drop": 13.15,
+      "lufs": -10.4,
+      "mood": [
+        "fight",
+        "intense",
+        "hype",
+        "sports",
+        "action",
+        "drop"
+      ],
+      "best_for": [
+        "away / sparring / wrestling",
+        "sports, karera, kompetisyon",
+        "\"fought back\" moments"
+      ],
+      "avoid_for": [
+        "chill/flex",
+        "emotional"
+      ],
+      "loop": true,
+      "source": "user upload (cover: Boyka fighter edit)"
+    },
+    {
+      "file": "background-music/05_tension_beat-switch_88bpm.mp3",
+      "name": "Tension → beat switch",
+      "title_known": false,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 20.16,
+      "bpm": 88,
+      "drop": 11.5,
+      "lufs": -14.4,
+      "mood": [
+        "tension",
+        "drama",
+        "confrontation",
+        "beat-switch",
+        "drop"
+      ],
+      "best_for": [
+        "harapan / confrontation",
+        "\"wait for it\" build-up tapos reveal",
+        "before → after"
+      ],
+      "avoid_for": [
+        "tuloy-tuloy na kalokohan"
+      ],
+      "loop": false,
+      "source": "user upload (cover: parking lot confrontation)"
+    },
+    {
+      "file": "background-music/06_flex_cool-chill_94bpm.mp3",
+      "name": "Cool chill flex",
+      "title_known": false,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 19.97,
+      "bpm": 94,
+      "drop": 17.0,
+      "lufs": -17.7,
+      "mood": [
+        "flex",
+        "cool",
+        "chill",
+        "luxury",
+        "calm"
+      ],
+      "best_for": [
+        "kotse, pera, luxury, shopping",
+        "relaxed IRL na kwentuhan",
+        "background na hindi nakakaagaw ng pansin"
+      ],
+      "avoid_for": [
+        "away",
+        "mabilis na chaos"
+      ],
+      "loop": true,
+      "source": "user upload (cover: sports cars)"
+    },
+    {
+      "file": "background-music/07_sigma_calm-cold_100bpm.mp3",
+      "name": "Sigma aura moment (calm)",
+      "title_known": false,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 14.71,
+      "bpm": 100,
+      "drop": null,
+      "lufs": -22.0,
+      "mood": [
+        "sigma",
+        "calm",
+        "cold",
+        "unbothered",
+        "aura"
+      ],
+      "best_for": [
+        "deadpan / unbothered na reaction",
+        "\"sigma\" na tingin sa camera",
+        "tahimik na background habang maraming salita"
+      ],
+      "avoid_for": [
+        "hype/chaos"
+      ],
+      "loop": true,
+      "source": "user upload ('Sigma aura moment')"
+    },
+    {
+      "file": "background-music/08_sigma_br-funk-cocky_88bpm.mp3",
+      "name": "Cold Sigma Aura (Brazilian funk)",
+      "title_known": false,
+      "lyrics": "Portuguese Brazilian-funk vocals (hindi malinaw; posibleng explicit — i-check muna)",
+      "language": "pt",
+      "duration": 11.06,
+      "bpm": 88,
+      "drop": 7.5,
+      "lufs": -6.1,
+      "mood": [
+        "sigma",
+        "funk",
+        "cocky",
+        "rizz",
+        "funny",
+        "drop"
+      ],
+      "best_for": [
+        "rizz / pa-cool na moment",
+        "cocky na reaction",
+        "maikling meme ending"
+      ],
+      "avoid_for": [
+        "emotional",
+        "pambatang audience (lyrics)"
+      ],
+      "loop": true,
+      "source": "user upload ('Patrick Bateman Cold Sigma Aura')"
+    },
+    {
+      "file": "background-music/09_comeback_quiet-to-drop_100bpm.mp3",
+      "name": "After being insulted (comeback drop)",
+      "title_known": false,
+      "lyrics": "instrumental",
+      "language": "none",
+      "duration": 10.81,
+      "bpm": 100,
+      "drop": 7.3,
+      "lufs": -14.8,
+      "mood": [
+        "comeback",
+        "revenge",
+        "aura",
+        "clapback",
+        "drop"
+      ],
+      "best_for": [
+        "bawi / clapback / payback",
+        "\"fought back\" — tahimik tapos BOOM",
+        "reveal sa dulo ng video"
+      ],
+      "avoid_for": [
+        "tuloy-tuloy na hype mula umpisa"
+      ],
+      "loop": false,
+      "source": "user upload (cover: 'After being insulted', Peaky Blinders edit)"
     },
     {
       "file": "sounds/music/ref_speed_wwe_music.m4a",
@@ -31,9 +271,20 @@
       "bpm": null,
       "drop": null,
       "lufs": -15.4,
-      "mood": ["hype", "chaos", "funny", "action"],
-      "best_for": ["chaotic IRL moments", "away/fight/takbuhan", "mahabang clip (56s, puwedeng i-loop)"],
-      "avoid_for": ["emotional na eksena"],
+      "mood": [
+        "hype",
+        "chaos",
+        "funny",
+        "action"
+      ],
+      "best_for": [
+        "chaotic IRL moments",
+        "away/fight/takbuhan",
+        "mahabang clip (56s, puwedeng i-loop)"
+      ],
+      "avoid_for": [
+        "emotional na eksena"
+      ],
       "loop": true,
       "source": "audio ng reference #3 (may Deagzz SFX + crowd; copyrighted)"
     }

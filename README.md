@@ -192,8 +192,18 @@ Bawat kanta ay naka-catalog sa `background-music/library.json`: mood, BPM, haba,
 
 | File | Mood | BPM | Drop | Bagay sa |
 |---|---|---|---|---|
-| `01_aura_suelta-el-miedo_108bpm.mp3` | aura, emotional, cinematic | 108 | 14.72s | aura/respect moments, pagkikita sa sikat, ending reveal |
+| `01_aura_suelta-el-miedo_108bpm.mp3` | aura, emotional, cinematic | 108 | 14.72s | pagkikita sa sikat, emotional, ending reveal |
+| `02_aura_phonk-hyper-slowed_102bpm.mp3` | aura, phonk, dark, flex | 102 | 6.7s | aura moment, slow-mo, dominating |
+| `03_hype_funk-chaos_97bpm.mp3` | hype, chaos, funny, shock | 97 | 4.78s | kalokohan, gulat/scare, mabilis na edit |
+| `04_fight_hard-phonk_136bpm.mp3` | fight, intense, sports | 136 | 13.15s | away, wrestling, kompetisyon |
+| `05_tension_beat-switch_88bpm.mp3` | tension, drama, confrontation | 88 | 11.5s | harapan, "wait for it", before→after |
+| `06_flex_cool-chill_94bpm.mp3` | flex, cool, chill, luxury | 94 | 17.0s | kotse/pera/luxury, relaxed na kwentuhan |
+| `07_sigma_calm-cold_100bpm.mp3` | sigma, calm, unbothered | 100 | – | deadpan reaction, maraming salita |
+| `08_sigma_br-funk-cocky_88bpm.mp3` | sigma, funk, cocky, rizz | 88 | 7.5s | rizz/cocky moment (⚠️ may Portuguese lyrics) |
+| `09_comeback_quiet-to-drop_100bpm.mp3` | comeback, revenge, aura | 100 | 7.3s | clapback/payback, tahimik tapos BOOM |
 | `sounds/music/ref_speed_wwe_music.m4a` | hype, chaos, funny | – | – | chaotic IRL, mahabang clip |
+
+Puwedeng maraming mood: `--mood aura,comeback` (mas mataas ang priority ng nauna).
 
 Gamit:
 ```bash

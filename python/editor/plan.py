@@ -274,35 +274,42 @@ def hype_moment(flashes: list[dict], ending: dict | None, total: float) -> float
     return 0.7 * total
 
 
+def _placement(song: dict, hype: float) -> dict:
+    """Saan magsisimula ang kanta para tumama ang drop sa climax (hype)."""
+    drop, dur = song.get("drop"), song.get("duration") or 0
+    if drop is None:
+        return {}
+    if hype >= drop:
+        if song.get("loop", True) and dur:
+            return {"start": round((drop - hype) % dur, 3)}  # naka-loop: walang katahimikan sa umpisa
+        return {"delay": round(hype - drop, 3)}            # magsisimula ang kanta mamaya
+    return {"start": round(drop - hype, 3)}                # laktawan ang simula ng kanta
+
+
 def choose_music(music: str | None, mood: str | None, hype: float, total: float) -> dict | None:
     """--music <path>  -> eksaktong file.
-    --music auto / --mood X -> pipili sa background-music/library.json ayon sa mood,
+    --music auto / --mood X[,Y] -> pipili sa background-music/library.json ayon sa mood,
     at itatapat ang 'drop' ng kanta sa climax ng video."""
+    lib = _library()
     if music and music != "auto":
-        song = next((x for x in _library() if x["file"] == music), None)
+        song = next((x for x in lib if x["file"] == music), None)
         if not song:
             return {"file": music, "volume": 0.18}
-        songs = [song]
     else:
-        songs = _library()
-        if not songs:
+        if not lib or (not mood and music != "auto"):
             return None
-        if mood:
-            tagged = [x for x in songs if mood in x.get("mood", [])]
-            songs = tagged or songs
-        elif music != "auto":
-            return None
-        # mas gusto ang may drop na kasya bago ang climax
-        songs = sorted(songs, key=lambda x: (x.get("drop") is None, abs((x.get("drop") or 0) - hype)))
-    song = songs[0]
+        moods = [m.strip() for m in (mood or "").split(",") if m.strip()]
+
+        def score(x):
+            tags = x.get("mood", [])
+            hits = sum((len(moods) - i) * 2 for i, m in enumerate(moods) if m in tags)
+            has_drop = x.get("drop") is not None
+            silence = _placement(x, hype).get("delay", 0.0)
+            return (-hits, not has_drop, silence)
+        song = sorted(lib, key=score)[0]
     out = {"file": song["file"], "loop": song.get("loop", True),
            "volume": round(min(10 ** ((BED_LUFS - song.get("lufs", -16)) / 20), 1.0), 3), "duck": 0.35}
-    drop = song.get("drop")
-    if drop is not None:
-        if hype >= drop:
-            out["delay"] = round(hype - drop, 3)   # simulan ang kanta mamaya para tumama ang drop
-        else:
-            out["start"] = round(drop - hype, 3)   # laktawan ang simula ng kanta
+    out.update(_placement(song, hype))
     out["name"] = song.get("name", "")
     return out
 
