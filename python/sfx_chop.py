@@ -110,7 +110,7 @@ def _guess(f: dict) -> str:
     return "misc"
 
 
-def chop(src: Path, db: float, min_sil: float, min_len: float) -> None:
+def chop(src: Path, db: float, min_sil: float, min_len: float, cuts: list[float] | None = None) -> None:
     if CHOP.exists():
         shutil.rmtree(CHOP)
     CHOP.mkdir(parents=True)
@@ -119,6 +119,8 @@ def chop(src: Path, db: float, min_sil: float, min_len: float) -> None:
         p = 20 * np.log10(np.abs(x).max() + 1e-9)
         db = p - 45
     segs = _segments(x, db, min_sil, min_len)
+    for c in sorted(cuts or []):  # manual na hiwa para sa magkakadikit na sounds
+        segs = [p for a, b in segs for p in (((a, c), (c, b)) if a < c < b else ((a, b),))]
     print(f"{len(segs)} na sound ang nahanap (threshold {db:.0f} dBFS)")
     out = []
     has_video = any(s.get("codec_type") == "video" and s.get("disposition", {}).get("attached_pic", 0) == 0
@@ -181,6 +183,42 @@ def _preview(segs: list[dict], has_video: bool) -> None:
         t.unlink()
 
 
+def fingerprint(path: Path) -> tuple[np.ndarray, float]:
+    """Hugis ng tunog: lakas sa 24 frequency bands x 32 time steps (para sa duplicate check)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True, check=True).stdout
+    m = np.frombuffer(raw, np.float32)
+    a = np.abs(m)
+    keep = np.where(a > a.max() * 0.01)[0]  # tanggalin ang katahimikan sa simula/dulo (-40 dB)
+    if len(keep):
+        m = m[keep[0]:keep[-1] + 1]
+    dur = len(m) / 16000
+    w, hop = 512, 256
+    m = np.pad(m, (0, max(0, w - len(m))))
+    fr = np.stack([m[i:i + w] for i in range(0, len(m) - w + 1, hop)])
+    S = np.abs(np.fft.rfft(fr * np.hanning(w), axis=1)) ** 2
+    edges = np.unique(np.geomspace(2, S.shape[1] - 1, 25).astype(int))
+    B = np.stack([S[:, a:b].sum(1) for a, b in zip(edges[:-1], edges[1:])], 1)
+    B = np.log10(B + 1e-10)
+    idx = np.linspace(0, len(B) - 1, 32)
+    B = np.stack([np.interp(idx, np.arange(len(B)), B[:, k]) for k in range(B.shape[1])], 1).ravel()
+    B = (B - B.mean()) / (B.std() + 1e-9)
+    return B, dur
+
+
+def find_duplicate(path: Path, others: list[Path], thresh: float = 0.9) -> tuple[Path, float] | None:
+    fp, d = fingerprint(path)
+    best = None
+    for o in others:
+        fo, do = fingerprint(o)
+        if not (0.7 < d / max(do, 1e-3) < 1.43) or len(fo) != len(fp):
+            continue
+        sim = float(np.dot(fp, fo) / len(fp))
+        if sim >= thresh and (best is None or sim > best[1]):
+            best = (o, sim)
+    return best
+
+
 def apply() -> None:
     data = json.loads((CHOP / "segments.json").read_text())
     used: dict[str, int] = {}
@@ -192,6 +230,10 @@ def apply() -> None:
     for s in data["segments"]:
         name = (s.get("name") or s["guess"]).strip().lower().replace(" ", "-")
         if name == "skip":
+            continue
+        dup = find_duplicate(CHOP / f"{s['id']}.wav", sorted(SFX_DIR.glob("*.wav")))
+        if dup:
+            print(f"  {s['id']} -> DUPLICATE ng {dup[0].name} ({dup[1]:.0%}), hindi isinama")
             continue
         n = used.get(name, 0) + 1
         used[name] = n
@@ -213,9 +255,11 @@ def main() -> None:
     c.add_argument("--db", type=float, default=None, help="silence threshold sa dBFS (default: peak - 45)")
     c.add_argument("--min-silence", type=float, default=0.25)
     c.add_argument("--min-len", type=float, default=0.05)
+    c.add_argument("--cuts", type=lambda v: [float(t) for t in v.split(",")], default=None,
+                   help="dagdag na hiwa (segundo), hal. 2.8,4.12 para sa magkakadikit na sounds")
     sub.add_parser("apply")
     a = ap.parse_args()
-    chop(a.src, a.db, a.min_silence, a.min_len) if a.cmd == "chop" else apply()
+    chop(a.src, a.db, a.min_silence, a.min_len, a.cuts) if a.cmd == "chop" else apply()
 
 
 if __name__ == "__main__":

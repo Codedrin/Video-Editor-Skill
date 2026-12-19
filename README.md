@@ -213,3 +213,16 @@ python3 python/edit.py all raw-videos/x.mp4 --name x --music auto
 Awtomatikong itinatapat ng editor ang **drop** ng kanta sa climax ng video (simula ng ending, o ang flash na malapit sa 70%), nilele-level ang volume ayon sa LUFS, at hinihinaan habang may nagsasalita.
 
 **Pagdagdag ng bagong kanta:** ilagay sa `background-music/` na may pangalang `NN_mood_pangalan_BPMbpm.mp3`, tapos magdagdag ng entry sa `library.json` (o ipagawa kay Claude — pakikinggan/i-a-analyze niya ang BPM, drop, lyrics at mood).
+
+
+## SFX compilation → hiwa-hiwalay na sound effects (`python/sfx_chop.py`)
+
+```bash
+python3 python/sfx_chop.py chop compilation.mp3            # hahatiin sa tahimik na pagitan
+python3 python/sfx_chop.py chop comp.mp3 --db -64 --min-silence 0.01 --cuts 2.8,4.12   # magkakadikit na sounds
+# i-edit ang "name" sa sounds/sfx/_chop/segments.json (o "skip"), tapos:
+python3 python/sfx_chop.py apply
+```
+- Bawat sound ay ini-normalize sa -3 dBFS at pinapangalanang `<uri>_<detalye>_NN.wav`.
+- **Duplicate check:** bago isama, ikinukumpara ang "fingerprint" ng tunog sa lahat ng nasa `sounds/sfx/` (kahit iba ang lakas, format o may konting katahimikan). Kapag ≥90% pareho, hindi na isasama.
+- Ang unang salita ng pangalan ang uri na ginagamit ng editor: `whoosh`, `impact`, `pop`, `ding`, `riser`, `typing`, `flash`, `glitch`.
