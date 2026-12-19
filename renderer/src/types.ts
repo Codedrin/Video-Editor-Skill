@@ -60,7 +60,18 @@ export type TitleCard = { start: number; end: number; line1: string; line2?: str
 
 export type Zoom = { start: number; end: number; scale: number; x?: number; y?: number };
 
-export type Ending = { start: number; text: string; emoji: string; src?: string | null; color: ColorName };
+export type Ending = {
+  start: number;
+  text: string;
+  emoji: string;
+  src?: string | null;
+  color: ColorName;
+  style?: "emoji" | "skull"; // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2)
+  freeze?: boolean; // i-freeze ang video sa simula ng ending
+};
+
+// Buong-frame na kulay (hal. pula sa *FAILED*, berde sa *PERFECT*)
+export type Tint = { start: number; end: number; color: ColorName; strength?: number };
 
 export type EditPlan = {
   name: string;
@@ -81,4 +92,5 @@ export type EditPlan = {
   titleCards: TitleCard[];
   zooms: Zoom[];
   ending: Ending | null;
+  tints?: Tint[];
 };

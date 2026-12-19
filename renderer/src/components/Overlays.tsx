@@ -236,7 +236,65 @@ export const Watermark: React.FC<{ text: string }> = ({ text }) => {
 };
 
 // ------------------------------------------------------------ Ending (emoji + punchline + fade)
-export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string } } & P> = ({ e, palette }) => {
+// Puting flat na skull & crossbones (gaya ng ending ng Deagzz)
+export const SkullIcon: React.FC<{ size: number }> = ({ size }) => (
+  <svg width={size} height={size} viewBox="0 0 100 100">
+    <g stroke="#fff" strokeWidth={9} strokeLinecap="round">
+      <line x1={18} y1={62} x2={82} y2={92} />
+      <line x1={82} y1={62} x2={18} y2={92} />
+    </g>
+    <g fill="#fff">
+      {[[15, 58], [12, 66], [85, 58], [88, 66], [15, 96], [12, 88], [85, 96], [88, 88]].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={6} />
+      ))}
+      <path d="M50 8 C28 8 18 23 18 40 C18 52 24 58 31 61 L31 70 C31 74 34 76 38 76 L62 76 C66 76 69 74 69 70 L69 61 C76 58 82 52 82 40 C82 23 72 8 50 8 Z" />
+    </g>
+    <g fill="#111">
+      <ellipse cx={37} cy={42} rx={9} ry={10} />
+      <ellipse cx={63} cy={42} rx={9} ry={10} />
+      <path d="M50 52 L45 61 L55 61 Z" />
+      <rect x={40} y={67} width={2.6} height={9} rx={1} />
+      <rect x={48.7} y={67} width={2.6} height={9} rx={1} />
+      <rect x={57.4} y={67} width={2.6} height={9} rx={1} />
+    </g>
+  </svg>
+);
+
+const SkullEnding: React.FC<{ e: { start: number; text: string; color: string } } & P> = ({ e, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height, durationInFrames } = useVideoConfig();
+  const t = frame / fps;
+  const s = spring({ frame: frame - Math.round((e.start + 0.1) * fps), fps, config: { damping: 8, stiffness: 220 } });
+  const size = 0.17 * width;
+  const color = resolveColor(e.color, palette);
+  const px = 0.068 * width;
+  const shake = t - e.start < 0.25 ? Math.sin(frame * 3.1) * 0.012 * width * (1 - (t - e.start) / 0.25) : 0;
+  const flicker = 0.92 + 0.08 * Math.sin((t - e.start) * 9);
+  const shown = Math.floor(interpolate(t, [e.start + 0.25, e.start + 0.8], [0, e.text.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const vig = interpolate(t, [e.start, e.start + 0.3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const fade = interpolate(frame, [durationInFrames - Math.round(0.5 * fps), durationInFrames - 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ opacity: vig, background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 35%, rgba(0,0,0,0.75) 100%)" }} />
+      <div style={{ position: "absolute", left: width / 2 - size / 2 + shake, top: 0.47 * height - size / 2, transform: `scale(${s})`, opacity: flicker, filter: "drop-shadow(0 0 18px rgba(255,255,255,0.8)) drop-shadow(0 0 40px rgba(255,255,255,0.35))" }}>
+        <SkullIcon size={size} />
+      </div>
+      {e.text ? (
+        <div style={{ position: "absolute", top: 0.62 * height, left: 0, right: 0, textAlign: "center", transform: "translateY(-50%)", fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: Math.min(px, (0.9 * width) / (e.text.length * 0.72)), letterSpacing: "0.03em", color, textShadow: textGlow(color, px, true), whiteSpace: "nowrap" }}>
+          {e.text.slice(0, shown)}
+        </div>
+      ) : null}
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+    </AbsoluteFill>
+  );
+};
+
+export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string } } & P> = ({ e, palette }) => {
+  if (e.style === "skull") return <SkullEnding e={e} palette={palette} />;
+  return <EmojiEnding e={e} palette={palette} />;
+};
+
+const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string } } & P> = ({ e, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;

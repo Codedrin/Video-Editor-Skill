@@ -226,3 +226,21 @@ python3 python/sfx_chop.py apply
 - Bawat sound ay ini-normalize sa -3 dBFS at pinapangalanang `<uri>_<detalye>_NN.wav`.
 - **Duplicate check:** bago isama, ikinukumpara ang "fingerprint" ng tunog sa lahat ng nasa `sounds/sfx/` (kahit iba ang lakas, format o may konting katahimikan). Kapag ≥90% pareho, hindi na isasama.
 - Ang unang salita ng pangalan ang uri na ginagamit ng editor: `whoosh`, `impact`, `pop`, `ding`, `riser`, `typing`, `flash`, `glitch`.
+
+
+## Skull ending ☠️ at attempt counter (mula sa references batch 2)
+
+```bash
+# skull ending (default kapag walang --ending-emoji): ☠️ + orange-red na text, madilim/B&W na video
+python3 python/edit.py all raw-videos/x.mp4 --name x --ending "BRO WILL REMEMBER" --freeze-end
+
+# emoji ending (dati): --ending "KINDEST EVER" --ending-emoji ❤️   (o --ending-style emoji)
+
+# attempt counter: oras lang = bagong attempt, oras=resulta = failed / almost / perfect / success / failed-again
+python3 python/edit.py all raw-videos/x.mp4 --name x \
+    --attempts "8.8,10.1=failed,13.9,15.2=almost,18.9,21.5=perfect" --ending "BRO CAN DO ANYTHING"
+```
+- Attempt labels: `*FIRST ATTEMPT*` (green) → `*SECOND ATTEMPT*` (yellow) → `*THIRD ATTEMPT*` (red)..., maliit na typing text sa itaas (Y 0.10).
+- `failed` = pulang tint + impact, `perfect` = berdeng tint + shimmer, `almost` = cyan. Puwede ring sariling text: `12.5=SO CLOSE`.
+- Sa `edit.json`: `ending.style: "skull"`, `ending.freeze: true`, at `tints: [{"start", "end", "color", "strength"}]` para sa kahit anong full-frame na kulay.
+- Mabilis na preview ng ilang frame: `cd renderer && node stills.mjs ../renderer/public/work/<name>/edit.json /tmp/out 5,10,20`

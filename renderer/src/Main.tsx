@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Easing, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Freeze, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Captions } from "./components/Captions";
 import {
   ArrowView,
@@ -11,8 +11,8 @@ import {
   TitleCardView,
   Watermark,
 } from "./components/Overlays";
-import { loadFonts } from "./style";
-import type { EditPlan, Flash } from "./types";
+import { loadFonts, resolveColor } from "./style";
+import type { EditPlan, Flash, Tint } from "./types";
 
 loadFonts();
 
@@ -78,12 +78,22 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
 
   const e = plan.ending;
   if (e && t >= e.start) {
-    // ending: blur + darken + mabagal na zoom-in
     const k = interpolate(t, [e.start, e.start + 0.3], [0, 1], clamp);
-    blur = Math.max(blur, 7 * k);
-    bright = bright * (1 - 0.32 * k);
-    scale = Math.max(scale, 1 + 0.06 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
+    if (e.style === "skull") {
+      // skull ending: halos B&W, madilim, konting blur, mabagal na zoom-in
+      gray = Math.max(gray, 0.85 * k);
+      blur = Math.max(blur, 3 * k);
+      bright = bright * (1 - 0.42 * k);
+      scale = Math.max(scale, 1.04 + 0.08 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
+    } else {
+      // ending: blur + darken + mabagal na zoom-in
+      blur = Math.max(blur, 7 * k);
+      bright = bright * (1 - 0.32 * k);
+      scale = Math.max(scale, 1 + 0.06 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
+    }
   }
+  const video = <OffthreadVideo src={staticFile(plan.video)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />;
+  const frozen = e && e.freeze && t >= e.start ? <Freeze frame={Math.round(e.start * fps)}>{video}</Freeze> : video;
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#000" }}>
@@ -94,7 +104,7 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
           filter: `grayscale(${gray}) blur(${blur}px) brightness(${bright}) hue-rotate(${hue}deg)`,
         }}
       >
-        <OffthreadVideo src={staticFile(plan.video)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        {frozen}
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -117,11 +127,28 @@ const FlashLayer: React.FC<{ flashes: Flash[] }> = ({ flashes }) => {
   );
 };
 
+// Buong-frame na color tint (pula sa FAILED, berde sa PERFECT): mabilis pumasok/lumabas
+const TintLayer: React.FC<{ tints: Tint[]; palette: Record<string, string> }> = ({ tints, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {tints.map((x, i) => {
+        if (t < x.start || t > x.end) return null;
+        const a = interpolate(t, [x.start, x.start + 0.06, x.end - 0.12, x.end], [0, 1, 1, 0], clamp) * (x.strength ?? 0.55);
+        return <AbsoluteFill key={i} style={{ backgroundColor: resolveColor(x.color, palette), opacity: a, mixBlendMode: "color" }} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
 export const Main: React.FC<{ plan: EditPlan }> = ({ plan }) => {
   const p = plan.colors ?? {};
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <VideoLayer plan={plan} />
+      <TintLayer tints={plan.tints ?? []} palette={p} />
       {/* 2. highlights */}
       {plan.ellipses.map((e, i) => <EllipseView key={`el${i}`} e={e} palette={p} />)}
       {plan.circles.map((c, i) => <CircleView key={`c${i}`} c={c} palette={p} />)}

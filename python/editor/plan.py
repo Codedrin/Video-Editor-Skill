@@ -314,16 +314,74 @@ def choose_music(music: str | None, mood: str | None, hype: float, total: float)
     return out
 
 
+# ---------------------------------------------------------------- attempt counter
+ORDINAL = ["FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH", "SIXTH", "SEVENTH", "EIGHTH", "NINTH", "TENTH"]
+ATTEMPT_COLORS = ["green", "yellow", "red", "magenta", "cyan"]
+RESULTS = {  # label, kulay ng text, kulay ng tint (None = walang tint), SFX
+    "failed": ("FAILED", "red", "red", ["impact", "whoosh"]),
+    "fail": ("FAILED", "red", "red", ["impact", "whoosh"]),
+    "almost": ("ALMOST", "cyan", None, ["whoosh"]),
+    "perfect": ("PERFECT", "green", "green", ["flash", "ding"]),
+    "success": ("SUCCESS", "green", "green", ["flash", "ding"]),
+    "failed-again": ("FAILED AGAIN", "red", "red", ["impact", "whoosh"]),
+}
+ATTEMPT_Y = 0.10  # gaya ng reference: maliit na typing text sa itaas
+ATTEMPT_SIZE = 0.68
+
+
+def _label_caption(text: str, start: float, end: float, color: str) -> dict:
+    words = f"*{text}*".split()
+    return {"start": round(start, 3), "end": round(end, 3), "y": ATTEMPT_Y, "style": "action", "typing": True,
+            "size": ATTEMPT_SIZE, "lines": [[{"text": w, "start": round(start, 3), "end": round(end, 3), "color": color}
+                                              for w in words]]}
+
+
+def build_attempts(spec: str | None, total: float) -> tuple[list[dict], list[dict], list[tuple[float, list[str]]]]:
+    """--attempts "8.8,10.1=failed,13.9,16.4=failed,18.9,21.5=perfect"
+    oras lang = bagong attempt ("*FIRST ATTEMPT*", "*SECOND ATTEMPT*", ...)
+    oras=resulta = failed / almost / perfect / success / failed-again (o kahit anong text, hal. 12=SO CLOSE)."""
+    if not spec:
+        return [], [], []
+    events = []
+    for part in spec.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        t, _, res = part.partition("=")
+        events.append((float(t), res.strip()))
+    events.sort()
+    caps, tints, sfx = [], [], []
+    n = 0
+    for i, (t, res) in enumerate(events):
+        nxt = events[i + 1][0] if i + 1 < len(events) else total
+        if not res:
+            label = f"{ORDINAL[n]} ATTEMPT" if n < len(ORDINAL) else f"ATTEMPT #{n + 1}"
+            caps.append(_label_caption(label, t, nxt, ATTEMPT_COLORS[n % len(ATTEMPT_COLORS)]))
+            sfx.append((t, ["typing"]))
+            n += 1
+        else:
+            label, color, tint, kinds = RESULTS.get(res.lower(), (res.upper(), "yellow", None, ["whoosh"]))
+            end = min(nxt, t + 1.4)
+            caps.append(_label_caption(label, t, end, color))
+            if tint:
+                tints.append({"start": round(t, 3), "end": round(min(end, t + 0.6), 3), "color": tint})
+            sfx.append((t, kinds))
+    return caps, tints, sfx
+
+
 FLASH_SFX = {"white": ["whoosh", "flash"], "red": ["impact", "whoosh"], "green": ["whoosh", "pop"],
              "bw": ["whoosh"], "yellow": ["whoosh"], "magenta": ["impact"], "blur": ["whoosh"],
              "glitch": ["glitch", "whoosh"]}
 
 
-def build_sfx(flashes, emojis, ending, sfx_lib) -> list[dict]:
+def build_sfx(flashes, emojis, ending, sfx_lib, extra=()) -> list[dict]:
     out, counters = [], {k: 0 for k in sfx_lib}
 
-    def take(kinds):
+    def take(kinds, prefer=None):
         for k in kinds:
+            pick = [f for f in sfx_lib.get(k, []) if prefer and prefer in f]
+            if pick:
+                return pick[0]
             if sfx_lib.get(k):
                 f = sfx_lib[k][counters[k] % len(sfx_lib[k])]
                 counters[k] += 1
@@ -338,7 +396,17 @@ def build_sfx(flashes, emojis, ending, sfx_lib) -> list[dict]:
         s = take(["pop"])
         if s:
             out.append({"time": e["start"], "file": s, "volume": 0.6})
-    if ending:
+    for t, kinds in extra:
+        s = take(kinds, "shimmer" if kinds[0] == "flash" else None)
+        if s:
+            out.append({"time": max(t - 0.03, 0), "file": s, "volume": 0.7 if kinds[0] == "typing" else 0.85})
+    if ending and ending.get("style") == "skull":
+        # skull: whoosh papasok + mabigat na impact sa mismong paglabas ng skull
+        for kinds, pref, dt, vol in ((["whoosh"], "deep", -0.15, 0.8), (["impact"], None, 0.08, 1.0)):
+            s = take(kinds, pref)
+            if s:
+                out.append({"time": max(ending["start"] + dt, 0), "file": s, "volume": vol})
+    elif ending:
         s = take(["whoosh", "impact"])
         if s:
             out.append({"time": max(ending["start"] - 0.1, 0), "file": s, "volume": 0.9})
@@ -348,7 +416,8 @@ def build_sfx(flashes, emojis, ending, sfx_lib) -> list[dict]:
 # ---------------------------------------------------------------- main
 def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text: str | None,
                ending_emoji: str | None, ending_color: str, music: str | None,
-               mood: str | None = None) -> dict:
+               mood: str | None = None, ending_style: str | None = None, attempts: str | None = None,
+               freeze_end: bool = False) -> dict:
     total = duration(video)
     fps = cfg.get("output_fps", 30)
     caps = build_captions(words, total)
@@ -358,17 +427,28 @@ def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text
     emojis = build_emojis(caps)
 
     ending = None
-    if ending_text or ending_emoji:
+    style = ending_style or ("emoji" if ending_emoji else "skull")
+    if ending_text or ending_emoji or ending_style:
         ending = {
             "start": round(max(total - 2.5, 0), 3),
             "text": f"*{ending_text.upper()}*" if ending_text else "",
-            "emoji": ending_emoji or "",
-            "color": ending_color,
+            "emoji": ending_emoji if style == "emoji" and ending_emoji else "",
+            "color": ending_color or ("#FF5A1F" if style == "skull" else "green"),
+            "style": style,
+            "freeze": freeze_end,
         }
         caps = [c for c in caps if c["start"] < ending["start"]]
         for c in caps:
             c["end"] = min(c["end"], ending["start"])
         emojis = [e for e in emojis if e["start"] < ending["start"] - 0.3]
+
+    att_caps, tints, att_sfx = build_attempts(attempts, total)
+    if att_caps:
+        caps = sorted(caps + att_caps, key=lambda c: c["start"])
+        if ending:
+            caps = [c for c in caps if c["start"] < ending["start"]]
+            for c in caps:
+                c["end"] = min(c["end"], ending["start"])
 
     sfx_lib = list_sfx()
     return {
@@ -390,7 +470,8 @@ def build_plan(name: str, video: Path, words: list[dict], cfg: dict, ending_text
         "titleCards": [],
         "zooms": [],
         "ending": ending,
-        "sfx": build_sfx(flashes, emojis, ending, sfx_lib),
+        "tints": tints,
+        "sfx": build_sfx(flashes, emojis, ending, sfx_lib, att_sfx),
         "music": choose_music(music, mood, hype_moment(flashes, ending, total), total),
         "sceneCuts": cuts,
     }

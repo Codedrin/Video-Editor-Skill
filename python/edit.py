@@ -52,7 +52,8 @@ def cmd_all(a) -> None:
     print(f"  {len(words)} na salita")
 
     step("3/5 Pinaplano ang edit (captions, emoji, flashes, SFX)")
-    p = plan.build_plan(a.name, prepped, words, cfg, a.ending, a.ending_emoji, a.ending_color, a.music, a.mood)
+    p = plan.build_plan(a.name, prepped, words, cfg, a.ending, a.ending_emoji, a.ending_color, a.music, a.mood,
+                        a.ending_style, a.attempts, a.freeze_end)
     emoji.resolve_emojis(p)
     common.write_json(wd / "edit.json", p)
     print(f"  edit.json: {len(p['captions'])} captions, {len(p['emojis'])} emoji, "
@@ -101,7 +102,12 @@ def main() -> None:
     a.add_argument("--mood", help="aura | emotional | hype | chaos | funny ... (pipili ng kanta sa library ayon dito)")
     a.add_argument("--ending", help="punchline sa dulo, hal. 'KINDEST STREAMER EVER'")
     a.add_argument("--ending-emoji", help="emoji sa dulo, hal. ❤️ 😂 😭")
-    a.add_argument("--ending-color", default="green", choices=["green", "red", "yellow", "magenta", "white", "cyan"])
+    a.add_argument("--ending-color", default=None,
+                   help="green/red/yellow/magenta/white/cyan/orange o #hex (default: orange-red sa skull, green sa emoji)")
+    a.add_argument("--ending-style", choices=["skull", "emoji"],
+                   help="skull = ☠️ + madilim/B&W (default kapag walang --ending-emoji)")
+    a.add_argument("--freeze-end", action="store_true", help="i-freeze ang video habang ending")
+    a.add_argument("--attempts", help="attempt counter, hal. '8.8,10.1=failed,13.9,15.2=almost,18.9,21.5=perfect'")
     a.add_argument("--hold-end", type=float, default=0.0,
                    help="i-freeze ang huling frame nang N segundo para sa ending (hal. 2)")
     a.add_argument("--plan-only", action="store_true", help="gumawa lang ng edit.json, huwag i-render")
