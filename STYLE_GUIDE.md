@@ -217,6 +217,33 @@ Dadagdagan pa ito kapag may bagong sample.
 5. **Mabilis ang takbo ng mahabang kuwento:** nilalaktawan ang paghahanap, paglinis at biyahe gamit ang asterisk captions at mapa.
 6. **Dalawang creator ang pinagsama**, kaya dalawang audience ang naaabot.
 
+## References #5–#11 (batch 2)
+
+| # | File | Haba | Cuts | Pace | Kwento |
+|---|---|---|---|---|---|
+| 5 | `Jamal_Would_Be_So_Proud.mp4` | 53s | 9 | mabagal (mahahabang dance takes) | sumayaw si Speed kasama ang Chinese dance crew → "2025 vs 2026" |
+| 6 | `Bro_Became_NPC_In_His_Own_Stream.mp4` | 44s | 13 | katamtaman | may random kid na umagaw ng stream, fan girl |
+| 7 | `He_Will_Remember_This_For_Sure.mp4` | 42s | 28 | mabilis | Speed vs robot na laging bumabangon |
+| 8 | `Nobody_Cared_In_2024_But_Now.mp4` | 22s | 13 | mabilis | 2024: walang pumansin ("IGNORED") → 2026: dagsa ang tao |
+| 9 | `Bro_Raced_The_Fastest_Robot_In_China.mp4` | 60s | 45 | pinakamabilis | karera vs robot, "they said I lost" → instant replay → nanalo |
+| 10 | `Unc_Really_Cares_For_Speed.mp4` | 41s | 18 | katamtaman | binigyan ng $5000 na phone ni "Unc" → wholesome ending |
+| 11 | `Its_Crazy_How_Quick_He_Learned_That.mp4` | 25s | 11 | mabilis | first / second / third attempt → PERFECT |
+
+### Mga bagong teknik (wala pa sa unang 4 references)
+1. **Attempt counter** — `*FIRST ATTEMPT*` → `*FAILED*` (red tint) → `*SECOND ATTEMPT*` → `*ALMOST*` → `*THIRD ATTEMPT*` → `*PERFECT*` (green). Ginagawang mini-kwento ang paulit-ulit na subok (#11, #9).
+2. **Then vs now** — `*ISHOWSPEED IN 2024/2025*` sa malabo/overexposed/B&W na kuha, tapos `*ISHOWSPEED IN 2026*` (green, sa taas) sa malinaw na kuha (#5, #8). Malakas na hook: contrast.
+3. **Buong-frame na color tint** (hindi lang flash): green tint sa "YES!" / "W UNC", red tint sa `*FAILED*`, yellow tint sa "AHHHH!" — 0.3–0.6s, kasabay ng emotion ng salita.
+4. **Skull ending** ☠️ — freeze o dark vignette + skull sa gitna + `*BRO WILL REMEMBER*` / `*SPEED FOR A REASON*` / `*BRO CAN DO ANYTHING*`. Ito ang default na ending style sa batch na ito (4 sa 7).
+5. **Label + arrow sa tao** — `*RANDOM KID*` na may pulang arrow papunta sa mukha (#6); green na bilog + `*ASKING SPEED TO JOIN*` (#5); maliit na `(NPC)` sa ibabaw ng caption (#9).
+6. **Instant replay** — `*INSTANT REPLAY*` + overexposed/white-washed na slow-mo, tapos green flash, bago ang reveal (#9).
+7. **Chat overlay** — screenshot ng live chat ("YOU LOST TO A ROBOT") bilang ebidensya ng conflict (#9).
+8. **Emoji sa tabi ng caption**: 🥶 "MOVING LIKE MICHAL JACKSON", 😂 sa "RANDOM KID", 🩷 sa "UNC IS SO SWEET", malaking dilaw na **?** kapag nalilito.
+9. **Pacing ayon sa content**: sayaw = mahahabang takes (9 cuts/53s); karera/away = 0.75 cut bawat segundo.
+
+### Mga natutunan sa titles
+- Ang title ay **hindi** naglalarawan ng video — nagbibigay ito ng opinyon o tanong: "Jamal would be so proud", "He will remember this for sure", "Nobody cared in 2024 but now...", "Unc really cares for speed".
+- Maraming "Bro ..." at may "..." o "!!!" sa dulo para may curiosity.
+
 ## Mga laging pareho (ang "Deagzz formula")
 
 1. **Hook sa unang 1–2 segundo:** isang linyang nagpapakilala ng kuwento ("we have something here", "this is the girl from the boat").
