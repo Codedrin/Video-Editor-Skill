@@ -127,7 +127,9 @@ def chop(src: Path, db: float, min_sil: float, min_len: float, cuts: list[float]
                     for s in json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-of", "json",
                                                         str(src)], capture_output=True, text=True).stdout)["streams"])
     for i, (a, b) in enumerate(segs, 1):
-        a2, b2 = max(a - 0.02, 0), b + 0.05
+        prev_end = segs[i - 2][1] if i > 1 else 0.0
+        next_start = segs[i][0] if i < len(segs) else len(x) / SR
+        a2, b2 = max(a - 0.02, prev_end), min(b + 0.05, next_start)  # huwag pumasok sa katabing sound
         y = x[int(a2 * SR):int(b2 * SR)].copy()
         fade = min(int(0.01 * SR), len(y) // 4)
         if fade:
