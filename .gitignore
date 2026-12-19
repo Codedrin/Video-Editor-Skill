@@ -4,3 +4,4 @@ renderer/public/emoji/
 __pycache__/
 *.pyc
 .venv/
+sounds/sfx/_chop/
