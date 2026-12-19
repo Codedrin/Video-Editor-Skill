@@ -8,13 +8,15 @@ const LINE_GAP = 1.12; // agwat ng linya, sa multiple ng font size
 const MAX_WIDTH = 0.88;
 const CHAR_W = 0.68; // sinukat: lapad ng isang letra (em) ng Montserrat Black uppercase + spacing
 
-const WordView: React.FC<{ w: Word; px: number; italic: boolean; palette: Record<string, string> }> = ({ w, px, italic, palette }) => {
+const WordView: React.FC<{ w: Word; px: number; italic: boolean; palette: Record<string, string>; chars?: number }> = ({ w, px, italic, palette, chars }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const startF = Math.round(w.start * fps);
-  if (frame < startF) return null; // hindi pa nasasabi: hindi pa kita (lumalaki ang linya mula sa gitna)
+  if (chars !== undefined) {
+    if (chars <= 0) return null;
+  } else if (frame < startF) return null; // hindi pa nasasabi: hindi pa kita (lumalaki ang linya mula sa gitna)
   const pop = spring({ frame: frame - startF, fps, config: { damping: 11, stiffness: 260, mass: 0.6 } });
-  const scale = interpolate(pop, [0, 1], [1.28, 1]);
+  const scale = chars !== undefined ? 1 : interpolate(pop, [0, 1], [1.18, 1]);
   const color = resolveColor(w.color, palette);
   return (
     <span
@@ -22,14 +24,15 @@ const WordView: React.FC<{ w: Word; px: number; italic: boolean; palette: Record
         display: "inline-flex",
         alignItems: "center",
         transform: `scale(${scale})`,
-        margin: `0 ${px * 0.14}px`,
+        margin: `0 ${px * 0.2}px`,
+        transformOrigin: "50% 60%",
         color,
         textShadow: textGlow(color, px, italic),
         fontStyle: italic ? "italic" : "normal",
       }}
     >
-      {w.text}
-      {w.src ? (
+      {chars !== undefined ? w.text.slice(0, chars) : w.text}
+      {w.src && (chars === undefined || chars >= w.text.length) ? (
         <Img src={staticFile(w.src)} style={{ height: px * 1.05, marginLeft: px * 0.2, filter: "drop-shadow(0 0 8px rgba(0,0,0,0.6))" }} />
       ) : null}
     </span>
@@ -46,6 +49,18 @@ const CaptionView: React.FC<{ c: Caption; palette: Record<string, string> }> = (
   const longest = Math.max(...c.lines.map((l) => l.reduce((n, w) => n + w.text.length + 1, 0) + (l.some((w) => w.src) ? 2 : 0)));
   const fit = (MAX_WIDTH * width) / (longest * CHAR_W);
   const px = Math.min(BASE_SIZE * width * (c.size ?? 1), fit);
+
+  // typing effect: lumalabas ang caption letra-letra (default sa *action* captions)
+  const typing = c.typing ?? c.style === "action";
+  const total = c.lines.reduce((n, l) => n + l.reduce((m, w) => m + w.text.length, 0), 0);
+  const typeDur = c.typeDuration ?? Math.min(0.6, 0.035 * total);
+  let budget = typing ? Math.floor(interpolate(t, [c.start, c.start + typeDur], [0, total], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })) : 0;
+  const charsFor = (w: Word) => {
+    if (!typing) return undefined;
+    const n = Math.min(budget, w.text.length);
+    budget -= n;
+    return n;
+  };
 
   // mabilis na fade-out sa huling 3 frames
   const out = interpolate(t, [c.end - 3 / fps, c.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -73,7 +88,7 @@ const CaptionView: React.FC<{ c: Caption; palette: Record<string, string> }> = (
           }}
         >
           {line.map((w, j) => (
-            <WordView key={j} w={w} px={px} italic={italic} palette={palette} />
+            <WordView key={j} w={w} px={px} italic={italic} palette={palette} chars={charsFor(w)} />
           ))}
         </div>
       ))}

@@ -35,7 +35,7 @@ def cmd_all(a) -> None:
     trim = (a.start, a.end) if a.start is not None and a.end is not None else None
 
     step("1/5 Inihahanda ang video (9:16, color grade)")
-    prep.prep([Path(s) for s in a.inputs], prepped, cfg, fit=a.fit, trim=trim)
+    prep.prep([Path(s) for s in a.inputs], prepped, cfg, fit=a.fit, trim=trim, hold_end=a.hold_end)
 
     step("2/5 Transcription (word timing)")
     words_path = wd / "words.json"
@@ -101,6 +101,8 @@ def main() -> None:
     a.add_argument("--ending", help="punchline sa dulo, hal. 'KINDEST STREAMER EVER'")
     a.add_argument("--ending-emoji", help="emoji sa dulo, hal. ❤️ 😂 😭")
     a.add_argument("--ending-color", default="green", choices=["green", "red", "yellow", "magenta", "white", "cyan"])
+    a.add_argument("--hold-end", type=float, default=0.0,
+                   help="i-freeze ang huling frame nang N segundo para sa ending (hal. 2)")
     a.add_argument("--plan-only", action="store_true", help="gumawa lang ng edit.json, huwag i-render")
 
     r = sub.add_parser("render", help="i-render ulit mula sa (na-edit na) edit.json")

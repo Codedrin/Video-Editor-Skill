@@ -19,6 +19,8 @@ export type Caption = {
   sentiment?: string;
   lines: Word[][];
   size?: number; // multiplier ng font size (default 1)
+  typing?: boolean; // letra-letrang paglabas (default: true kapag style = "action")
+  typeDuration?: number; // segundo
 };
 
 export type EmojiItem = {

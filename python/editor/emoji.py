@@ -22,7 +22,7 @@ FLUENT = {
     "🥺": "Pleading face", "😅": "Grinning face with sweat", "💔": "Broken heart",
     "🤝": "Handshake", "👑": "Crown", "🚀": "Rocket", "⚠️": "Warning", "❓": "Red question mark",
     "‼️": "Double exclamation mark", "💪": "Flexed biceps", "👏": "Clapping hands",
-    "🫡": "Saluting face", "😈": "Smiling face with horns", "🤑": "Money-mouth face",
+    "🫡": "Saluting face", "🤩": "Star-struck", "😈": "Smiling face with horns", "🤑": "Money-mouth face",
 }
 
 BASE = "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/"
@@ -43,8 +43,9 @@ def ensure_emoji(e: str) -> str | None:
         print(f"  ! walang 3D na bersyon ang emoji {e}; idagdag sa FLUENT sa emoji.py")
         return None
     folder = urllib.parse.quote(name)
-    file = name.lower().replace(" ", "_").replace("-", "_")
-    for path in (f"{folder}/3D/{file}_3d.png", f"{folder}/Default/3D/{file}_3d_default.png"):
+    files = {name.lower().replace(" ", "_").replace("-", "_"), name.lower().replace(" ", "_")}
+    paths = [p for f in files for p in (f"{folder}/3D/{f}_3d.png", f"{folder}/Default/3D/{f}_3d_default.png")]
+    for path in paths:
         try:
             with urllib.request.urlopen(BASE + path, timeout=30) as r:
                 dst.write_bytes(r.read())

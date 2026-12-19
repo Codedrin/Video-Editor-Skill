@@ -55,10 +55,13 @@ SFX_KEYS = {
     "whoosh": ["whoosh", "swoosh", "swish", "transition"],
     "flash": ["flash", "camera", "shutter"],
     "impact": ["impact", "boom", "hit", "punch", "bass", "thud"],
-    "pop": ["pop", "bubble", "click", "ding"],
+    "pop": ["pop", "bubble"],
+    "ding": ["ding", "bell", "chime"],
+    "typing": ["typing", "type", "keyboard"],
     "riser": ["riser", "rise", "build"],
     "glitch": ["glitch", "static"],
 }
+# NOTE: "click" ay sakop ng typing
 
 
 def _clean(w: str) -> str:

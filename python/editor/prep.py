@@ -93,7 +93,8 @@ def _grade_filter(cfg: dict, fit: str, face: str | None = None) -> str:
     )
 
 
-def prep_one(src: Path, dst: Path, cfg: dict, fit: str, trim: tuple[float, float] | None) -> None:
+def prep_one(src: Path, dst: Path, cfg: dict, fit: str, trim: tuple[float, float] | None,
+             hold_end: float = 0.0) -> None:
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
     if trim:
         cmd += ["-ss", f"{trim[0]}", "-to", f"{trim[1]}"]
@@ -104,8 +105,10 @@ def prep_one(src: Path, dst: Path, cfg: dict, fit: str, trim: tuple[float, float
     if not has_audio(src):
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest"]
     cmd += [
-        "-filter_complex", f"[0:v]{_grade_filter(cfg, fit, face)}[v]",
+        "-filter_complex", f"[0:v]{_grade_filter(cfg, fit, face)}"
+        + (f",tpad=stop_mode=clone:stop_duration={hold_end}" if hold_end > 0 else "") + "[v]",
         "-map", "[v]", "-map", "0:a?" if has_audio(src) else "1:a",
+        *(["-af", f"apad=pad_dur={hold_end}"] if hold_end > 0 else []),
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
         dst,
@@ -114,10 +117,11 @@ def prep_one(src: Path, dst: Path, cfg: dict, fit: str, trim: tuple[float, float
 
 
 def prep(sources: list[Path], out: Path, cfg: dict, fit: str = "crop",
-         trim: tuple[float, float] | None = None) -> Path:
+         trim: tuple[float, float] | None = None, hold_end: float = 0.0) -> Path:
+    """hold_end: i-freeze ang huling frame nang ilang segundo (para sa ending na hindi tatakpan ang huling salita)."""
     out.parent.mkdir(parents=True, exist_ok=True)
     if len(sources) == 1:
-        prep_one(sources[0], out, cfg, fit, trim)
+        prep_one(sources[0], out, cfg, fit, trim, hold_end)
         return out
     parts = []
     for i, s in enumerate(sources):

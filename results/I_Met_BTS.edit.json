@@ -1,0 +1,627 @@
+{
+  "name": "I_Met_BTS",
+  "video": "work/I_Met_BTS/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 33.178,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 1.75,
+      "y": 0.62,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*SPEED",
+            "start": 0.05,
+            "end": 1.75,
+            "color": "yellow"
+          },
+          {
+            "text": "SPOTS",
+            "start": 0.05,
+            "end": 1.75,
+            "color": "yellow"
+          },
+          {
+            "text": "BTS*",
+            "start": 0.05,
+            "end": 1.75,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.8,
+      "end": 3.4,
+      "y": 0.62,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*WAIT",
+            "start": 1.8,
+            "end": 3.4,
+            "color": "red"
+          },
+          {
+            "text": "FOR",
+            "start": 1.8,
+            "end": 3.4,
+            "color": "red"
+          },
+          {
+            "text": "IT*",
+            "start": 1.8,
+            "end": 3.4,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.55,
+      "end": 5.4,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*DANCE",
+            "start": 3.55,
+            "end": 5.4,
+            "color": "green"
+          },
+          {
+            "text": "BATTLE*",
+            "start": 3.55,
+            "end": 5.4,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.2,
+      "end": 8.1,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*GROUP",
+            "start": 6.2,
+            "end": 8.1,
+            "color": "magenta"
+          },
+          {
+            "text": "HUG*",
+            "start": 6.2,
+            "end": 8.1,
+            "color": "magenta"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.0,
+      "end": 11.9,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*HUGGING",
+            "start": 9.0,
+            "end": 11.9,
+            "color": "magenta"
+          },
+          {
+            "text": "EVERY",
+            "start": 9.0,
+            "end": 11.9,
+            "color": "magenta"
+          },
+          {
+            "text": "MEMBER*",
+            "start": 9.0,
+            "end": 11.9,
+            "color": "magenta"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 16.7,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*SPEED",
+            "start": 15.0,
+            "end": 16.7,
+            "color": "yellow"
+          },
+          {
+            "text": "STARTS",
+            "start": 15.0,
+            "end": 16.7,
+            "color": "yellow"
+          },
+          {
+            "text": "COOKING*",
+            "start": 15.0,
+            "end": 16.7,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.55,
+      "end": 18.65,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*HOLD",
+            "start": 17.55,
+            "end": 18.65,
+            "color": "red"
+          },
+          {
+            "text": "UP*",
+            "start": 17.55,
+            "end": 18.65,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.75,
+      "end": 21.9,
+      "y": 0.27,
+      "style": "action",
+      "lines": [
+        [
+          {
+            "text": "*PERFECT",
+            "start": 19.75,
+            "end": 21.9,
+            "color": "green"
+          },
+          {
+            "text": "BACKFLIP*",
+            "start": 19.75,
+            "end": 21.9,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 24.14,
+      "end": 25.4,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BIG",
+            "start": 24.14,
+            "end": 24.6,
+            "color": "green"
+          },
+          {
+            "text": "FAN!",
+            "start": 24.6,
+            "end": 25.06,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.5,
+      "end": 26.9,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OH",
+            "start": 25.5,
+            "end": 25.96,
+            "color": "yellow"
+          },
+          {
+            "text": "MY",
+            "start": 25.96,
+            "end": 26.1,
+            "color": "yellow"
+          },
+          {
+            "text": "GOD!",
+            "start": 26.1,
+            "end": 26.46,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.02,
+      "end": 27.7,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BIG",
+            "start": 27.02,
+            "end": 27.18,
+            "color": "green"
+          },
+          {
+            "text": "FAN!",
+            "start": 27.18,
+            "end": 27.48,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.76,
+      "end": 29.05,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BIG",
+            "start": 27.76,
+            "end": 28.22,
+            "color": "white"
+          },
+          {
+            "text": "FAN,",
+            "start": 28.22,
+            "end": 28.48,
+            "color": "white"
+          },
+          {
+            "text": "GO!",
+            "start": 28.56,
+            "end": 28.7,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 29.18,
+      "end": 30.0,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OH,",
+            "start": 29.18,
+            "end": 29.48,
+            "color": "red"
+          },
+          {
+            "text": "CRAP!",
+            "start": 29.62,
+            "end": 29.82,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.1,
+      "end": 31.2,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WE",
+            "start": 30.1,
+            "end": 30.2,
+            "color": "white"
+          },
+          {
+            "text": "JUST",
+            "start": 30.2,
+            "end": 30.34,
+            "color": "white"
+          },
+          {
+            "text": "MET",
+            "start": 30.34,
+            "end": 30.48,
+            "color": "white"
+          },
+          {
+            "text": "BTS!",
+            "start": 30.48,
+            "end": 31.0,
+            "color": "green"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [
+    {
+      "emoji": "👀",
+      "start": 0.2,
+      "end": 1.75,
+      "x": 0.5,
+      "y": 0.535,
+      "size": 0.16,
+      "src": "emoji/1f440.png"
+    },
+    {
+      "emoji": "🔥",
+      "start": 15.05,
+      "end": 16.7,
+      "x": 0.5,
+      "y": 0.18,
+      "size": 0.16,
+      "src": "emoji/1f525.png"
+    },
+    {
+      "emoji": "😱",
+      "start": 20.4,
+      "end": 21.9,
+      "x": 0.5,
+      "y": 0.18,
+      "size": 0.16,
+      "src": "emoji/1f631.png"
+    },
+    {
+      "emoji": "🤯",
+      "start": 30.15,
+      "end": 31.2,
+      "x": 0.5,
+      "y": 0.535,
+      "size": 0.16,
+      "src": "emoji/1f92f.png"
+    }
+  ],
+  "flashes": [
+    {
+      "time": 3.45,
+      "type": "white",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 12.4,
+      "type": "yellow",
+      "duration": 0.2,
+      "zoom": false
+    },
+    {
+      "time": 17.55,
+      "type": "bw",
+      "duration": 0.4,
+      "zoom": false
+    },
+    {
+      "time": 19.72,
+      "type": "green",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 30.0,
+      "type": "white",
+      "duration": 0.18,
+      "zoom": true
+    },
+    {
+      "time": 31.2,
+      "type": "blur",
+      "duration": 0.25,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [
+    {
+      "start": 0.1,
+      "end": 1.75,
+      "text": "ISHOWSPEED",
+      "x": 0.6,
+      "y": 0.31,
+      "color": "red"
+    },
+    {
+      "start": 0.35,
+      "end": 1.75,
+      "text": "BTS",
+      "x": 0.3,
+      "y": 0.44,
+      "color": "cyan"
+    }
+  ],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 12.45,
+      "end": 13.9,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 18.6,
+      "end": 19.7,
+      "scale": 1.1,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "scale": 1.08,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 31.2,
+    "text": "*BRO WAS STARSTRUCK*",
+    "emoji": "🤩",
+    "color": "green",
+    "src": "emoji/1f929.png"
+  },
+  "sfx": [
+    {
+      "time": 0.05,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 0.12,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 0.38,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 1.4,
+      "file": "sounds/sfx/riser_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 1.8,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 3.3,
+      "file": "sounds/sfx/whoosh_02.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 3.43,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 3.55,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 6.2,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 9.0,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 12.3,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 15.0,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 15.05,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 16.9,
+      "file": "sounds/sfx/riser_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 17.5,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 17.55,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 19.68,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.9
+    },
+    {
+      "time": 19.72,
+      "file": "sounds/sfx/flash_camera_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 19.75,
+      "file": "sounds/sfx/typing_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 20.4,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 29.9,
+      "file": "sounds/sfx/whoosh_02.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 30.15,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 31.1,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.85
+    },
+    {
+      "time": 31.4,
+      "file": "sounds/sfx/ding_01.wav",
+      "volume": 0.45
+    }
+  ],
+  "music": null,
+  "sceneCuts": []
+}
