@@ -244,6 +244,37 @@ Dadagdagan pa ito kapag may bagong sample.
 - Ang title ay **hindi** naglalarawan ng video — nagbibigay ito ng opinyon o tanong: "Jamal would be so proud", "He will remember this for sure", "Nobody cared in 2024 but now...", "Unc really cares for speed".
 - Maraming "Bro ..." at may "..." o "!!!" sa dulo para may curiosity.
 
+## Reference #12: `Speed_Tried_Eating_Soup_With_A_Fork.mp4`
+44.7s · 1080×1440 (3:4, hindi 9:16) · 60fps · ~16 cuts (katamtaman) · watermark `@DEAGZZZSHORTS` sa gitna (y≈0.72)
+
+**Kwento:** sinubukang kumain ni Speed ng soup gamit ang tinidor → nag-spam ng "SPOON" ang chat → "Why would I use a spoon?" → tinuruan siya ng kasama → *SHOCKED* → "Here I feed you" → "MORE SOUP!"
+
+### Timeline
+| Oras | Nangyayari | Teknik |
+|---|---|---|
+| 0.0–4.2 | `*ISHOWSPEED TRYING TO EAT SOUP WITH FORK*` (typing, red + yellow) | **Hook = aksyon caption, walang flash-forward.** Pulang bilog sa mangkok/tinidor |
+| 4.2–4.5 | "DAMN!" | B&W flash |
+| 6.4–9.5 | "BRO THIS IS HARD TO EAT" / `*CHECKS CHAT*` | keyword sa pula |
+| 10.2–12.3 | **Chat overlay sa buong screen**: dose-dosenang "SPOON", "use spoon dumass", "You eat like a monkey" + malaking **live viewer counter** (42,370,79x na umiikot ang huling digit) + `*SPAMMING SPOON*` (pula) | **BAGO: chat cutaway + counter** |
+| 12.3–15 | "WHY" (B&W) → "WHY WOULD I USE A SPOON?" → "DUMBASS!" | **red tint sa insulto** |
+| 15–22 | "PICK UP THE SAUSAGE", "AND YOU SCOOP IT IN A SOUP" (green = instruction), "CAN I SHOW YOU SOMETHING?", `*CHECKS*` (green), "NOPE" | buong-frame na red tint sa "NOPE" |
+| 22–30 | "I'M GONNA TEACH YOU", "WHAT?" → close-up ng pagsalok gamit ang kutsara | slow, steady close-up ng "tamang paraan" |
+| 30–37.5 | `*SHOCKED*` sa ibabaw ng ulo, **nagbabago ang kulay** (green → cyan → blue → purple), sumusunod sa ulo | **BAGO: color-cycling label** |
+| 36–37.5 | "HERE I FEED YOU" (green) | |
+| 38–42.6 | gulat na mukha: B&W → **magenta tint** (41s) → normal | mabilis na tint switches |
+| 42.6–44.7 | "MORE SOUP!" (green) → dahan-dahang dumidilim | **ending: punchline + fade-to-dark, walang skull** |
+
+### Mga bagong teknik
+1. **Chat cutaway + live viewer counter.** Buong-screen na chat na puro iisang salita ("SPOON") at malaking counter sa ibaba. Ipinapakita nito na milyon-milyon ang nanonood habang pumapalpak siya. Ito ang pinakamalakas na "conflict" beat ng video.
+2. **Color-cycling na label** (`*SHOCKED*`) na nakadikit sa ulo: palit-kulay bawat ~0.5s habang tumatagal ang reaksyon.
+3. **Tint ayon sa emosyon:** B&W = "why/damn" (pagkadismaya), red = insulto o "NOPE", magenta = gulat o kakaiba. Mas madalas ito kaysa sa ibang references (5–6 beses).
+4. **Kulay ng caption ayon sa papel:** green = instruction o tamang sagot ("PICK UP THE SAUSAGE", "HERE I FEED YOU", "MORE SOUP!"), red = insulto, yellow = keyword.
+5. **Hook na aksyon-caption + bilog sa problema** (tinidor sa soup). Gumagana ito kapag nakakatawa na agad ang sitwasyon, kaya hindi kailangan ng flash-forward.
+6. **Ending na walang skull:** punchline quote lang + fade to dark. Para ito sa wholesome o nakakatawang dulo.
+
+### Title lesson
+Ang tema ay "Speed vs normal na bagay na ginagawa niya nang mali". Mga title na swak dito: "Bro never used a spoon 💀", "Chat was NOT having it".
+
 ## Mga laging pareho (ang "Deagzz formula")
 
 1. **Hook sa unang 1–2 segundo:** isang linyang nagpapakilala ng kuwento ("we have something here", "this is the girl from the boat").
