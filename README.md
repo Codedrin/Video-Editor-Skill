@@ -245,3 +245,12 @@ python3 python/edit.py all raw-videos/x.mp4 --name x \
 - `failed` = pulang tint + impact, `perfect` = berdeng tint + shimmer, `almost` = cyan. Puwede ring sariling text: `12.5=SO CLOSE`.
 - Sa `edit.json`: `ending.style: "skull"`, `ending.freeze: true`, at `tints: [{"start", "end", "color", "strength"}]` para sa kahit anong full-frame na kulay.
 - Mabilis na preview ng ilang frame: `cd renderer && node stills.mjs ../renderer/public/work/<name>/edit.json /tmp/out 5,10,20`
+
+## Post checklist (from YouTube Studio analytics, Dec 2026)
+The flash-forward + rewind hook works: Bridge_Jump v2 had 83% "stayed to watch" (the channel's typical range is 40–55%) and 109% average viewed. Keep it on every edit.
+
+After publishing:
+1. **Pinned question comment:** post a short question viewers can answer fast (yes/no, a number, "what would you do"), then pin it. Every `*_POST.md` has one ready.
+2. **Reply to or heart the early comments** within the first hour.
+3. **Don't touch it for 24–48 hours:** no changes to the title, thumbnail or video, and no delete/re-upload. Wait for the retention curve.
+4. **Leave 24 hours between uploads.** Best time is 8:00 AM PH (7 PM EST).

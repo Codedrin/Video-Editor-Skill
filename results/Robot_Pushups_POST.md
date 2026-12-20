@@ -25,8 +25,15 @@ Follow @dailyidols for daily Speed moments 🔥
 ## Tags
 ishowspeed, speed, ishowspeed robot, speed vs robot, push up challenge, robot push ups, ishowspeed irl, speed shorts, funny shorts, viral shorts, robot challenge, ishowspeed china
 
-## Pinned comment
-> Who's next to lose to Speed? 👀👇
+## Pinned comment (post it and pin it right after publishing)
+```
+Could YOU beat this robot? 💪 Comment how many push-ups you can do 👇
+```
+Backup if the first one gets no replies: `Would you trust Speed or the robot in a rematch? 🤖 vs 😤`
+
+## First 48 hours
+- Reply to or heart every comment in the first hour.
+- Don't edit the title, thumbnail or video, and don't delete or re-upload, for 24–48 hours.
 
 ## Posting time (PH time)
 - **Best:** 8:00 AM PH = 7:00 PM EST / 4:00 PM PST (US prime time)
