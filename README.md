@@ -255,5 +255,8 @@ After publishing:
 3. **Don't touch it for 24–48 hours:** no changes to the title, thumbnail or video, and no delete/re-upload. Wait for the retention curve.
 4. **Leave 24 hours between uploads.** Best time is 8:00 AM PH (7 PM EST).
 
-## Blur-fit layout (landscape o mababang resolution na source)
+## Tracked 9:16 crop (default para sa landscape na stream)
+Gaya ng references, **full 9:16 na walang blur**. Sa bawat segment, itakda ang gitna ng crop (x 0–1) sa taong nagsasalita o nagre-react, may pan sa loob ng segment at hard cut sa pagitan. Tingnan ang `SEG` sa `results/Samurai_Safety_Sword.build_source.py`. Pagkatapos, `--fit crop` at standard na layout ng captions (speech y≈0.62, action y≈0.27).
+
+## Blur-fit layout (kapag kailangang makita ang buong frame)
 Kapag `--fit blur` (hal. 360p na stream), nasa gitna ang buong frame (y ≈ 0.34–0.66). Ilagay ang **action captions sa taas (y 0.25)** at ang **speech sa ilalim (y ≈ 0.745)**, at ilipat ang watermark sa loob ng frame gamit ang `"watermarkY": 0.62` sa `edit.json`. Huwag lalampas sa ~4 maiikling salita bawat linya para hindi lumiit ang font. Halimbawa: `results/Samurai_Safety_Sword.author_plan.py`.

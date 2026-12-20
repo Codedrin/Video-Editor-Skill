@@ -1,6 +1,5 @@
-"""Samurai_Safety_Sword: hook (0-1.9) + rewind (1.9-2.4) + kwento + instant replay (34.1-37.8).
-Source 640x360 (blur fit): video band y 0.34-0.66, action captions sa taas (0.25), speech sa baba (0.76),
-watermark sa loob ng band (0.62)."""
+"""Samurai_Safety_Sword v2: full 9:16 na crop na sumusunod sa tao bawat cut (walang blur).
+Hook (0-1.9) + rewind + kwento + instant replay. Lahat ng oras ay galing sa source clip (T(seg, src))."""
 import json
 import sys
 from pathlib import Path
@@ -12,34 +11,25 @@ from editor import emoji as E  # noqa: E402
 
 wp = ROOT / "renderer/public/work/Samurai_Safety_Sword/edit.json"
 p = json.loads(wp.read_text())
-p["watermarkY"] = 0.62
-SY = 0.745  # speech y
+p.pop("watermarkY", None)
+SEGS = json.loads(Path(__file__).with_name("Samurai_Safety_Sword.segs.json").read_text())
+SY = 0.62
+
+
+def T(i, src):
+    s = SEGS[i]
+    return round(s["out"] + (src - s["a"]) / s["speed"], 3)
+
+
+def END(i):
+    return round(SEGS[i]["out"] + SEGS[i]["dur"], 3)
 
 
 def W(text, s, e, color="white"):
     return {"text": text, "start": round(s, 3), "end": round(e, 3), "color": color}
 
 
-def ln(text, s, e, colors=None, end=None):
-    """Isang linya: hatiin nang pantay ang oras ng mga salita sa [s, e]."""
-    colors = colors or {}
-    ws = text.split()
-    step = (e - s) / len(ws)
-    return [W(w, s + i * step, end or e, colors.get(w, "white")) for i, w in enumerate(ws)]
-
-
-def speech(start, end, lines, y=SY, size=None, emoji=None, emoji_at=None):
-    c = {"start": start, "end": end, "y": y, "style": "normal", "lines": lines}
-    if size:
-        c["size"] = size
-    if emoji:
-        c["emoji"] = emoji
-        c["emojiAt"] = emoji_at if emoji_at is not None else start
-    return c
-
-
-def say(text, s, e, end, colors=None, **kw):
-    """Speech caption na hanggang 2 linya (hati sa '/')."""
+def say(text, s, e, end, colors=None, y=SY, size=None, emoji=None, emoji_at=None):
     parts = [x.strip() for x in text.split("/")]
     n = sum(len(x.split()) for x in parts)
     step = (e - s) / n
@@ -48,89 +38,104 @@ def say(text, s, e, end, colors=None, **kw):
         ws = part.split()
         lines.append([W(w, s + (k + i) * step, end, (colors or {}).get(w, "white")) for i, w in enumerate(ws)])
         k += len(ws)
-    return speech(s, end, lines, **kw)
+    c = {"start": round(s, 3), "end": round(end, 3), "y": y, "style": "normal", "lines": lines}
+    if size:
+        c["size"] = size
+    if emoji:
+        c["emoji"] = emoji
+        c["emojiAt"] = round(emoji_at if emoji_at is not None else s, 3)
+    return c
 
 
-def action(text, start, end, color, y=0.25, size=None, emoji=None, type_dur=None):
-    c = {"start": start, "end": end, "y": y, "style": "action", "typing": True,
+def action(text, start, end, color, y=0.27, size=None, emoji=None, type_dur=None):
+    c = {"start": round(start, 3), "end": round(end, 3), "y": y, "style": "action", "typing": True,
          "lines": [[W(w, start, end, color) for w in f"*{text}*".split()]]}
     if size:
         c["size"] = size
     if emoji:
         c["emoji"] = emoji
-        c["emojiAt"] = start + (type_dur or min(0.6, 0.035 * len(text)))
+        c["emojiAt"] = round(start + (type_dur or min(0.6, 0.035 * len(text))), 3)
     if type_dur:
         c["typeDuration"] = type_dur
     return c
 
 
-CUT, REPLAY_CUT = 32.9, 35.81
+CUT = T(12, 130.3)
+RCUT = T(13, 130.3)
+HELL = T(14, 140.0)
 caps = [
-    # ---------- HOOK (taas, sa blur)
-    speech(0.0, 1.88, [[W("SAMURAI", 0.0, 1.88), W("CUT", 0.12, 1.88)],
-                       [W("THIS", 0.24, 1.88), W("WITH", 0.34, 1.88), W("A", 0.42, 1.88)],
-                       [W("SAFETY", 0.52, 1.88, "yellow"), W("SWORD", 0.64, 1.88, "yellow")]],
-           y=0.19, size=1.12, emoji="😱", emoji_at=0.75),
+    # ---------- HOOK
+    say("SAMURAI CUT THIS / WITH A / SAFETY SWORD", 0.0, 0.7, 1.88, {"SAFETY": "yellow", "SWORD": "yellow"},
+        y=0.6, size=1.15, emoji="😱", emoji_at=0.75),
     action("2 MINUTES EARLIER", 1.9, 2.4, "white", y=0.5, type_dur=0.22),
     # ---------- kwento
-    say("I WANT TO SHOW / YOU HOW TO / CUT WITH THE SWORD", 2.48, 4.9, 5.15, {"CUT": "yellow", "SWORD": "yellow"}),
-    action("REAL SAMURAI SENSEI", 2.5, 5.15, "cyan", emoji="🫡"),
-    say("DO YOU WANT / TO HOLD THE / DAIKON?", 5.34, 6.96, 7.1, {"DAIKON?": "green"}, emoji="👀", emoji_at=6.5),
-    say("IT'S A SAFETY SWORD", 7.32, 9.3, 10.3, {"SAFETY": "yellow", "SWORD": "yellow"}),
-    action("IT'S NOT EVEN SHARP", 7.4, 11.15, "red", emoji="🤔"),
-    say("SAFETY SWORD", 10.42, 11.06, 11.25, {"SAFETY": "yellow", "SWORD": "yellow"}),
-    say("EVEN IF THE KATANA / IS NOT USED / TO CUT", 11.44, 14.0, 14.08, {"KATANA": "cyan", "NOT": "red"}),
-    say("IF YOU USE / YOUR SOUL AND / YOUR FEELINGS", 14.12, 16.94, 17.05, {"SOUL": "magenta", "FEELINGS": "magenta"}),
-    say("YOU WILL BE / ABLE TO / CUT THIS", 17.12, 18.3, 18.65, {"CUT": "green"}),
-    say("YOU CANNOT GIVE UP", 18.72, 19.7, 19.9, {"CANNOT": "red"}, size=1.12),
-    say("YOU CANNOT GIVE UP", 19.94, 20.68, 20.9, {"CANNOT": "red"}, size=1.22),
-    say("I GOT YOU SENSEI / DON'T WORRY", 20.96, 22.2, 22.42, {"SENSEI": "yellow"}, emoji="🫡", emoji_at=21.36),
-    say("SENSEI SHOULDN'T / WE BE CUTTING / A ROCK?", 22.52, 24.66, 24.95, {"ROCK?": "yellow"}, emoji="🤔", emoji_at=24.38),
-    say("ISHI! A ROCK?", 25.06, 26.38, 26.65, {"ISHI!": "cyan", "ROCK?": "yellow"}),
-    say("THIS IS A ROCK", 26.84, 27.82, 28.0, {"ROCK": "yellow"}, emoji="😂", emoji_at=27.54),
-    say("HOLD IT", 28.41, 28.89, 29.3, {"HOLD": "red", "IT": "red"}, size=1.15),
-    action("WAIT FOR IT", 29.0, CUT - 0.05, "red", emoji="👀"),
-    action("SLICED", CUT, 34.05, "green", size=1.3, type_dur=0.15),
-    action("INSTANT REPLAY", 34.1, 37.75, "cyan", type_dur=0.3),
-    action("CLEAN CUT", REPLAY_CUT, 37.75, "green", y=0.76, size=1.2, emoji="🤯", type_dur=0.2),
-    action("WITH A SAFETY SWORD", 37.85, 43.3, "yellow", emoji="💀"),
-    say("WHAT THE HELL?", 43.9, 44.65, 45.9, {"HELL?": "red"}, size=1.3, emoji="😱", emoji_at=44.27),
-    say("SENSEI!", 46.09, 46.5, 46.9, {"SENSEI!": "yellow"}, size=1.35),
-    say("THAT WAS AMAZING", 46.98, 47.79, 48.0, {"AMAZING": "green"}, emoji="🔥", emoji_at=47.43),
-    say("SUGOI!", 48.17, 48.6, 49.0, {"SUGOI!": "magenta"}, size=1.35, emoji="🤩", emoji_at=48.17),
+    action("REAL SAMURAI SENSEI", SEGS[2]["out"] + 0.05, END(2), "cyan", emoji="🫡"),
+    say("I WANT TO SHOW / YOU HOW TO CUT", T(2, 2.98), T(2, 4.3), END(2), {"CUT": "yellow"}),
+    say("DO YOU WANT / TO HOLD THE / DAIKON?", T(3, 20.5), T(3, 22.0), END(3), {"DAIKON?": "green"},
+        emoji="👀", emoji_at=T(3, 21.6)),
+    say("IT'S A / SAFETY SWORD", T(4, 25.62), T(4, 27.6), END(4), {"SAFETY": "yellow", "SWORD": "yellow"}),
+    action("IT'S NOT EVEN SHARP", T(4, 26.3), END(4), "red", emoji="🤔"),
+    say("IF YOU USE / YOUR SOUL", T(5, 48.22), T(5, 49.0), T(5, 50.0), {"SOUL": "magenta"}),
+    say("AND YOUR / FEELINGS", T(5, 50.0), T(5, 50.7), T(5, 51.15), {"FEELINGS": "magenta"}),
+    say("YOU WILL BE ABLE / TO CUT THIS", T(5, 51.22), T(5, 52.2), END(5), {"CUT": "green"}),
+    say("YOU CANNOT / GIVE UP", T(6, 56.72), T(6, 57.5), T(6, 57.85), {"CANNOT": "red"}, size=1.15),
+    say("YOU CANNOT / GIVE UP", T(6, 57.92), T(6, 58.5), END(6), {"CANNOT": "red"}, size=1.3),
+    say("I GOT YOU / SENSEI", T(7, 66.0), T(7, 66.5), T(7, 66.75), {"SENSEI": "yellow"}, emoji="🫡", emoji_at=T(7, 66.4)),
+    say("DON'T WORRY", T(7, 66.8), T(7, 67.1), END(7)),
+    say("SHOULDN'T WE BE / CUTTING A ROCK?", T(8, 87.0), T(8, 88.4), END(8), {"ROCK?": "yellow"},
+        emoji="🤔", emoji_at=T(8, 88.2)),
+    say("ISHI!", T(9, 92.3), T(9, 92.6), T(9, 92.95), {"ISHI!": "cyan"}, size=1.35),
+    say("A ROCK?", T(9, 93.0), T(9, 93.5), END(9), {"ROCK?": "yellow"}, size=1.25),
+    say("THIS IS / A ROCK", T(10, 96.2), T(10, 97.0), END(10), {"ROCK": "yellow"}, emoji="😂", emoji_at=T(10, 96.9)),
+    say("HOLD IT", T(11, 120.4), T(11, 120.9), END(11), {"HOLD": "red", "IT": "red"}, size=1.25),
+    action("WAIT FOR IT", SEGS[12]["out"], CUT - 0.03, "red", emoji="👀"),
+    action("SLICED", CUT, END(12), "green", size=1.35, type_dur=0.15),
+    action("INSTANT REPLAY", SEGS[13]["out"], END(13) - 0.05, "cyan", type_dur=0.3),
+    action("CLEAN CUT", RCUT, END(13) - 0.05, "green", y=0.62, size=1.25, emoji="🤯", type_dur=0.2),
+    action("WITH A SAFETY SWORD", SEGS[14]["out"] + 0.05, HELL - 0.1, "yellow", emoji="💀"),
+    say("WHAT THE / HELL?", HELL, T(14, 140.5), END(14), {"HELL?": "red"}, size=1.35, emoji="😱", emoji_at=T(14, 140.36)),
+    say("SENSEI!", T(15, 142.2), T(15, 142.5), END(15), {"SENSEI!": "yellow"}, size=1.4),
+    say("THAT WAS / AMAZING", T(16, 145.4), T(16, 146.0), END(16), {"AMAZING": "green"}, emoji="🔥", emoji_at=T(16, 145.85)),
+    say("SUGOI!", T(17, 148.96), T(17, 149.3), END(17), {"SUGOI!": "magenta"}, size=1.4, emoji="🤩", emoji_at=T(17, 148.96)),
 ]
 p["captions"] = caps
 p["emojis"] = []
 
+cuts = [SEGS[i]["out"] for i in range(2, len(SEGS))]
 p["flashes"] = [
     {"time": 0.0, "type": "white", "duration": 0.15, "zoom": True},
     {"time": 1.9, "type": "glitch", "duration": 0.35, "zoom": False},
-    {"time": 2.4, "type": "white", "duration": 0.15, "zoom": True},
-    {"time": 18.72, "type": "white", "duration": 0.12, "zoom": True},
-    {"time": 28.0, "type": "white", "duration": 0.12, "zoom": True},
     {"time": CUT, "type": "white", "duration": 0.25, "zoom": True},
-    {"time": 34.1, "type": "glitch", "duration": 0.3, "zoom": False},
-    {"time": REPLAY_CUT, "type": "white", "duration": 0.3, "zoom": True},
-    {"time": 37.81, "type": "white", "duration": 0.12, "zoom": True},
-    {"time": 43.9, "type": "red", "duration": 0.22, "zoom": True},
-    {"time": 46.09, "type": "white", "duration": 0.15, "zoom": True},
+    {"time": SEGS[13]["out"], "type": "glitch", "duration": 0.3, "zoom": False},
+    {"time": RCUT, "type": "white", "duration": 0.3, "zoom": True},
+    {"time": HELL, "type": "red", "duration": 0.22, "zoom": True},
 ]
+# mabilis na white flash sa bawat jump cut (gaya ng references)
+for c in cuts:
+    if c not in (SEGS[13]["out"],) and all(abs(c - f["time"]) > 0.2 for f in p["flashes"]):
+        p["flashes"].append({"time": c, "type": "white", "duration": 0.1, "zoom": True})
+p["flashes"].sort(key=lambda f: f["time"])
 p["tints"] = [
-    {"start": 1.9, "end": 2.4, "color": "cyan", "strength": 0.35},       # rewind
-    {"start": 29.0, "end": CUT, "color": "red", "strength": 0.18},       # tension
-    {"start": 34.1, "end": 37.8, "color": "cyan", "strength": 0.25},     # replay
-    {"start": 43.9, "end": 44.5, "color": "red", "strength": 0.3},       # WHAT THE HELL
+    {"start": 1.9, "end": 2.4, "color": "cyan", "strength": 0.35},
+    {"start": SEGS[12]["out"], "end": CUT, "color": "red", "strength": 0.18},
+    {"start": SEGS[13]["out"], "end": END(13), "color": "cyan", "strength": 0.25},
+    {"start": HELL, "end": HELL + 0.6, "color": "red", "strength": 0.3},
+    {"start": T(17, 148.96), "end": END(17), "color": "magenta", "strength": 0.22},
 ]
-p["circles"], p["nameTags"], p["arrows"] = [], [], []
-p["nameTags"] = [{"start": 2.5, "end": 5.1, "text": "SENSEI", "x": 0.22, "y": 0.405, "color": "cyan"}]
+p["circles"], p["arrows"] = [], []
+p["nameTags"] = [{"start": SEGS[2]["out"] + 0.1, "end": END(2), "text": "SENSEI", "x": 0.5, "y": 0.28, "color": "cyan"}]
+# punch-in zooms: salitan para may galaw kahit nakatayo lang ang tao
 p["zooms"] = [
-    {"start": 0.0, "end": 1.88, "scale": 1.35, "x": 0.33, "y": 0.47},
-    {"start": 22.52, "end": 24.9, "scale": 1.12, "x": 0.4, "y": 0.5},
-    {"start": 29.0, "end": CUT - 0.02, "scale": 1.18, "x": 0.5, "y": 0.5},
-    {"start": 34.1, "end": 37.78, "scale": 1.32, "x": 0.45, "y": 0.5},
-    {"start": 43.4, "end": 45.9, "scale": 1.35, "x": 0.36, "y": 0.47},
+    {"start": 0.0, "end": 1.88, "scale": 1.15, "x": 0.5, "y": 0.3},
+    {"start": T(5, 50.0), "end": END(5), "scale": 1.1, "x": 0.5, "y": 0.3},
+    {"start": T(6, 57.92), "end": END(6), "scale": 1.15, "x": 0.5, "y": 0.3},
+    {"start": T(9, 92.3), "end": END(9), "scale": 1.12, "x": 0.5, "y": 0.3},
+    {"start": SEGS[12]["out"], "end": CUT - 0.02, "scale": 1.1, "x": 0.5, "y": 0.45},
+    {"start": SEGS[13]["out"], "end": END(13), "scale": 1.15, "x": 0.5, "y": 0.4},
+    {"start": HELL - 0.4, "end": END(14), "scale": 1.2, "x": 0.5, "y": 0.25},
+    {"start": T(15, 142.2), "end": END(15), "scale": 1.12, "x": 0.5, "y": 0.3},
 ]
-p["ending"] = {"start": 49.02, "text": "*SAFETY SWORD???*", "emoji": "", "color": "#FF5A1F",
+p["ending"] = {"start": END(17) + 0.02, "text": "*SAFETY SWORD???*", "emoji": "", "color": "#FF5A1F",
                "style": "skull", "freeze": True}
 
 S = "sounds/sfx/"
@@ -138,32 +143,34 @@ sfx = [
     (0.0, "impact_boom-bass_01", 1.0), (0.02, "whoosh_burst_01", 0.6),
     (1.3, "whoosh_reverse_01", 0.7),
     (1.9, "glitch_static_01", 0.85), (1.92, "glitch_digital-stutter_01", 0.6),
-    (2.38, "impact_snap_01", 0.9),
-    (7.74, "pop_blip_01", 0.8),
-    (11.4, "whoosh_soft_01", 0.7),
-    (18.7, "impact_clap_01", 0.8), (19.92, "impact_clap_01", 0.9),
-    (24.36, "pop_boop_01", 0.8),
-    (25.04, "impact_snap_01", 0.8),
-    (27.52, "impact_vine-boom_01", 0.9),
-    (27.98, "whoosh_soft_01", 0.7),
-    (28.9, "riser_noise-build_01", 0.8), (29.0, "drone_bass-hum_01", 0.45),
+    (SEGS[2]["out"] - 0.02, "impact_snap_01", 0.9),
+    (T(4, 26.06), "pop_blip_01", 0.8),
+    (T(6, 56.72), "impact_clap_01", 0.8), (T(6, 57.92), "impact_clap_01", 0.9),
+    (T(8, 88.2), "pop_boop_01", 0.8),
+    (T(9, 92.3), "impact_snap_01", 0.85),
+    (T(10, 96.9), "impact_vine-boom_01", 0.9),
+    (SEGS[11]["out"] - 0.02, "whoosh_soft_01", 0.7),
+    (SEGS[11]["out"] + 0.2, "riser_noise-build_01", 0.8), (SEGS[12]["out"], "drone_bass-hum_01", 0.45),
     (CUT - 0.12, "whoosh_laser-sweep_01", 0.9), (CUT, "impact_crash_01", 1.0),
-    (34.1, "glitch_stutter-hit_01", 0.8),
-    (REPLAY_CUT - 0.15, "whoosh_laser-sweep_01", 0.9), (REPLAY_CUT, "impact_boom-bass_01", 1.0),
-    (37.79, "whoosh_burst_01", 0.85),
-    (43.88, "impact_vine-boom_01", 1.0),
-    (46.07, "impact_hit-reverb_01", 0.9),
-    (48.15, "ding_horn-sting_01", 0.75),
-    (48.85, "whoosh_deep_01", 0.9), (49.2, "impact_hit-reverb_01", 1.0),
+    (SEGS[13]["out"], "glitch_stutter-hit_01", 0.8),
+    (RCUT - 0.15, "whoosh_laser-sweep_01", 0.9), (RCUT, "impact_boom-bass_01", 1.0),
+    (SEGS[14]["out"] - 0.02, "whoosh_burst_01", 0.85),
+    (HELL - 0.02, "impact_vine-boom_01", 1.0),
+    (SEGS[15]["out"] - 0.02, "whoosh_burst_01", 0.7), (T(15, 142.2), "impact_hit-reverb_01", 0.9),
+    (T(17, 148.96), "ding_horn-sting_01", 0.75),
+    (END(17) - 0.15, "whoosh_deep_01", 0.9), (END(17) + 0.2, "impact_hit-reverb_01", 1.0),
 ]
+# mahinang whoosh sa ibang jump cut
+for c in cuts:
+    if all(abs(c - t) > 0.3 for t, _, _ in sfx):
+        sfx.append((c - 0.05, "whoosh_soft_01", 0.55))
 for c in caps:
     if c["style"] == "action" and 2.4 < c["start"] and c["lines"][0][0]["text"] not in ("*SLICED*", "*CLEAN"):
         sfx.append((c["start"], "typing_keyboard_01", 0.35))
 p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v} for t, f, v in sfx), key=lambda x: x["time"])
 
-# MUSIC: cool chill na may bass drop, drop sa mismong hiwa
 lib = {s["file"]: s for s in P._library()}
-song = dict(lib["background-music/06_flex_cool-chill_94bpm.mp3"], loop=True)
+song = dict(lib["background-music/04_fight_hard-phonk_136bpm.mp3"], loop=True)
 m = {"file": song["file"], "loop": True, "volume": round(min(10 ** ((-19.0 - song["lufs"]) / 20), 1.0), 3),
      "duck": 0.45, "name": song["name"]}
 m.update(P._placement(song, CUT))
@@ -171,4 +178,4 @@ p["music"] = m
 
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))
-print("ok", m, len(p["sfx"]), "sfx", len(caps), "captions")
+print("ok", m, len(p["sfx"]), "sfx", len(caps), "captions", "CUT", CUT, "dur", p["duration"])
