@@ -258,5 +258,12 @@ After publishing:
 ## Tracked 9:16 crop (default para sa landscape na stream)
 Gaya ng references, **full 9:16 na walang blur**. Sa bawat segment, itakda ang gitna ng crop (x 0–1) sa taong nagsasalita o nagre-react, may pan sa loob ng segment at hard cut sa pagitan. Tingnan ang `SEG` sa `results/Samurai_Safety_Sword.build_source.py`. Pagkatapos, `--fit crop` at standard na layout ng captions (speech y≈0.62, action y≈0.27).
 
+**Linaw / totoong 1080p (para sa 360p–720p na source):** huwag i-scale gamit ang ffmpeg. I-crop sa native na laki, tapos AI upscale (Real-ESRGAN general-x4v3, ONNX, CPU lang, ~0.5 s/frame):
+```bash
+python3 results/Samurai_Safety_Sword.build_source.py --hd    # crop 202x360 -> python/upscale.py -> 1080x1920
+python3 python/upscale.py in_native.mp4 out_1080.mp4 --blend 0.85   # standalone
+```
+Nasa `models/realesr-general-x4v3.onnx` ang model (ginawa ng `python/esrgan_onnx.py` mula sa opisyal na `.pth`). Pinakamalinaw pa rin kung 1080p ang download ng stream mismo.
+
 ## Blur-fit layout (kapag kailangang makita ang buong frame)
 Kapag `--fit blur` (hal. 360p na stream), nasa gitna ang buong frame (y ≈ 0.34–0.66). Ilagay ang **action captions sa taas (y 0.25)** at ang **speech sa ilalim (y ≈ 0.745)**, at ilipat ang watermark sa loob ng frame gamit ang `"watermarkY": 0.62` sa `edit.json`. Huwag lalampas sa ~4 maiikling salita bawat linya para hindi lumiit ang font. Halimbawa: `results/Samurai_Safety_Sword.author_plan.py`.

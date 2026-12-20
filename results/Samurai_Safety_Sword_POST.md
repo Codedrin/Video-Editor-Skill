@@ -52,4 +52,4 @@ Would you hold the daikon while he swings? 😭 yes or no 👇
 | 40.6–43.0 | Skull ending: freeze + *SAFETY SWORD???* |
 
 Music: `04_fight_hard-phonk_136bpm` (looped, ang drop ay nasa mismong hiwa).
-Paano gawin ulit: `python3 results/Samurai_Safety_Sword.build_source.py` (tracked crop + concat) → `edit.py all … --fit crop --plan-only` → `results/Samurai_Safety_Sword.author_plan.py` → `edit.py render`.
+Paano gawin ulit: `python3 results/Samurai_Safety_Sword.build_source.py --hd` (tracked crop + concat + AI upscale sa 1080p) → `edit.py all … --fit crop --plan-only` → `results/Samurai_Safety_Sword.author_plan.py` → `edit.py render`.

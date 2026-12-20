@@ -1,5 +1,6 @@
 """Samurai_Safety_Sword v2: full 9:16 na crop na sumusunod sa tao bawat cut (walang blur)."""
-import json, subprocess
+import json, subprocess, sys
+HD = "--hd" in sys.argv  # native 202x360 na crop -> AI upscale (python/upscale.py) -> 1080x1920
 SRC = "results/clips/japan_picks/04_Sensei_Cuts_With_Safety_Sword.mp4"
 OUT = "raw-videos/Samurai_Safety_Sword_v2_cut.mp4"
 CW = 202  # 9:16 na bintana sa 640x360
@@ -31,7 +32,8 @@ for i, (a, b, x0, x1, sp, m) in enumerate(SEG):
     lo, hi = CW / 2 / 640, 1 - CW / 2 / 640
     x0, x1 = min(max(x0, lo), hi), min(max(x1, lo), hi)
     cx = f"(({x0}+({x1}-{x0})*min(t/{d:.3f},1))*640-{CW}/2)"
-    crop = f"crop={CW}:360:'{cx}':0,scale=1080:1920:flags=lanczos,unsharp=5:5:1.0,fps=30,format=yuv420p,setsar=1"
+    post = "" if HD else ",scale=1080:1920:flags=lanczos,unsharp=5:5:1.0"
+    crop = f"crop={CW}:360:'{cx}':0{post},fps=30,format=yuv420p,setsar=1"
     if m == "rev":
         fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,reverse,setpts=PTS/{sp},trim=0:{d:.3f},setpts=PTS-STARTPTS,{crop}[v{i}]")
     else:
@@ -43,7 +45,10 @@ for i, (a, b, x0, x1, sp, m) in enumerate(SEG):
     t += d
 fc.append(f"{cat}concat=n={len(SEG)}:v=1:a=1[v][a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
-                "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "aac", "-b:a", "192k", OUT], check=True)
+                "-c:v", "libx264", "-crf", "8" if HD else "16", "-preset", "fast", "-c:a", "aac", "-b:a", "192k",
+                OUT.replace(".mp4", "_lo.mp4") if HD else OUT], check=True)
+if HD:
+    subprocess.run([sys.executable, "python/upscale.py", OUT.replace(".mp4", "_lo.mp4"), OUT], check=True)
 json.dump(offs, open("results/Samurai_Safety_Sword.segs.json", "w"), indent=1)
 for i, o in enumerate(offs): print(i, o)
 print("total", round(t, 2))
