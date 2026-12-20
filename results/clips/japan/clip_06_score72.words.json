@@ -1,0 +1,227 @@
+[
+  {
+    "text": "no,",
+    "start": 0.13,
+    "end": 0.19
+  },
+  {
+    "text": "no,",
+    "start": 0.25,
+    "end": 0.25
+  },
+  {
+    "text": "no.",
+    "start": 0.25,
+    "end": 0.25
+  },
+  {
+    "text": "No,",
+    "start": 0.25,
+    "end": 0.25
+  },
+  {
+    "text": "no",
+    "start": 0.25,
+    "end": 0.39
+  },
+  {
+    "text": "is",
+    "start": 0.39,
+    "end": 0.63
+  },
+  {
+    "text": "better.",
+    "start": 0.63,
+    "end": 0.89
+  },
+  {
+    "text": "This",
+    "start": 1.09,
+    "end": 1.27
+  },
+  {
+    "text": "is",
+    "start": 1.27,
+    "end": 1.49
+  },
+  {
+    "text": "better",
+    "start": 1.49,
+    "end": 1.73,
+    "eos": true
+  },
+  {
+    "text": "But",
+    "start": 1.73,
+    "end": 2.09
+  },
+  {
+    "text": "what",
+    "start": 2.09,
+    "end": 2.27
+  },
+  {
+    "text": "is",
+    "start": 2.27,
+    "end": 2.39
+  },
+  {
+    "text": "your",
+    "start": 2.39,
+    "end": 2.49
+  },
+  {
+    "text": "talking",
+    "start": 2.49,
+    "end": 2.81
+  },
+  {
+    "text": "about?",
+    "start": 2.81,
+    "end": 3.05
+  },
+  {
+    "text": "Sorry?",
+    "start": 3.29,
+    "end": 3.73
+  },
+  {
+    "text": "I",
+    "start": 3.91,
+    "end": 3.99
+  },
+  {
+    "text": "am",
+    "start": 3.99,
+    "end": 4.17
+  },
+  {
+    "text": "no",
+    "start": 4.17,
+    "end": 4.35
+  },
+  {
+    "text": "English.",
+    "start": 4.35,
+    "end": 4.67
+  },
+  {
+    "text": "I'm",
+    "start": 4.91,
+    "end": 5.39
+  },
+  {
+    "text": "if",
+    "start": 5.39,
+    "end": 5.61
+  },
+  {
+    "text": "it",
+    "start": 5.61,
+    "end": 5.77
+  },
+  {
+    "text": "is",
+    "start": 5.77,
+    "end": 6.05
+  },
+  {
+    "text": "better.",
+    "start": 6.05,
+    "end": 6.29
+  },
+  {
+    "text": "Yeah",
+    "start": 6.79,
+    "end": 7.27,
+    "eos": true
+  },
+  {
+    "text": "Yeah?",
+    "start": 7.65,
+    "end": 7.81,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 8.01,
+    "end": 8.25
+  },
+  {
+    "text": "like",
+    "start": 8.25,
+    "end": 8.67
+  },
+  {
+    "text": "you",
+    "start": 8.67,
+    "end": 8.85
+  },
+  {
+    "text": "better.",
+    "start": 8.85,
+    "end": 8.85,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 9.29,
+    "end": 9.49,
+    "eos": true
+  },
+  {
+    "text": "Speed",
+    "start": 9.63,
+    "end": 9.89
+  },
+  {
+    "text": "better",
+    "start": 9.89,
+    "end": 10.39
+  },
+  {
+    "text": "better.",
+    "start": 10.39,
+    "end": 10.63,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 11.05,
+    "end": 11.19,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 11.65,
+    "end": 12.03
+  },
+  {
+    "text": "like",
+    "start": 12.03,
+    "end": 12.21
+  },
+  {
+    "text": "you.",
+    "start": 12.21,
+    "end": 12.45,
+    "eos": true
+  },
+  {
+    "text": "Oh.",
+    "start": 12.95,
+    "end": 13.13,
+    "eos": true
+  },
+  {
+    "text": "Ah,",
+    "start": 13.83,
+    "end": 13.99
+  },
+  {
+    "text": "Arigato.",
+    "start": 14.09,
+    "end": 14.47,
+    "eos": true
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "text": "Thank",
+    "start": 0.25,
+    "end": 0.57
+  },
+  {
+    "text": "you.",
+    "start": 0.57,
+    "end": 0.81,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 1.53,
+    "end": 1.97
+  },
+  {
+    "text": "what?",
+    "start": 2.03,
+    "end": 2.11,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 2.77,
+    "end": 3.21
+  },
+  {
+    "text": "he's...",
+    "start": 3.51,
+    "end": 3.81,
+    "eos": true
+  },
+  {
+    "text": "Your",
+    "start": 3.81,
+    "end": 4.11
+  },
+  {
+    "text": "Japanese",
+    "start": 4.11,
+    "end": 4.29
+  },
+  {
+    "text": "is",
+    "start": 4.29,
+    "end": 4.51
+  },
+  {
+    "text": "good.",
+    "start": 4.51,
+    "end": 4.65,
+    "eos": true
+  },
+  {
+    "text": "Ah.",
+    "start": 5.25,
+    "end": 5.49,
+    "eos": true
+  },
+  {
+    "text": "Mom,",
+    "start": 6.85,
+    "end": 7.17
+  },
+  {
+    "text": "you",
+    "start": 12.83,
+    "end": 12.95
+  },
+  {
+    "text": "good?",
+    "start": 12.95,
+    "end": 13.11,
+    "eos": true
+  },
+  {
+    "text": "Huh?",
+    "start": 13.73,
+    "end": 13.89,
+    "eos": true
+  },
+  {
+    "text": "You",
+    "start": 14.11,
+    "end": 14.21
+  },
+  {
+    "text": "don't",
+    "start": 14.21,
+    "end": 14.31
+  },
+  {
+    "text": "need",
+    "start": 14.31,
+    "end": 14.41
+  },
+  {
+    "text": "a",
+    "start": 14.41,
+    "end": 14.57
+  },
+  {
+    "text": "tissue?",
+    "start": 14.57,
+    "end": 14.69,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 14.73,
+    "end": 14.89
+  },
+  {
+    "text": "I",
+    "start": 14.91,
+    "end": 14.95
+  },
+  {
+    "text": "didn't",
+    "start": 14.95,
+    "end": 15.03
+  },
+  {
+    "text": "mean",
+    "start": 15.03,
+    "end": 15.17
+  },
+  {
+    "text": "to.",
+    "start": 15.17,
+    "end": 15.19,
+    "eos": true
+  }
+]

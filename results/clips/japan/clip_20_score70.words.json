@@ -1,0 +1,109 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.89
+  },
+  {
+    "text": "how",
+    "start": 1.95,
+    "end": 2.05
+  },
+  {
+    "text": "do",
+    "start": 2.05,
+    "end": 2.11
+  },
+  {
+    "text": "you",
+    "start": 2.11,
+    "end": 2.19
+  },
+  {
+    "text": "say",
+    "start": 2.19,
+    "end": 2.31
+  },
+  {
+    "text": "let's",
+    "start": 2.31,
+    "end": 2.65
+  },
+  {
+    "text": "eat?",
+    "start": 2.65,
+    "end": 2.87,
+    "eos": true
+  },
+  {
+    "text": "Itadakimasu.",
+    "start": 4.21,
+    "end": 4.85,
+    "eos": true
+  },
+  {
+    "text": "Itadakimasu.",
+    "start": 5.75,
+    "end": 6.39,
+    "eos": true
+  },
+  {
+    "text": "Itadakimasu.",
+    "start": 9.3,
+    "end": 9.84,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 11.2,
+    "end": 11.74
+  },
+  {
+    "text": "not",
+    "start": 11.74,
+    "end": 11.84
+  },
+  {
+    "text": "feeling",
+    "start": 11.84,
+    "end": 12.06
+  },
+  {
+    "text": "chocolate",
+    "start": 12.06,
+    "end": 12.36
+  },
+  {
+    "text": "right",
+    "start": 12.36,
+    "end": 12.6
+  },
+  {
+    "text": "now.",
+    "start": 12.6,
+    "end": 13.18,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 13.44,
+    "end": 13.54
+  },
+  {
+    "text": "feeling",
+    "start": 13.54,
+    "end": 13.72
+  },
+  {
+    "text": "sweet.",
+    "start": 13.72,
+    "end": 14.16,
+    "eos": true
+  },
+  {
+    "text": "Itadakimasu.",
+    "start": 19.1,
+    "end": 19.64,
+    "eos": true
+  }
+]

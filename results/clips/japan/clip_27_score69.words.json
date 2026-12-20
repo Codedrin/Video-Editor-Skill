@@ -1,0 +1,421 @@
+[
+  {
+    "text": "Never",
+    "start": 0.25,
+    "end": 0.73
+  },
+  {
+    "text": "I",
+    "start": 0.73,
+    "end": 1.21
+  },
+  {
+    "text": "never",
+    "start": 1.21,
+    "end": 1.43
+  },
+  {
+    "text": "been",
+    "start": 1.43,
+    "end": 1.67
+  },
+  {
+    "text": "this",
+    "start": 1.67,
+    "end": 1.87
+  },
+  {
+    "text": "is",
+    "start": 1.87,
+    "end": 2.11
+  },
+  {
+    "text": "this",
+    "start": 2.11,
+    "end": 2.57
+  },
+  {
+    "text": "is",
+    "start": 2.57,
+    "end": 2.75
+  },
+  {
+    "text": "my",
+    "start": 2.75,
+    "end": 2.89
+  },
+  {
+    "text": "first",
+    "start": 2.89,
+    "end": 3.19
+  },
+  {
+    "text": "time",
+    "start": 3.19,
+    "end": 3.49
+  },
+  {
+    "text": "this",
+    "start": 3.49,
+    "end": 3.85
+  },
+  {
+    "text": "is",
+    "start": 3.85,
+    "end": 3.97
+  },
+  {
+    "text": "my",
+    "start": 3.97,
+    "end": 4.09
+  },
+  {
+    "text": "first",
+    "start": 4.09,
+    "end": 4.33
+  },
+  {
+    "text": "time",
+    "start": 4.33,
+    "end": 4.51
+  },
+  {
+    "text": "in",
+    "start": 4.51,
+    "end": 4.67
+  },
+  {
+    "text": "Japan",
+    "start": 4.67,
+    "end": 4.87
+  },
+  {
+    "text": "basically",
+    "start": 4.87,
+    "end": 5.19
+  },
+  {
+    "text": "I",
+    "start": 5.19,
+    "end": 5.49,
+    "eos": true
+  },
+  {
+    "text": "Haven't",
+    "start": 6.31,
+    "end": 6.43
+  },
+  {
+    "text": "been",
+    "start": 6.43,
+    "end": 6.61
+  },
+  {
+    "text": "here",
+    "start": 6.61,
+    "end": 6.75
+  },
+  {
+    "text": "in",
+    "start": 6.75,
+    "end": 6.85
+  },
+  {
+    "text": "like",
+    "start": 6.85,
+    "end": 6.97
+  },
+  {
+    "text": "since",
+    "start": 6.97,
+    "end": 7.19
+  },
+  {
+    "text": "I",
+    "start": 7.19,
+    "end": 7.45
+  },
+  {
+    "text": "was",
+    "start": 7.45,
+    "end": 7.71
+  },
+  {
+    "text": "last",
+    "start": 7.71,
+    "end": 8.41
+  },
+  {
+    "text": "time",
+    "start": 8.41,
+    "end": 8.55
+  },
+  {
+    "text": "I",
+    "start": 8.55,
+    "end": 8.67
+  },
+  {
+    "text": "got",
+    "start": 8.67,
+    "end": 8.77
+  },
+  {
+    "text": "here.",
+    "start": 8.77,
+    "end": 8.91
+  },
+  {
+    "text": "I",
+    "start": 8.95,
+    "end": 9.01
+  },
+  {
+    "text": "got",
+    "start": 9.01,
+    "end": 9.11
+  },
+  {
+    "text": "extremely",
+    "start": 9.11,
+    "end": 9.51
+  },
+  {
+    "text": "sick",
+    "start": 9.51,
+    "end": 9.81
+  },
+  {
+    "text": "and",
+    "start": 9.81,
+    "end": 9.93
+  },
+  {
+    "text": "almost",
+    "start": 9.93,
+    "end": 10.19
+  },
+  {
+    "text": "died",
+    "start": 10.19,
+    "end": 10.49,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 11.13,
+    "end": 11.61
+  },
+  {
+    "text": "yes,",
+    "start": 11.61,
+    "end": 12.09
+  },
+  {
+    "text": "I",
+    "start": 12.13,
+    "end": 13.03
+  },
+  {
+    "text": "got",
+    "start": 13.03,
+    "end": 13.65
+  },
+  {
+    "text": "a",
+    "start": 13.65,
+    "end": 13.75
+  },
+  {
+    "text": "cluster",
+    "start": 13.75,
+    "end": 14.01
+  },
+  {
+    "text": "headache.",
+    "start": 14.01,
+    "end": 14.25
+  },
+  {
+    "text": "I",
+    "start": 14.39,
+    "end": 14.69
+  },
+  {
+    "text": "got",
+    "start": 14.69,
+    "end": 14.81
+  },
+  {
+    "text": "like",
+    "start": 14.81,
+    "end": 14.97
+  },
+  {
+    "text": "an",
+    "start": 14.97,
+    "end": 15.07
+  },
+  {
+    "text": "infection",
+    "start": 15.07,
+    "end": 15.37
+  },
+  {
+    "text": "and",
+    "start": 15.37,
+    "end": 16.31
+  },
+  {
+    "text": "my",
+    "start": 16.31,
+    "end": 16.43
+  },
+  {
+    "text": "throat",
+    "start": 16.43,
+    "end": 16.71
+  },
+  {
+    "text": "into",
+    "start": 16.71,
+    "end": 17.27
+  },
+  {
+    "text": "my",
+    "start": 17.27,
+    "end": 17.49
+  },
+  {
+    "text": "eye",
+    "start": 17.49,
+    "end": 17.75,
+    "eos": true
+  },
+  {
+    "text": "That",
+    "start": 19.17,
+    "end": 19.65
+  },
+  {
+    "text": "happened",
+    "start": 19.65,
+    "end": 20.13
+  },
+  {
+    "text": "in",
+    "start": 20.13,
+    "end": 20.27
+  },
+  {
+    "text": "Japan.",
+    "start": 20.27,
+    "end": 20.57
+  },
+  {
+    "text": "Yes",
+    "start": 20.77,
+    "end": 21.07
+  },
+  {
+    "text": "in",
+    "start": 21.07,
+    "end": 21.35
+  },
+  {
+    "text": "Japan",
+    "start": 21.35,
+    "end": 21.49,
+    "eos": true
+  },
+  {
+    "text": "Well,",
+    "start": 22.59,
+    "end": 23.07
+  },
+  {
+    "text": "I'm",
+    "start": 23.07,
+    "end": 23.55
+  },
+  {
+    "text": "glad",
+    "start": 23.55,
+    "end": 23.77
+  },
+  {
+    "text": "you're",
+    "start": 23.77,
+    "end": 24.05
+  },
+  {
+    "text": "okay.",
+    "start": 24.05,
+    "end": 24.39
+  },
+  {
+    "text": "I'm",
+    "start": 24.59,
+    "end": 24.69
+  },
+  {
+    "text": "glad",
+    "start": 24.69,
+    "end": 24.81
+  },
+  {
+    "text": "you",
+    "start": 24.81,
+    "end": 24.93
+  },
+  {
+    "text": "came",
+    "start": 24.93,
+    "end": 25.11
+  },
+  {
+    "text": "back.",
+    "start": 25.11,
+    "end": 25.39
+  },
+  {
+    "text": "Yo,",
+    "start": 25.63,
+    "end": 26.07
+  },
+  {
+    "text": "is",
+    "start": 26.11,
+    "end": 26.33
+  },
+  {
+    "text": "there",
+    "start": 26.33,
+    "end": 26.47
+  },
+  {
+    "text": "hand",
+    "start": 26.47,
+    "end": 26.79
+  },
+  {
+    "text": "warmers",
+    "start": 26.79,
+    "end": 27.07
+  },
+  {
+    "text": "in",
+    "start": 27.07,
+    "end": 27.19
+  },
+  {
+    "text": "here?",
+    "start": 27.19,
+    "end": 27.39
+  },
+  {
+    "text": "Yes,",
+    "start": 27.71,
+    "end": 27.77
+  }
+]

@@ -1,0 +1,465 @@
+[
+  {
+    "text": "Bro,",
+    "start": 0.25,
+    "end": 0.49
+  },
+  {
+    "text": "look",
+    "start": 0.49,
+    "end": 0.69
+  },
+  {
+    "text": "at",
+    "start": 0.69,
+    "end": 0.79
+  },
+  {
+    "text": "that",
+    "start": 0.79,
+    "end": 0.93
+  },
+  {
+    "text": "melon.",
+    "start": 0.93,
+    "end": 1.31
+  },
+  {
+    "text": "Yo,",
+    "start": 1.49,
+    "end": 1.85
+  },
+  {
+    "text": "that",
+    "start": 1.87,
+    "end": 2.73
+  },
+  {
+    "text": "is",
+    "start": 2.73,
+    "end": 2.93
+  },
+  {
+    "text": "crazy.",
+    "start": 2.93,
+    "end": 3.37
+  },
+  {
+    "text": "Now.",
+    "start": 3.91,
+    "end": 4.31
+  },
+  {
+    "text": "We",
+    "start": 4.37,
+    "end": 4.45
+  },
+  {
+    "text": "got",
+    "start": 4.45,
+    "end": 4.57
+  },
+  {
+    "text": "to",
+    "start": 4.57,
+    "end": 4.67
+  },
+  {
+    "text": "go",
+    "start": 4.67,
+    "end": 4.81
+  },
+  {
+    "text": "out.",
+    "start": 4.81,
+    "end": 5.01
+  },
+  {
+    "text": "We",
+    "start": 5.05,
+    "end": 5.27
+  },
+  {
+    "text": "got",
+    "start": 5.27,
+    "end": 5.43
+  },
+  {
+    "text": "to",
+    "start": 5.43,
+    "end": 5.51
+  },
+  {
+    "text": "go",
+    "start": 5.51,
+    "end": 5.63
+  },
+  {
+    "text": "out",
+    "start": 5.63,
+    "end": 5.75
+  },
+  {
+    "text": "and",
+    "start": 5.75,
+    "end": 5.83
+  },
+  {
+    "text": "see",
+    "start": 5.83,
+    "end": 5.95
+  },
+  {
+    "text": "that",
+    "start": 5.95,
+    "end": 6.15,
+    "eos": true
+  },
+  {
+    "text": "We",
+    "start": 7.43,
+    "end": 7.83
+  },
+  {
+    "text": "got",
+    "start": 7.83,
+    "end": 7.99
+  },
+  {
+    "text": "to",
+    "start": 7.99,
+    "end": 8.07
+  },
+  {
+    "text": "go",
+    "start": 8.07,
+    "end": 8.19
+  },
+  {
+    "text": "out",
+    "start": 8.19,
+    "end": 8.29
+  },
+  {
+    "text": "and",
+    "start": 8.29,
+    "end": 8.37
+  },
+  {
+    "text": "see",
+    "start": 8.37,
+    "end": 8.49
+  },
+  {
+    "text": "that",
+    "start": 8.49,
+    "end": 8.75
+  },
+  {
+    "text": "speak",
+    "start": 10.47,
+    "end": 11.35
+  },
+  {
+    "text": "Japanese",
+    "start": 11.35,
+    "end": 11.75
+  },
+  {
+    "text": "chef",
+    "start": 11.75,
+    "end": 12.41,
+    "eos": true
+  },
+  {
+    "text": "I'll",
+    "start": 13.49,
+    "end": 13.89
+  },
+  {
+    "text": "you",
+    "start": 13.89,
+    "end": 13.97
+  },
+  {
+    "text": "know",
+    "start": 13.97,
+    "end": 14.13
+  },
+  {
+    "text": "I'm",
+    "start": 14.13,
+    "end": 14.47
+  },
+  {
+    "text": "Poco.",
+    "start": 14.47,
+    "end": 14.93
+  },
+  {
+    "text": "I",
+    "start": 15.57,
+    "end": 15.97
+  },
+  {
+    "text": "know",
+    "start": 15.97,
+    "end": 16.13
+  },
+  {
+    "text": "a",
+    "start": 16.13,
+    "end": 16.29
+  },
+  {
+    "text": "little",
+    "start": 16.29,
+    "end": 16.35
+  },
+  {
+    "text": "bit",
+    "start": 16.35,
+    "end": 16.51
+  },
+  {
+    "text": "of",
+    "start": 16.51,
+    "end": 16.59
+  },
+  {
+    "text": "Japanese.",
+    "start": 16.59,
+    "end": 16.91
+  },
+  {
+    "text": "Yeah,",
+    "start": 17.21,
+    "end": 17.31
+  },
+  {
+    "text": "what",
+    "start": 17.31,
+    "end": 18.09
+  },
+  {
+    "text": "do",
+    "start": 18.09,
+    "end": 18.15
+  },
+  {
+    "text": "you",
+    "start": 18.15,
+    "end": 18.25
+  },
+  {
+    "text": "know?",
+    "start": 18.25,
+    "end": 18.51
+  },
+  {
+    "text": "I",
+    "start": 18.93,
+    "end": 19.21
+  },
+  {
+    "text": "know",
+    "start": 19.21,
+    "end": 19.41
+  },
+  {
+    "text": "a",
+    "start": 19.41,
+    "end": 19.55
+  },
+  {
+    "text": "little",
+    "start": 19.55,
+    "end": 19.87
+  },
+  {
+    "text": "bit",
+    "start": 19.87,
+    "end": 20.05
+  },
+  {
+    "text": "of",
+    "start": 20.05,
+    "end": 20.17
+  },
+  {
+    "text": "Japanese",
+    "start": 20.17,
+    "end": 20.57,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 22.23,
+    "end": 22.63
+  },
+  {
+    "text": "can",
+    "start": 22.63,
+    "end": 22.97
+  },
+  {
+    "text": "say",
+    "start": 22.97,
+    "end": 23.45,
+    "eos": true
+  },
+  {
+    "text": "Nihongo",
+    "start": 25.41,
+    "end": 25.93
+  },
+  {
+    "text": "Boku.",
+    "start": 25.93,
+    "end": 26.45
+  },
+  {
+    "text": "No,",
+    "start": 26.61,
+    "end": 26.71
+  },
+  {
+    "text": "you",
+    "start": 26.79,
+    "end": 26.87
+  },
+  {
+    "text": "may",
+    "start": 26.87,
+    "end": 26.99
+  },
+  {
+    "text": "know",
+    "start": 26.99,
+    "end": 27.15
+  },
+  {
+    "text": "Kani.",
+    "start": 27.15,
+    "end": 27.37
+  },
+  {
+    "text": "Oh",
+    "start": 28.09,
+    "end": 28.39,
+    "eos": true
+  },
+  {
+    "text": "Yes,",
+    "start": 28.39,
+    "end": 29.15
+  },
+  {
+    "text": "you",
+    "start": 29.41,
+    "end": 29.51
+  },
+  {
+    "text": "know,",
+    "start": 29.51,
+    "end": 29.67
+  },
+  {
+    "text": "I",
+    "start": 29.73,
+    "end": 29.97
+  },
+  {
+    "text": "know",
+    "start": 29.97,
+    "end": 30.11,
+    "eos": true
+  },
+  {
+    "text": "Yeah",
+    "start": 30.83,
+    "end": 31.35,
+    "eos": true
+  },
+  {
+    "text": "Japan",
+    "start": 32.59,
+    "end": 33.11
+  },
+  {
+    "text": "is",
+    "start": 33.11,
+    "end": 33.31
+  },
+  {
+    "text": "your",
+    "start": 33.31,
+    "end": 33.41
+  },
+  {
+    "text": "dream",
+    "start": 33.41,
+    "end": 33.67
+  },
+  {
+    "text": "country.",
+    "start": 33.67,
+    "end": 34.03
+  },
+  {
+    "text": "Yes.",
+    "start": 34.21,
+    "end": 34.53
+  },
+  {
+    "text": "Oh",
+    "start": 34.67,
+    "end": 35.09,
+    "eos": true
+  },
+  {
+    "text": "Amazing.",
+    "start": 35.09,
+    "end": 35.69
+  },
+  {
+    "text": "Yeah.",
+    "start": 36.03,
+    "end": 36.31
+  },
+  {
+    "text": "Do",
+    "start": 36.67,
+    "end": 37.03
+  },
+  {
+    "text": "you",
+    "start": 37.03,
+    "end": 37.11
+  },
+  {
+    "text": "have",
+    "start": 37.11,
+    "end": 37.15
+  },
+  {
+    "text": "another",
+    "start": 37.15,
+    "end": 37.35
+  },
+  {
+    "text": "favorite",
+    "start": 37.35,
+    "end": 37.65
+  },
+  {
+    "text": "Japanese",
+    "start": 37.65,
+    "end": 38.09
+  },
+  {
+    "text": "word?",
+    "start": 38.09,
+    "end": 38.35
+  }
+]

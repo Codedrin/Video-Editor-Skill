@@ -1,0 +1,191 @@
+[
+  {
+    "text": "No,",
+    "start": 0.25,
+    "end": 0.71
+  },
+  {
+    "text": "no,",
+    "start": 0.73,
+    "end": 1.07
+  },
+  {
+    "text": "I'm",
+    "start": 1.07,
+    "end": 1.31
+  },
+  {
+    "text": "just",
+    "start": 1.31,
+    "end": 1.65
+  },
+  {
+    "text": "here",
+    "start": 1.65,
+    "end": 1.91
+  },
+  {
+    "text": "bro.",
+    "start": 1.91,
+    "end": 2.13
+  },
+  {
+    "text": "No,",
+    "start": 2.13,
+    "end": 2.53
+  },
+  {
+    "text": "what",
+    "start": 2.55,
+    "end": 2.73
+  },
+  {
+    "text": "do",
+    "start": 2.73,
+    "end": 2.81
+  },
+  {
+    "text": "you",
+    "start": 2.81,
+    "end": 2.85
+  },
+  {
+    "text": "mean?",
+    "start": 2.85,
+    "end": 2.91
+  },
+  {
+    "text": "Don't",
+    "start": 3.17,
+    "end": 3.23
+  },
+  {
+    "text": "do",
+    "start": 3.23,
+    "end": 3.37
+  },
+  {
+    "text": "it.",
+    "start": 3.37,
+    "end": 3.61
+  },
+  {
+    "text": "Don't",
+    "start": 3.61,
+    "end": 3.87
+  },
+  {
+    "text": "do",
+    "start": 3.87,
+    "end": 4.03
+  },
+  {
+    "text": "it.",
+    "start": 4.03,
+    "end": 4.85
+  },
+  {
+    "text": "No",
+    "start": 5.91,
+    "end": 6.37,
+    "eos": true
+  },
+  {
+    "text": "Come",
+    "start": 6.37,
+    "end": 6.37
+  },
+  {
+    "text": "on,",
+    "start": 6.37,
+    "end": 6.49
+  },
+  {
+    "text": "bro",
+    "start": 6.55,
+    "end": 6.83,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 12.06,
+    "end": 12.52
+  },
+  {
+    "text": "we've",
+    "start": 12.52,
+    "end": 12.98
+  },
+  {
+    "text": "been",
+    "start": 12.98,
+    "end": 13.1
+  },
+  {
+    "text": "for",
+    "start": 13.1,
+    "end": 13.3
+  },
+  {
+    "text": "real",
+    "start": 13.3,
+    "end": 13.66,
+    "eos": true
+  },
+  {
+    "text": "It's",
+    "start": 23.51,
+    "end": 23.97
+  },
+  {
+    "text": "like",
+    "start": 23.97,
+    "end": 24.07
+  },
+  {
+    "text": "an",
+    "start": 24.07,
+    "end": 24.23
+  },
+  {
+    "text": "apple",
+    "start": 24.23,
+    "end": 24.45
+  },
+  {
+    "text": "fritter,",
+    "start": 24.45,
+    "end": 24.81
+  },
+  {
+    "text": "whoa,",
+    "start": 24.81,
+    "end": 25.95
+  },
+  {
+    "text": "what",
+    "start": 26.05,
+    "end": 27.61
+  },
+  {
+    "text": "are",
+    "start": 27.61,
+    "end": 27.67
+  },
+  {
+    "text": "you",
+    "start": 27.67,
+    "end": 27.73
+  },
+  {
+    "text": "doing",
+    "start": 27.73,
+    "end": 27.91
+  },
+  {
+    "text": "man?",
+    "start": 27.91,
+    "end": 28.17,
+    "eos": true
+  }
+]

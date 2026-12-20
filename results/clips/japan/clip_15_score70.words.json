@@ -1,0 +1,394 @@
+[
+  {
+    "text": "Okay,",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "so",
+    "start": 0.65,
+    "end": 1.05
+  },
+  {
+    "text": "why",
+    "start": 1.05,
+    "end": 1.23
+  },
+  {
+    "text": "wasn't",
+    "start": 1.23,
+    "end": 1.43
+  },
+  {
+    "text": "in",
+    "start": 1.43,
+    "end": 1.51
+  },
+  {
+    "text": "your",
+    "start": 1.51,
+    "end": 1.57
+  },
+  {
+    "text": "pocket?",
+    "start": 1.57,
+    "end": 1.83
+  },
+  {
+    "text": "It",
+    "start": 2.25,
+    "end": 2.55
+  },
+  {
+    "text": "wasn't",
+    "start": 2.55,
+    "end": 3.03
+  },
+  {
+    "text": "look",
+    "start": 3.03,
+    "end": 3.73
+  },
+  {
+    "text": "more",
+    "start": 3.73,
+    "end": 4.23
+  },
+  {
+    "text": "food.",
+    "start": 4.23,
+    "end": 4.61
+  },
+  {
+    "text": "That's",
+    "start": 4.61,
+    "end": 4.87
+  },
+  {
+    "text": "not",
+    "start": 4.87,
+    "end": 5.01
+  },
+  {
+    "text": "food.",
+    "start": 5.01,
+    "end": 5.19
+  },
+  {
+    "text": "That's",
+    "start": 5.53,
+    "end": 5.93
+  },
+  {
+    "text": "not",
+    "start": 5.93,
+    "end": 6.03
+  },
+  {
+    "text": "food.",
+    "start": 6.03,
+    "end": 6.19
+  },
+  {
+    "text": "That's",
+    "start": 6.29,
+    "end": 6.41
+  },
+  {
+    "text": "not",
+    "start": 6.41,
+    "end": 6.51
+  },
+  {
+    "text": "food",
+    "start": 6.51,
+    "end": 6.73,
+    "eos": true
+  },
+  {
+    "text": "That's",
+    "start": 6.73,
+    "end": 7.13
+  },
+  {
+    "text": "not",
+    "start": 7.13,
+    "end": 7.29
+  },
+  {
+    "text": "food",
+    "start": 7.29,
+    "end": 7.61,
+    "eos": true
+  },
+  {
+    "text": "Why",
+    "start": 8.69,
+    "end": 9.01
+  },
+  {
+    "text": "you",
+    "start": 9.01,
+    "end": 9.19
+  },
+  {
+    "text": "wasn't",
+    "start": 9.19,
+    "end": 9.51
+  },
+  {
+    "text": "food",
+    "start": 9.51,
+    "end": 9.77
+  },
+  {
+    "text": "though?",
+    "start": 9.77,
+    "end": 10.07,
+    "eos": true
+  },
+  {
+    "text": "Look",
+    "start": 11.93,
+    "end": 12.25
+  },
+  {
+    "text": "at",
+    "start": 12.25,
+    "end": 12.57
+  },
+  {
+    "text": "my",
+    "start": 12.57,
+    "end": 12.73
+  },
+  {
+    "text": "pocket,",
+    "start": 12.73,
+    "end": 13.13
+  },
+  {
+    "text": "bro.",
+    "start": 13.27,
+    "end": 13.47
+  },
+  {
+    "text": "Why",
+    "start": 13.55,
+    "end": 13.71
+  },
+  {
+    "text": "you",
+    "start": 13.71,
+    "end": 13.83
+  },
+  {
+    "text": "always",
+    "start": 13.83,
+    "end": 13.99
+  },
+  {
+    "text": "got",
+    "start": 13.99,
+    "end": 14.11
+  },
+  {
+    "text": "food",
+    "start": 14.11,
+    "end": 14.31
+  },
+  {
+    "text": "in",
+    "start": 14.31,
+    "end": 14.45
+  },
+  {
+    "text": "your",
+    "start": 14.45,
+    "end": 14.55
+  },
+  {
+    "text": "pocket?",
+    "start": 14.55,
+    "end": 14.71
+  },
+  {
+    "text": "I",
+    "start": 14.71,
+    "end": 14.79
+  },
+  {
+    "text": "ain't",
+    "start": 14.79,
+    "end": 14.91
+  },
+  {
+    "text": "got",
+    "start": 14.91,
+    "end": 15.03
+  },
+  {
+    "text": "food",
+    "start": 15.03,
+    "end": 15.25
+  },
+  {
+    "text": "in",
+    "start": 15.25,
+    "end": 15.35
+  },
+  {
+    "text": "my",
+    "start": 15.35,
+    "end": 15.45
+  },
+  {
+    "text": "pockets,",
+    "start": 15.45,
+    "end": 15.77
+  },
+  {
+    "text": "bro",
+    "start": 15.87,
+    "end": 16.09,
+    "eos": true
+  },
+  {
+    "text": "He's",
+    "start": 17.15,
+    "end": 17.47
+  },
+  {
+    "text": "gonna",
+    "start": 17.47,
+    "end": 17.59
+  },
+  {
+    "text": "eat",
+    "start": 17.59,
+    "end": 17.87
+  },
+  {
+    "text": "this",
+    "start": 17.87,
+    "end": 18.05,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 18.05,
+    "end": 18.55
+  },
+  {
+    "text": "it's",
+    "start": 18.57,
+    "end": 19.17
+  },
+  {
+    "text": "not",
+    "start": 19.17,
+    "end": 19.17
+  },
+  {
+    "text": "about",
+    "start": 19.17,
+    "end": 19.39
+  },
+  {
+    "text": "to",
+    "start": 19.39,
+    "end": 19.57
+  },
+  {
+    "text": "eat",
+    "start": 19.57,
+    "end": 19.73
+  },
+  {
+    "text": "that,",
+    "start": 19.73,
+    "end": 19.97
+  },
+  {
+    "text": "bro",
+    "start": 20.01,
+    "end": 20.31,
+    "eos": true
+  },
+  {
+    "text": "Are",
+    "start": 21.17,
+    "end": 21.49
+  },
+  {
+    "text": "you",
+    "start": 21.49,
+    "end": 21.61
+  },
+  {
+    "text": "thinking",
+    "start": 21.61,
+    "end": 21.73
+  },
+  {
+    "text": "about",
+    "start": 21.73,
+    "end": 21.87
+  },
+  {
+    "text": "to",
+    "start": 21.87,
+    "end": 21.95
+  },
+  {
+    "text": "eat",
+    "start": 21.95,
+    "end": 22.07
+  },
+  {
+    "text": "stuff,",
+    "start": 22.07,
+    "end": 22.27
+  },
+  {
+    "text": "bro?",
+    "start": 22.45,
+    "end": 22.63
+  },
+  {
+    "text": "Bad,",
+    "start": 22.75,
+    "end": 22.91
+  },
+  {
+    "text": "man.",
+    "start": 23.05,
+    "end": 23.13
+  },
+  {
+    "text": "That's",
+    "start": 23.17,
+    "end": 23.33
+  },
+  {
+    "text": "really",
+    "start": 23.33,
+    "end": 23.49
+  },
+  {
+    "text": "bad.",
+    "start": 23.49,
+    "end": 23.77
+  },
+  {
+    "text": "Listen.",
+    "start": 23.81,
+    "end": 24.05
+  },
+  {
+    "text": "No",
+    "start": 24.09,
+    "end": 24.25,
+    "eos": true
+  }
+]

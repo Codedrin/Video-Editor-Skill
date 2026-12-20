@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.61
+  },
+  {
+    "text": "bro,",
+    "start": 0.61,
+    "end": 1.33
+  },
+  {
+    "text": "really",
+    "start": 1.51,
+    "end": 1.93
+  },
+  {
+    "text": "you",
+    "start": 1.93,
+    "end": 2.11
+  },
+  {
+    "text": "want",
+    "start": 2.11,
+    "end": 2.23
+  },
+  {
+    "text": "a",
+    "start": 2.23,
+    "end": 2.33
+  },
+  {
+    "text": "picture",
+    "start": 2.33,
+    "end": 2.57,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 9.04,
+    "end": 9.76
+  },
+  {
+    "text": "thank",
+    "start": 9.76,
+    "end": 10.16
+  },
+  {
+    "text": "you",
+    "start": 10.16,
+    "end": 10.5,
+    "eos": true
+  },
+  {
+    "text": "Yeah",
+    "start": 12.72,
+    "end": 13.44,
+    "eos": true
+  },
+  {
+    "text": "Are",
+    "start": 14.86,
+    "end": 15.58
+  },
+  {
+    "text": "you",
+    "start": 15.58,
+    "end": 16.3
+  },
+  {
+    "text": "ready?",
+    "start": 16.3,
+    "end": 16.48,
+    "eos": true
+  },
+  {
+    "text": "Oh",
+    "start": 46.51,
+    "end": 47.91,
+    "eos": true
+  }
+]

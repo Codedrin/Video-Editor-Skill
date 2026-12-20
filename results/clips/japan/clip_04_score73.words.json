@@ -1,0 +1,156 @@
+[
+  {
+    "text": "This",
+    "start": 0.25,
+    "end": 0.57
+  },
+  {
+    "text": "is",
+    "start": 0.57,
+    "end": 0.73,
+    "eos": true
+  },
+  {
+    "text": "Magnificent",
+    "start": 2.31,
+    "end": 2.83
+  },
+  {
+    "text": "bro",
+    "start": 2.83,
+    "end": 3.13,
+    "eos": true
+  },
+  {
+    "text": "Hey",
+    "start": 5.19,
+    "end": 5.71
+  },
+  {
+    "text": "man",
+    "start": 5.71,
+    "end": 6.23,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 6.23,
+    "end": 6.43
+  },
+  {
+    "text": "about",
+    "start": 6.43,
+    "end": 6.53
+  },
+  {
+    "text": "to",
+    "start": 6.53,
+    "end": 6.67
+  },
+  {
+    "text": "really",
+    "start": 6.67,
+    "end": 6.93
+  },
+  {
+    "text": "be",
+    "start": 6.93,
+    "end": 7.15
+  },
+  {
+    "text": "a",
+    "start": 7.15,
+    "end": 7.29,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 8.29,
+    "end": 8.81
+  },
+  {
+    "text": "I",
+    "start": 9.21,
+    "end": 9.43
+  },
+  {
+    "text": "don't",
+    "start": 9.43,
+    "end": 9.51
+  },
+  {
+    "text": "have",
+    "start": 9.51,
+    "end": 9.65
+  },
+  {
+    "text": "an",
+    "start": 9.65,
+    "end": 9.77
+  },
+  {
+    "text": "arm",
+    "start": 9.77,
+    "end": 10.07,
+    "eos": true
+  },
+  {
+    "text": "Susei",
+    "start": 11.53,
+    "end": 12.05,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 12.05,
+    "end": 12.19
+  },
+  {
+    "text": "don't",
+    "start": 12.19,
+    "end": 12.69
+  },
+  {
+    "text": "have",
+    "start": 12.69,
+    "end": 12.79
+  },
+  {
+    "text": "an",
+    "start": 12.79,
+    "end": 12.91
+  },
+  {
+    "text": "arm",
+    "start": 12.91,
+    "end": 13.09,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 13.09,
+    "end": 13.45
+  },
+  {
+    "text": "no,",
+    "start": 13.45,
+    "end": 14.11
+  },
+  {
+    "text": "no,",
+    "start": 14.11,
+    "end": 14.37
+  },
+  {
+    "text": "no",
+    "start": 14.37,
+    "end": 14.99,
+    "eos": true
+  },
+  {
+    "text": "Oh",
+    "start": 14.99,
+    "end": 15.87,
+    "eos": true
+  }
+]

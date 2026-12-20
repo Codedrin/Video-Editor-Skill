@@ -1,0 +1,158 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.61
+  },
+  {
+    "text": "is",
+    "start": 0.65,
+    "end": 0.75
+  },
+  {
+    "text": "that",
+    "start": 0.75,
+    "end": 0.87
+  },
+  {
+    "text": "my",
+    "start": 0.87,
+    "end": 1.13
+  },
+  {
+    "text": "coat?",
+    "start": 1.13,
+    "end": 1.51,
+    "eos": true
+  },
+  {
+    "text": "Yeah",
+    "start": 3.07,
+    "end": 3.43,
+    "eos": true
+  },
+  {
+    "text": "Seriously,",
+    "start": 4.33,
+    "end": 4.87
+  },
+  {
+    "text": "all",
+    "start": 12.08,
+    "end": 12.48
+  },
+  {
+    "text": "right,",
+    "start": 12.48,
+    "end": 12.54
+  },
+  {
+    "text": "what",
+    "start": 12.56,
+    "end": 12.64
+  },
+  {
+    "text": "are",
+    "start": 12.64,
+    "end": 12.68
+  },
+  {
+    "text": "we",
+    "start": 12.68,
+    "end": 12.76
+  },
+  {
+    "text": "doing",
+    "start": 12.76,
+    "end": 12.88
+  },
+  {
+    "text": "here?",
+    "start": 12.88,
+    "end": 13.28
+  },
+  {
+    "text": "Oh",
+    "start": 16.42,
+    "end": 16.96,
+    "eos": true
+  },
+  {
+    "text": "Really,",
+    "start": 19.42,
+    "end": 19.96
+  },
+  {
+    "text": "oh",
+    "start": 19.96,
+    "end": 20.5
+  },
+  {
+    "text": "this",
+    "start": 20.5,
+    "end": 20.68
+  },
+  {
+    "text": "is",
+    "start": 20.68,
+    "end": 20.9
+  },
+  {
+    "text": "it",
+    "start": 20.9,
+    "end": 21.22,
+    "eos": true
+  },
+  {
+    "text": "Where",
+    "start": 28.1,
+    "end": 28.64
+  },
+  {
+    "text": "are",
+    "start": 33.66,
+    "end": 34.2
+  },
+  {
+    "text": "you",
+    "start": 34.2,
+    "end": 34.28
+  },
+  {
+    "text": "going",
+    "start": 34.28,
+    "end": 34.68,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 40.44,
+    "end": 40.98
+  },
+  {
+    "text": "bro,",
+    "start": 40.98,
+    "end": 41.34
+  },
+  {
+    "text": "no,",
+    "start": 41.38,
+    "end": 41.56
+  },
+  {
+    "text": "no,",
+    "start": 41.62,
+    "end": 41.76
+  },
+  {
+    "text": "not",
+    "start": 41.76,
+    "end": 41.92
+  },
+  {
+    "text": "yet",
+    "start": 41.92,
+    "end": 42.08,
+    "eos": true
+  }
+]

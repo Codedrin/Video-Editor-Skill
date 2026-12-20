@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.63
+  },
+  {
+    "text": "what",
+    "start": 0.65,
+    "end": 0.77
+  },
+  {
+    "text": "is",
+    "start": 0.77,
+    "end": 0.85
+  },
+  {
+    "text": "wrong?",
+    "start": 0.85,
+    "end": 1.05,
+    "eos": true
+  },
+  {
+    "text": "Oi,",
+    "start": 8.74,
+    "end": 9.12
+  },
+  {
+    "text": "wait,",
+    "start": 12.97,
+    "end": 13.19
+  },
+  {
+    "text": "oh",
+    "start": 13.25,
+    "end": 13.33
+  },
+  {
+    "text": "it's",
+    "start": 13.33,
+    "end": 13.45
+  },
+  {
+    "text": "falling",
+    "start": 13.45,
+    "end": 13.67
+  },
+  {
+    "text": "here",
+    "start": 13.67,
+    "end": 14.07,
+    "eos": true
+  },
+  {
+    "text": "Shit",
+    "start": 15.51,
+    "end": 15.89,
+    "eos": true
+  }
+]

@@ -1,0 +1,246 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.61
+  },
+  {
+    "text": "there's",
+    "start": 0.71,
+    "end": 0.87
+  },
+  {
+    "text": "a",
+    "start": 0.87,
+    "end": 0.97
+  },
+  {
+    "text": "red...",
+    "start": 0.97,
+    "end": 1.51,
+    "eos": true
+  },
+  {
+    "text": "Yo,",
+    "start": 1.51,
+    "end": 1.73
+  },
+  {
+    "text": "I",
+    "start": 1.77,
+    "end": 1.91
+  },
+  {
+    "text": "never",
+    "start": 1.91,
+    "end": 2.09
+  },
+  {
+    "text": "knew",
+    "start": 2.09,
+    "end": 2.27
+  },
+  {
+    "text": "there",
+    "start": 2.27,
+    "end": 2.45
+  },
+  {
+    "text": "was",
+    "start": 2.45,
+    "end": 2.55
+  },
+  {
+    "text": "hot",
+    "start": 2.55,
+    "end": 2.85
+  },
+  {
+    "text": "dumplings.",
+    "start": 2.85,
+    "end": 3.23,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 3.23,
+    "end": 3.57
+  },
+  {
+    "text": "want",
+    "start": 3.57,
+    "end": 3.69
+  },
+  {
+    "text": "to",
+    "start": 3.69,
+    "end": 3.79
+  },
+  {
+    "text": "try",
+    "start": 3.79,
+    "end": 4.01
+  },
+  {
+    "text": "it.",
+    "start": 4.01,
+    "end": 4.39,
+    "eos": true
+  },
+  {
+    "text": "Should",
+    "start": 7.51,
+    "end": 7.87
+  },
+  {
+    "text": "we",
+    "start": 7.87,
+    "end": 8.23
+  },
+  {
+    "text": "just",
+    "start": 8.23,
+    "end": 8.39
+  },
+  {
+    "text": "split",
+    "start": 8.39,
+    "end": 8.63
+  },
+  {
+    "text": "it?",
+    "start": 8.63,
+    "end": 8.81,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 9.35,
+    "end": 9.41
+  },
+  {
+    "text": "pretty",
+    "start": 9.41,
+    "end": 9.83
+  },
+  {
+    "text": "sure",
+    "start": 9.83,
+    "end": 9.99
+  },
+  {
+    "text": "you",
+    "start": 9.99,
+    "end": 10.07
+  },
+  {
+    "text": "can",
+    "start": 10.07,
+    "end": 10.17
+  },
+  {
+    "text": "split",
+    "start": 10.17,
+    "end": 10.35
+  },
+  {
+    "text": "it.",
+    "start": 10.35,
+    "end": 10.61,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 10.69,
+    "end": 10.91
+  },
+  {
+    "text": "no,",
+    "start": 11.59,
+    "end": 11.89
+  },
+  {
+    "text": "no,",
+    "start": 12.07,
+    "end": 12.07
+  },
+  {
+    "text": "no.",
+    "start": 12.25,
+    "end": 12.41,
+    "eos": true
+  },
+  {
+    "text": "If",
+    "start": 12.51,
+    "end": 12.63
+  },
+  {
+    "text": "he",
+    "start": 12.63,
+    "end": 12.73
+  },
+  {
+    "text": "wants",
+    "start": 12.73,
+    "end": 12.89
+  },
+  {
+    "text": "it,",
+    "start": 12.89,
+    "end": 13.03
+  },
+  {
+    "text": "he",
+    "start": 13.09,
+    "end": 13.11
+  },
+  {
+    "text": "wants",
+    "start": 13.11,
+    "end": 13.25
+  },
+  {
+    "text": "it.",
+    "start": 13.25,
+    "end": 13.43,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 14.25,
+    "end": 14.25
+  },
+  {
+    "text": "no,",
+    "start": 14.31,
+    "end": 14.51
+  },
+  {
+    "text": "it's",
+    "start": 15.13,
+    "end": 15.49
+  },
+  {
+    "text": "good.",
+    "start": 15.49,
+    "end": 16.79,
+    "eos": true
+  },
+  {
+    "text": "It's",
+    "start": 17.21,
+    "end": 17.57
+  },
+  {
+    "text": "good.",
+    "start": 17.57,
+    "end": 17.73,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 18.15,
+    "end": 18.33
+  }
+]

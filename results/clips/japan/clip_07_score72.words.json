@@ -1,0 +1,260 @@
+[
+  {
+    "text": "No,",
+    "start": 0.25,
+    "end": 0.33
+  },
+  {
+    "text": "no,",
+    "start": 0.53,
+    "end": 0.53
+  },
+  {
+    "text": "Nika.",
+    "start": 0.81,
+    "end": 1.13,
+    "eos": true
+  },
+  {
+    "text": "What?",
+    "start": 1.57,
+    "end": 1.79,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 1.79,
+    "end": 2.51,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 2.79,
+    "end": 3.07
+  },
+  {
+    "text": "Nika.",
+    "start": 3.17,
+    "end": 3.61,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 4.31,
+    "end": 4.49,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 5.63,
+    "end": 6.19,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 6.29,
+    "end": 6.59,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 7.31,
+    "end": 7.87,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 8.07,
+    "end": 8.07
+  },
+  {
+    "text": "Nika.",
+    "start": 8.21,
+    "end": 8.47,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 9.39,
+    "end": 9.47,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 10.77,
+    "end": 11.07,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 11.23,
+    "end": 11.43
+  },
+  {
+    "text": "my",
+    "start": 11.61,
+    "end": 11.75
+  },
+  {
+    "text": "God.",
+    "start": 11.75,
+    "end": 12.05,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 13.33,
+    "end": 13.89,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 14.31,
+    "end": 14.33
+  },
+  {
+    "text": "dream.",
+    "start": 14.33,
+    "end": 14.53,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 14.97,
+    "end": 15.15
+  },
+  {
+    "text": "Nika.",
+    "start": 15.31,
+    "end": 15.53,
+    "eos": true
+  },
+  {
+    "text": "Nika.",
+    "start": 16.09,
+    "end": 16.25,
+    "eos": true
+  },
+  {
+    "text": "Huh?",
+    "start": 17.33,
+    "end": 17.61,
+    "eos": true
+  },
+  {
+    "text": "Time",
+    "start": 18.41,
+    "end": 18.61
+  },
+  {
+    "text": "freeze?",
+    "start": 18.61,
+    "end": 18.81,
+    "eos": true
+  },
+  {
+    "text": "Yes,",
+    "start": 19.19,
+    "end": 19.35
+  },
+  {
+    "text": "yes.",
+    "start": 19.45,
+    "end": 19.65,
+    "eos": true
+  },
+  {
+    "text": "Okay.",
+    "start": 20.97,
+    "end": 21.33,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 23.72,
+    "end": 24.04
+  },
+  {
+    "text": "my",
+    "start": 24.08,
+    "end": 24.46
+  },
+  {
+    "text": "God.",
+    "start": 24.46,
+    "end": 24.76,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 25.18,
+    "end": 25.54,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 26.36,
+    "end": 26.56
+  },
+  {
+    "text": "string.",
+    "start": 26.78,
+    "end": 26.8,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 27.0,
+    "end": 27.02
+  },
+  {
+    "text": "string.",
+    "start": 27.02,
+    "end": 27.82,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 28.12,
+    "end": 28.12
+  },
+  {
+    "text": "string.",
+    "start": 28.12,
+    "end": 28.2,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 28.7,
+    "end": 28.88
+  },
+  {
+    "text": "string.",
+    "start": 28.88,
+    "end": 29.48,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 30.2,
+    "end": 30.44
+  },
+  {
+    "text": "string.",
+    "start": 30.44,
+    "end": 30.46,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 30.46,
+    "end": 30.8
+  },
+  {
+    "text": "string?",
+    "start": 30.8,
+    "end": 30.8,
+    "eos": true
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "text": "In",
+    "start": 0.25,
+    "end": 0.81
+  },
+  {
+    "text": "Tokyo,",
+    "start": 0.81,
+    "end": 1.13
+  },
+  {
+    "text": "I'm",
+    "start": 1.45,
+    "end": 2.31
+  },
+  {
+    "text": "gonna",
+    "start": 2.31,
+    "end": 2.41
+  },
+  {
+    "text": "be",
+    "start": 2.41,
+    "end": 2.53
+  },
+  {
+    "text": "doing",
+    "start": 2.53,
+    "end": 2.69
+  },
+  {
+    "text": "something",
+    "start": 2.69,
+    "end": 2.97
+  },
+  {
+    "text": "crazy.",
+    "start": 2.97,
+    "end": 3.27
+  },
+  {
+    "text": "You",
+    "start": 3.65,
+    "end": 4.21
+  },
+  {
+    "text": "should",
+    "start": 4.21,
+    "end": 4.31
+  },
+  {
+    "text": "look",
+    "start": 4.31,
+    "end": 4.47
+  },
+  {
+    "text": "out",
+    "start": 4.47,
+    "end": 4.63
+  },
+  {
+    "text": "for",
+    "start": 4.63,
+    "end": 4.83
+  },
+  {
+    "text": "it",
+    "start": 4.83,
+    "end": 5.11,
+    "eos": true
+  },
+  {
+    "text": "Yes,",
+    "start": 8.13,
+    "end": 8.69
+  },
+  {
+    "text": "hi",
+    "start": 8.69,
+    "end": 9.25,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 10.35,
+    "end": 10.91
+  },
+  {
+    "text": "got",
+    "start": 10.91,
+    "end": 11.05
+  },
+  {
+    "text": "the",
+    "start": 11.05,
+    "end": 11.23
+  },
+  {
+    "text": "game",
+    "start": 11.23,
+    "end": 11.43,
+    "eos": true
+  },
+  {
+    "text": "All",
+    "start": 14.07,
+    "end": 14.63
+  },
+  {
+    "text": "right,",
+    "start": 14.63,
+    "end": 15.19
+  },
+  {
+    "text": "so",
+    "start": 15.23,
+    "end": 15.31
+  },
+  {
+    "text": "let's",
+    "start": 15.31,
+    "end": 15.55
+  },
+  {
+    "text": "go",
+    "start": 15.55,
+    "end": 15.73
+  },
+  {
+    "text": "it",
+    "start": 15.73,
+    "end": 16.09,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 17.47,
+    "end": 17.99
+  },
+  {
+    "text": "go",
+    "start": 17.99,
+    "end": 18.17
+  },
+  {
+    "text": "let's",
+    "start": 18.17,
+    "end": 18.59
+  },
+  {
+    "text": "do",
+    "start": 18.59,
+    "end": 18.75
+  },
+  {
+    "text": "it",
+    "start": 18.75,
+    "end": 19.21,
+    "eos": true
+  }
+]

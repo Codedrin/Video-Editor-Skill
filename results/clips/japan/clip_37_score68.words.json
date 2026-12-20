@@ -1,0 +1,65 @@
+[
+  {
+    "text": "How",
+    "start": 0.25,
+    "end": 0.43
+  },
+  {
+    "text": "did",
+    "start": 0.43,
+    "end": 0.51
+  },
+  {
+    "text": "I",
+    "start": 0.51,
+    "end": 0.65
+  },
+  {
+    "text": "miss",
+    "start": 0.65,
+    "end": 0.99
+  },
+  {
+    "text": "that?",
+    "start": 0.99,
+    "end": 1.27,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 25.73,
+    "end": 26.13
+  },
+  {
+    "text": "too",
+    "start": 26.13,
+    "end": 26.31
+  },
+  {
+    "text": "cold,",
+    "start": 26.31,
+    "end": 26.67
+  },
+  {
+    "text": "baby.",
+    "start": 26.73,
+    "end": 26.97,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 29.83,
+    "end": 30.23
+  },
+  {
+    "text": "go,",
+    "start": 30.23,
+    "end": 30.43
+  },
+  {
+    "text": "baby.",
+    "start": 30.57,
+    "end": 30.75,
+    "eos": true
+  }
+]

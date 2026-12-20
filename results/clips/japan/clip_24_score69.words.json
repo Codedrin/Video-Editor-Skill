@@ -1,0 +1,259 @@
+[
+  {
+    "text": "Chad,",
+    "start": 0.25,
+    "end": 0.69
+  },
+  {
+    "text": "that's",
+    "start": 0.83,
+    "end": 1.09
+  },
+  {
+    "text": "Mount",
+    "start": 1.09,
+    "end": 1.25
+  },
+  {
+    "text": "Fuji",
+    "start": 1.25,
+    "end": 1.67,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 1.67,
+    "end": 2.39
+  },
+  {
+    "text": "this",
+    "start": 2.47,
+    "end": 2.67
+  },
+  {
+    "text": "is",
+    "start": 2.67,
+    "end": 2.83
+  },
+  {
+    "text": "Mount",
+    "start": 2.83,
+    "end": 2.97
+  },
+  {
+    "text": "Fuji?",
+    "start": 2.97,
+    "end": 3.31,
+    "eos": true
+  },
+  {
+    "text": "Yes",
+    "start": 4.37,
+    "end": 4.81,
+    "eos": true
+  },
+  {
+    "text": "Somebody,",
+    "start": 5.79,
+    "end": 6.23
+  },
+  {
+    "text": "my",
+    "start": 6.31,
+    "end": 6.45
+  },
+  {
+    "text": "Chad",
+    "start": 6.45,
+    "end": 6.57
+  },
+  {
+    "text": "just",
+    "start": 6.57,
+    "end": 6.73
+  },
+  {
+    "text": "said",
+    "start": 6.73,
+    "end": 6.97
+  },
+  {
+    "text": "it",
+    "start": 6.97,
+    "end": 7.19,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 7.19,
+    "end": 7.41
+  },
+  {
+    "text": "it's",
+    "start": 7.49,
+    "end": 7.53
+  },
+  {
+    "text": "not",
+    "start": 7.53,
+    "end": 7.77,
+    "eos": true
+  },
+  {
+    "text": "Yes,",
+    "start": 7.77,
+    "end": 8.19
+  },
+  {
+    "text": "it",
+    "start": 8.25,
+    "end": 8.33
+  },
+  {
+    "text": "is",
+    "start": 8.33,
+    "end": 8.69,
+    "eos": true
+  },
+  {
+    "text": "Mount",
+    "start": 8.69,
+    "end": 9.29
+  },
+  {
+    "text": "Fuji",
+    "start": 9.29,
+    "end": 9.77
+  },
+  {
+    "text": "is",
+    "start": 9.77,
+    "end": 10.17
+  },
+  {
+    "text": "in",
+    "start": 10.17,
+    "end": 10.29
+  },
+  {
+    "text": "a",
+    "start": 10.29,
+    "end": 10.39
+  },
+  {
+    "text": "different",
+    "start": 10.39,
+    "end": 10.61
+  },
+  {
+    "text": "place",
+    "start": 10.61,
+    "end": 11.19,
+    "eos": true
+  },
+  {
+    "text": "Where's",
+    "start": 11.77,
+    "end": 12.21
+  },
+  {
+    "text": "the",
+    "start": 12.21,
+    "end": 12.29
+  },
+  {
+    "text": "idea?",
+    "start": 12.29,
+    "end": 12.45,
+    "eos": true
+  },
+  {
+    "text": "That's",
+    "start": 13.65,
+    "end": 14.09
+  },
+  {
+    "text": "not",
+    "start": 14.09,
+    "end": 14.53
+  },
+  {
+    "text": "Mount",
+    "start": 14.53,
+    "end": 14.67
+  },
+  {
+    "text": "Fuji",
+    "start": 14.67,
+    "end": 14.87,
+    "eos": true
+  },
+  {
+    "text": "That",
+    "start": 14.87,
+    "end": 14.99
+  },
+  {
+    "text": "is",
+    "start": 14.99,
+    "end": 15.17
+  },
+  {
+    "text": "Mount",
+    "start": 15.17,
+    "end": 15.37
+  },
+  {
+    "text": "Fuji",
+    "start": 15.37,
+    "end": 15.81,
+    "eos": true
+  },
+  {
+    "text": "That's",
+    "start": 15.81,
+    "end": 16.01
+  },
+  {
+    "text": "not",
+    "start": 16.01,
+    "end": 16.15
+  },
+  {
+    "text": "Mount",
+    "start": 16.15,
+    "end": 16.33
+  },
+  {
+    "text": "Fuji",
+    "start": 16.33,
+    "end": 18.29,
+    "eos": true
+  },
+  {
+    "text": "See",
+    "start": 18.29,
+    "end": 18.47
+  },
+  {
+    "text": "look,",
+    "start": 18.47,
+    "end": 18.69
+  },
+  {
+    "text": "boom",
+    "start": 18.77,
+    "end": 19.09,
+    "eos": true
+  },
+  {
+    "text": "It's",
+    "start": 19.09,
+    "end": 19.37
+  },
+  {
+    "text": "not",
+    "start": 19.37,
+    "end": 19.51
+  }
+]

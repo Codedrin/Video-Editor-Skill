@@ -1,0 +1,195 @@
+[
+  {
+    "text": "Thank",
+    "start": 0.25,
+    "end": 0.81
+  },
+  {
+    "text": "you.",
+    "start": 0.81,
+    "end": 0.81,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 0.81,
+    "end": 0.87
+  },
+  {
+    "text": "you.",
+    "start": 0.87,
+    "end": 1.21,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 1.21,
+    "end": 1.65
+  },
+  {
+    "text": "this",
+    "start": 1.73,
+    "end": 1.87
+  },
+  {
+    "text": "is,",
+    "start": 1.87,
+    "end": 1.99
+  },
+  {
+    "text": "yo,",
+    "start": 2.05,
+    "end": 2.19
+  },
+  {
+    "text": "this",
+    "start": 2.23,
+    "end": 2.33
+  },
+  {
+    "text": "is",
+    "start": 2.33,
+    "end": 2.43
+  },
+  {
+    "text": "what",
+    "start": 2.43,
+    "end": 2.55
+  },
+  {
+    "text": "I",
+    "start": 2.55,
+    "end": 2.63
+  },
+  {
+    "text": "wanted",
+    "start": 2.63,
+    "end": 2.81
+  },
+  {
+    "text": "to",
+    "start": 2.81,
+    "end": 2.97
+  },
+  {
+    "text": "try.",
+    "start": 2.97,
+    "end": 3.19,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 5.92,
+    "end": 6.14
+  },
+  {
+    "text": "want",
+    "start": 6.14,
+    "end": 6.28
+  },
+  {
+    "text": "to",
+    "start": 6.28,
+    "end": 6.36
+  },
+  {
+    "text": "try",
+    "start": 6.36,
+    "end": 6.54
+  },
+  {
+    "text": "one",
+    "start": 6.54,
+    "end": 6.72
+  },
+  {
+    "text": "of",
+    "start": 6.72,
+    "end": 6.8
+  },
+  {
+    "text": "these.",
+    "start": 6.8,
+    "end": 6.96,
+    "eos": true
+  },
+  {
+    "text": "Chat,",
+    "start": 12.22,
+    "end": 12.66
+  },
+  {
+    "text": "isn't",
+    "start": 13.14,
+    "end": 13.56
+  },
+  {
+    "text": "this",
+    "start": 13.56,
+    "end": 13.8
+  },
+  {
+    "text": "a",
+    "start": 13.8,
+    "end": 14.62
+  },
+  {
+    "text": "good",
+    "start": 14.62,
+    "end": 14.78
+  },
+  {
+    "text": "Japanese",
+    "start": 14.78,
+    "end": 15.18
+  },
+  {
+    "text": "dish",
+    "start": 15.18,
+    "end": 15.46
+  },
+  {
+    "text": "I",
+    "start": 15.46,
+    "end": 15.7
+  },
+  {
+    "text": "should",
+    "start": 15.7,
+    "end": 15.8
+  },
+  {
+    "text": "try?",
+    "start": 15.8,
+    "end": 16.08,
+    "eos": true
+  },
+  {
+    "text": "Yes",
+    "start": 17.02,
+    "end": 17.58
+  },
+  {
+    "text": "or",
+    "start": 17.58,
+    "end": 17.78
+  },
+  {
+    "text": "no?",
+    "start": 17.78,
+    "end": 17.88,
+    "eos": true
+  },
+  {
+    "text": "Right?",
+    "start": 26.19,
+    "end": 26.53,
+    "eos": true
+  },
+  {
+    "text": "Yes?",
+    "start": 30.62,
+    "end": 30.94,
+    "eos": true
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "text": "it?",
+    "start": 0.03,
+    "end": 0.15,
+    "eos": true
+  },
+  {
+    "text": "How",
+    "start": 0.25,
+    "end": 0.49
+  },
+  {
+    "text": "am",
+    "start": 0.49,
+    "end": 0.55
+  },
+  {
+    "text": "I",
+    "start": 0.55,
+    "end": 0.61
+  },
+  {
+    "text": "going",
+    "start": 0.61,
+    "end": 0.71
+  },
+  {
+    "text": "to",
+    "start": 0.71,
+    "end": 0.77
+  },
+  {
+    "text": "get",
+    "start": 0.77,
+    "end": 0.77
+  },
+  {
+    "text": "a",
+    "start": 0.77,
+    "end": 0.85
+  },
+  {
+    "text": "popsicle,",
+    "start": 0.85,
+    "end": 1.23
+  },
+  {
+    "text": "bro?",
+    "start": 1.29,
+    "end": 1.41,
+    "eos": true
+  },
+  {
+    "text": "A",
+    "start": 2.27,
+    "end": 2.57
+  },
+  {
+    "text": "popsicle?",
+    "start": 2.57,
+    "end": 2.87,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 3.47,
+    "end": 3.77
+  },
+  {
+    "text": "that",
+    "start": 3.87,
+    "end": 3.99
+  },
+  {
+    "text": "blue",
+    "start": 3.99,
+    "end": 4.23
+  },
+  {
+    "text": "one?",
+    "start": 4.23,
+    "end": 4.39,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 6.81,
+    "end": 7.11
+  },
+  {
+    "text": "about...",
+    "start": 9.09,
+    "end": 9.39,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 9.39,
+    "end": 9.53
+  },
+  {
+    "text": "don't",
+    "start": 9.53,
+    "end": 9.61
+  },
+  {
+    "text": "know,",
+    "start": 9.61,
+    "end": 9.69
+  },
+  {
+    "text": "bro.",
+    "start": 9.81,
+    "end": 10.23,
+    "eos": true
+  },
+  {
+    "text": "Can",
+    "start": 11.65,
+    "end": 11.73
+  },
+  {
+    "text": "we",
+    "start": 11.73,
+    "end": 11.83
+  },
+  {
+    "text": "get",
+    "start": 11.83,
+    "end": 11.97
+  },
+  {
+    "text": "laxatives?",
+    "start": 11.97,
+    "end": 12.35,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 13.71,
+    "end": 13.81
+  },
+  {
+    "text": "mean,",
+    "start": 13.81,
+    "end": 13.99
+  },
+  {
+    "text": "wait,",
+    "start": 14.13,
+    "end": 14.27
+  },
+  {
+    "text": "no.",
+    "start": 14.43,
+    "end": 14.57,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 15.87,
+    "end": 16.17
+  },
+  {
+    "text": "laxatives.",
+    "start": 16.17,
+    "end": 16.47,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 17.11,
+    "end": 17.23
+  },
+  {
+    "text": "don't",
+    "start": 17.23,
+    "end": 17.31
+  },
+  {
+    "text": "even",
+    "start": 17.31,
+    "end": 17.41
+  },
+  {
+    "text": "know.",
+    "start": 17.41,
+    "end": 17.63,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 19.59,
+    "end": 19.83
+  },
+  {
+    "text": "don't",
+    "start": 19.83,
+    "end": 19.93
+  },
+  {
+    "text": "want",
+    "start": 19.93,
+    "end": 19.99
+  },
+  {
+    "text": "to",
+    "start": 19.99,
+    "end": 20.07
+  },
+  {
+    "text": "go",
+    "start": 20.07,
+    "end": 20.13
+  },
+  {
+    "text": "sweet,",
+    "start": 20.13,
+    "end": 20.45
+  },
+  {
+    "text": "I",
+    "start": 20.57,
+    "end": 20.61
+  },
+  {
+    "text": "don't",
+    "start": 20.61,
+    "end": 20.73
+  },
+  {
+    "text": "think.",
+    "start": 20.73,
+    "end": 20.85,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 20.99,
+    "end": 21.07
+  },
+  {
+    "text": "don't",
+    "start": 21.07,
+    "end": 21.15
+  },
+  {
+    "text": "want",
+    "start": 21.15,
+    "end": 21.25
+  },
+  {
+    "text": "to",
+    "start": 21.25,
+    "end": 21.33
+  },
+  {
+    "text": "go",
+    "start": 21.33,
+    "end": 21.39
+  }
+]

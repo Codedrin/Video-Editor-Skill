@@ -1,0 +1,330 @@
+[
+  {
+    "text": "Hey,",
+    "start": 0.25,
+    "end": 0.69
+  },
+  {
+    "text": "hello,",
+    "start": 0.69,
+    "end": 1.13
+  },
+  {
+    "text": "how",
+    "start": 1.19,
+    "end": 1.25
+  },
+  {
+    "text": "do",
+    "start": 1.25,
+    "end": 1.49
+  },
+  {
+    "text": "you",
+    "start": 1.49,
+    "end": 1.49
+  },
+  {
+    "text": "get",
+    "start": 1.49,
+    "end": 2.11
+  },
+  {
+    "text": "it?",
+    "start": 2.11,
+    "end": 2.31,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 3.07,
+    "end": 3.51
+  },
+  {
+    "text": "you.",
+    "start": 3.51,
+    "end": 3.63
+  },
+  {
+    "text": "Yes.",
+    "start": 3.77,
+    "end": 3.97
+  },
+  {
+    "text": "Thank",
+    "start": 4.23,
+    "end": 4.33
+  },
+  {
+    "text": "you.",
+    "start": 4.33,
+    "end": 4.47
+  },
+  {
+    "text": "Yes.",
+    "start": 4.61,
+    "end": 4.79
+  },
+  {
+    "text": "Thank",
+    "start": 5.15,
+    "end": 5.59
+  },
+  {
+    "text": "you.",
+    "start": 5.59,
+    "end": 5.73
+  },
+  {
+    "text": "Yes.",
+    "start": 5.89,
+    "end": 6.33
+  },
+  {
+    "text": "Thank",
+    "start": 6.35,
+    "end": 6.47
+  },
+  {
+    "text": "you.",
+    "start": 6.47,
+    "end": 6.61
+  },
+  {
+    "text": "Yes.",
+    "start": 6.71,
+    "end": 6.81
+  },
+  {
+    "text": "What",
+    "start": 7.43,
+    "end": 7.43
+  },
+  {
+    "text": "is",
+    "start": 7.43,
+    "end": 7.59
+  },
+  {
+    "text": "this?",
+    "start": 7.59,
+    "end": 7.89
+  },
+  {
+    "text": "Nani?",
+    "start": 8.13,
+    "end": 8.35,
+    "eos": true
+  },
+  {
+    "text": "Oh",
+    "start": 9.89,
+    "end": 10.33,
+    "eos": true
+  },
+  {
+    "text": "Only",
+    "start": 10.33,
+    "end": 11.13
+  },
+  {
+    "text": "Ken",
+    "start": 12.38,
+    "end": 13.38
+  },
+  {
+    "text": "by",
+    "start": 13.38,
+    "end": 13.52
+  },
+  {
+    "text": "it's",
+    "start": 13.52,
+    "end": 13.82
+  },
+  {
+    "text": "called",
+    "start": 13.82,
+    "end": 13.98
+  },
+  {
+    "text": "only",
+    "start": 13.98,
+    "end": 14.24
+  },
+  {
+    "text": "Ken",
+    "start": 14.24,
+    "end": 14.44
+  },
+  {
+    "text": "by",
+    "start": 14.44,
+    "end": 14.66
+  },
+  {
+    "text": "only",
+    "start": 14.66,
+    "end": 15.14
+  },
+  {
+    "text": "Ken",
+    "start": 15.14,
+    "end": 15.42
+  },
+  {
+    "text": "by",
+    "start": 15.42,
+    "end": 15.74
+  },
+  {
+    "text": "dinner",
+    "start": 15.74,
+    "end": 15.98
+  },
+  {
+    "text": "this",
+    "start": 15.98,
+    "end": 16.26
+  },
+  {
+    "text": "guy",
+    "start": 16.26,
+    "end": 16.44,
+    "eos": true
+  },
+  {
+    "text": "Oh",
+    "start": 20.08,
+    "end": 20.6,
+    "eos": true
+  },
+  {
+    "text": "It's",
+    "start": 20.6,
+    "end": 20.82
+  },
+  {
+    "text": "a",
+    "start": 20.82,
+    "end": 20.86
+  },
+  {
+    "text": "traditional",
+    "start": 20.86,
+    "end": 21.3
+  },
+  {
+    "text": "performance.",
+    "start": 21.3,
+    "end": 21.9
+  },
+  {
+    "text": "Oh,",
+    "start": 22.32,
+    "end": 22.64
+  },
+  {
+    "text": "I",
+    "start": 22.7,
+    "end": 23.02
+  },
+  {
+    "text": "want",
+    "start": 23.02,
+    "end": 23.18
+  },
+  {
+    "text": "to",
+    "start": 23.18,
+    "end": 23.28
+  },
+  {
+    "text": "see",
+    "start": 23.28,
+    "end": 23.5,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 27.96,
+    "end": 28.48
+  },
+  {
+    "text": "let's",
+    "start": 28.48,
+    "end": 29.0
+  },
+  {
+    "text": "do",
+    "start": 29.0,
+    "end": 29.16
+  },
+  {
+    "text": "it.",
+    "start": 29.16,
+    "end": 29.38
+  },
+  {
+    "text": "Let's",
+    "start": 29.38,
+    "end": 29.64
+  },
+  {
+    "text": "do",
+    "start": 29.64,
+    "end": 29.78
+  },
+  {
+    "text": "it.",
+    "start": 29.78,
+    "end": 29.88
+  },
+  {
+    "text": "Come",
+    "start": 30.28,
+    "end": 30.8
+  },
+  {
+    "text": "on.",
+    "start": 30.8,
+    "end": 31.26
+  },
+  {
+    "text": "Let's",
+    "start": 31.32,
+    "end": 31.72
+  },
+  {
+    "text": "do",
+    "start": 31.72,
+    "end": 31.84
+  },
+  {
+    "text": "it",
+    "start": 31.84,
+    "end": 32.04,
+    "eos": true
+  },
+  {
+    "text": "Okay,",
+    "start": 33.56,
+    "end": 34.08
+  },
+  {
+    "text": "you'll",
+    "start": 34.08,
+    "end": 34.6
+  },
+  {
+    "text": "say",
+    "start": 34.6,
+    "end": 34.92
+  },
+  {
+    "text": "it",
+    "start": 34.92,
+    "end": 35.28,
+    "eos": true
+  }
+]

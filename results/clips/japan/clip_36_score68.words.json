@@ -1,0 +1,262 @@
+[
+  {
+    "text": "This",
+    "start": 0.25,
+    "end": 0.61
+  },
+  {
+    "text": "is",
+    "start": 0.61,
+    "end": 0.75
+  },
+  {
+    "text": "actually",
+    "start": 0.75,
+    "end": 1.09
+  },
+  {
+    "text": "good.",
+    "start": 1.09,
+    "end": 1.47,
+    "eos": true
+  },
+  {
+    "text": "Do",
+    "start": 1.85,
+    "end": 1.85
+  },
+  {
+    "text": "you",
+    "start": 1.85,
+    "end": 1.89
+  },
+  {
+    "text": "want",
+    "start": 1.89,
+    "end": 1.89
+  },
+  {
+    "text": "to",
+    "start": 1.89,
+    "end": 1.99
+  },
+  {
+    "text": "go",
+    "start": 1.99,
+    "end": 1.99
+  },
+  {
+    "text": "to",
+    "start": 1.99,
+    "end": 1.99
+  },
+  {
+    "text": "a",
+    "start": 1.99,
+    "end": 1.99
+  },
+  {
+    "text": "special",
+    "start": 1.99,
+    "end": 1.99
+  },
+  {
+    "text": "school?",
+    "start": 1.99,
+    "end": 2.47,
+    "eos": true
+  },
+  {
+    "text": "Yes,",
+    "start": 3.01,
+    "end": 3.27
+  },
+  {
+    "text": "please",
+    "start": 3.35,
+    "end": 3.37
+  },
+  {
+    "text": "go",
+    "start": 3.37,
+    "end": 3.37
+  },
+  {
+    "text": "to",
+    "start": 3.37,
+    "end": 3.37
+  },
+  {
+    "text": "a",
+    "start": 3.37,
+    "end": 3.37
+  },
+  {
+    "text": "special",
+    "start": 3.37,
+    "end": 3.57
+  },
+  {
+    "text": "school.",
+    "start": 3.57,
+    "end": 4.19,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 5.67,
+    "end": 6.03
+  },
+  {
+    "text": "understand.",
+    "start": 6.03,
+    "end": 6.29,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 7.47,
+    "end": 7.83
+  },
+  {
+    "text": "yeah.",
+    "start": 7.83,
+    "end": 8.19
+  },
+  {
+    "text": "You",
+    "start": 8.63,
+    "end": 8.75
+  },
+  {
+    "text": "hear",
+    "start": 8.75,
+    "end": 8.85
+  },
+  {
+    "text": "him?",
+    "start": 8.85,
+    "end": 8.99,
+    "eos": true
+  },
+  {
+    "text": "No.",
+    "start": 9.29,
+    "end": 9.45,
+    "eos": true
+  },
+  {
+    "text": "No.",
+    "start": 9.45,
+    "end": 9.75,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 11.13,
+    "end": 11.61
+  },
+  {
+    "text": "going",
+    "start": 11.61,
+    "end": 11.67
+  },
+  {
+    "text": "to",
+    "start": 11.67,
+    "end": 11.69
+  },
+  {
+    "text": "be",
+    "start": 11.69,
+    "end": 11.75
+  },
+  {
+    "text": "doing",
+    "start": 11.75,
+    "end": 11.99
+  },
+  {
+    "text": "it.",
+    "start": 11.99,
+    "end": 12.21,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 13.11,
+    "end": 13.11
+  },
+  {
+    "text": "you.",
+    "start": 19.38,
+    "end": 24.62,
+    "eos": true
+  },
+  {
+    "text": "Alright,",
+    "start": 24.94,
+    "end": 25.24
+  },
+  {
+    "text": "to",
+    "start": 25.34,
+    "end": 25.4
+  },
+  {
+    "text": "everybody",
+    "start": 25.4,
+    "end": 25.92
+  },
+  {
+    "text": "in",
+    "start": 25.92,
+    "end": 26.24
+  },
+  {
+    "text": "the",
+    "start": 26.24,
+    "end": 26.3
+  },
+  {
+    "text": "stream,",
+    "start": 26.3,
+    "end": 26.58
+  },
+  {
+    "text": "hit",
+    "start": 26.82,
+    "end": 26.92
+  },
+  {
+    "text": "that",
+    "start": 26.92,
+    "end": 27.1
+  },
+  {
+    "text": "like",
+    "start": 27.1,
+    "end": 27.28
+  },
+  {
+    "text": "button.",
+    "start": 27.28,
+    "end": 27.54,
+    "eos": true
+  },
+  {
+    "text": "Hit",
+    "start": 27.64,
+    "end": 27.72
+  },
+  {
+    "text": "that",
+    "start": 27.72,
+    "end": 27.86
+  },
+  {
+    "text": "subscribe",
+    "start": 27.86,
+    "end": 28.1
+  }
+]

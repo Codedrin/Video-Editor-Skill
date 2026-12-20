@@ -1,0 +1,124 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "so",
+    "start": 0.71,
+    "end": 0.85
+  },
+  {
+    "text": "wait",
+    "start": 0.85,
+    "end": 1.03
+  },
+  {
+    "text": "wait,",
+    "start": 1.03,
+    "end": 1.49
+  },
+  {
+    "text": "wait,",
+    "start": 1.53,
+    "end": 1.85
+  },
+  {
+    "text": "how",
+    "start": 1.85,
+    "end": 2.03
+  },
+  {
+    "text": "do",
+    "start": 2.03,
+    "end": 2.11
+  },
+  {
+    "text": "I",
+    "start": 2.11,
+    "end": 2.15
+  },
+  {
+    "text": "put",
+    "start": 2.15,
+    "end": 2.31
+  },
+  {
+    "text": "it",
+    "start": 2.31,
+    "end": 2.41
+  },
+  {
+    "text": "in?",
+    "start": 2.41,
+    "end": 2.57
+  },
+  {
+    "text": "Yeah",
+    "start": 12.11,
+    "end": 12.41,
+    "eos": true
+  },
+  {
+    "text": "The",
+    "start": 21.85,
+    "end": 22.33
+  },
+  {
+    "text": "chemical",
+    "start": 22.33,
+    "end": 22.81
+  },
+  {
+    "text": "reaction,",
+    "start": 22.81,
+    "end": 23.73
+  },
+  {
+    "text": "then",
+    "start": 26.55,
+    "end": 27.07
+  },
+  {
+    "text": "I",
+    "start": 27.07,
+    "end": 27.17
+  },
+  {
+    "text": "find",
+    "start": 27.17,
+    "end": 27.35
+  },
+  {
+    "text": "that",
+    "start": 27.35,
+    "end": 27.87
+  },
+  {
+    "text": "I",
+    "start": 27.87,
+    "end": 28.05
+  },
+  {
+    "text": "put",
+    "start": 28.05,
+    "end": 28.13
+  },
+  {
+    "text": "my",
+    "start": 28.13,
+    "end": 28.27
+  },
+  {
+    "text": "glove",
+    "start": 28.27,
+    "end": 28.51
+  },
+  {
+    "text": "on",
+    "start": 28.51,
+    "end": 28.83,
+    "eos": true
+  }
+]

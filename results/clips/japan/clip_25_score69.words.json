@@ -1,0 +1,217 @@
+[
+  {
+    "text": "Guess",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "what,",
+    "start": 0.65,
+    "end": 0.87
+  },
+  {
+    "text": "Jamal?",
+    "start": 0.95,
+    "end": 1.15,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 2.23,
+    "end": 2.37
+  },
+  {
+    "text": "got",
+    "start": 2.37,
+    "end": 2.55
+  },
+  {
+    "text": "his",
+    "start": 2.55,
+    "end": 2.71
+  },
+  {
+    "text": "food.",
+    "start": 2.71,
+    "end": 3.05,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 3.39,
+    "end": 3.41
+  },
+  {
+    "text": "know.",
+    "start": 3.41,
+    "end": 3.59,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 12.42,
+    "end": 12.78
+  },
+  {
+    "text": "it's",
+    "start": 12.88,
+    "end": 13.04
+  },
+  {
+    "text": "so",
+    "start": 13.04,
+    "end": 13.24
+  },
+  {
+    "text": "cute.",
+    "start": 13.24,
+    "end": 13.64,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 19.75,
+    "end": 19.89
+  },
+  {
+    "text": "wait,",
+    "start": 20.11,
+    "end": 20.23
+  },
+  {
+    "text": "wait.",
+    "start": 20.25,
+    "end": 20.39,
+    "eos": true
+  },
+  {
+    "text": "In",
+    "start": 21.17,
+    "end": 21.37
+  },
+  {
+    "text": "the",
+    "start": 21.37,
+    "end": 21.47
+  },
+  {
+    "text": "floor.",
+    "start": 21.47,
+    "end": 21.63,
+    "eos": true
+  },
+  {
+    "text": "Put",
+    "start": 21.73,
+    "end": 22.09
+  },
+  {
+    "text": "it",
+    "start": 22.09,
+    "end": 22.21
+  },
+  {
+    "text": "there.",
+    "start": 22.21,
+    "end": 22.37,
+    "eos": true
+  },
+  {
+    "text": "The",
+    "start": 22.45,
+    "end": 22.53
+  },
+  {
+    "text": "water's",
+    "start": 22.53,
+    "end": 22.85
+  },
+  {
+    "text": "there.",
+    "start": 22.85,
+    "end": 22.97,
+    "eos": true
+  },
+  {
+    "text": "Where?",
+    "start": 23.15,
+    "end": 23.23,
+    "eos": true
+  },
+  {
+    "text": "Are",
+    "start": 24.67,
+    "end": 24.99
+  },
+  {
+    "text": "these",
+    "start": 24.99,
+    "end": 25.11
+  },
+  {
+    "text": "yours?",
+    "start": 25.11,
+    "end": 25.27,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 26.53,
+    "end": 26.81,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 27.21,
+    "end": 27.47
+  },
+  {
+    "text": "is",
+    "start": 27.57,
+    "end": 27.65
+  },
+  {
+    "text": "it",
+    "start": 27.65,
+    "end": 27.75
+  },
+  {
+    "text": "not?",
+    "start": 27.75,
+    "end": 27.95,
+    "eos": true
+  },
+  {
+    "text": "No.",
+    "start": 28.39,
+    "end": 28.79,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 29.33,
+    "end": 29.73
+  },
+  {
+    "text": "yeah.",
+    "start": 29.93,
+    "end": 30.11,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 30.25,
+    "end": 30.49
+  },
+  {
+    "text": "wait,",
+    "start": 30.63,
+    "end": 30.73
+  },
+  {
+    "text": "wait.",
+    "start": 30.73,
+    "end": 30.93,
+    "eos": true
+  }
+]

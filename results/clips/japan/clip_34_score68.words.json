@@ -1,0 +1,30 @@
+[
+  {
+    "text": "Vior,",
+    "start": 0.25,
+    "end": 0.57
+  },
+  {
+    "text": "what?",
+    "start": 0.65,
+    "end": 0.73,
+    "eos": true
+  },
+  {
+    "text": "Go!",
+    "start": 1.63,
+    "end": 1.91,
+    "eos": true
+  },
+  {
+    "text": "Come",
+    "start": 29.36,
+    "end": 29.88
+  },
+  {
+    "text": "on.",
+    "start": 29.88,
+    "end": 30.4,
+    "eos": true
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "text": "bro.",
+    "start": 0.01,
+    "end": 0.23
+  },
+  {
+    "text": "I'm",
+    "start": 0.25,
+    "end": 0.35
+  },
+  {
+    "text": "trying",
+    "start": 0.35,
+    "end": 0.47
+  },
+  {
+    "text": "to",
+    "start": 0.47,
+    "end": 0.57
+  },
+  {
+    "text": "get",
+    "start": 0.57,
+    "end": 0.63
+  },
+  {
+    "text": "some",
+    "start": 0.63,
+    "end": 0.77
+  },
+  {
+    "text": "hot",
+    "start": 0.77,
+    "end": 0.99
+  },
+  {
+    "text": "tea",
+    "start": 0.99,
+    "end": 1.37,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 2.99,
+    "end": 3.43
+  },
+  {
+    "text": "they",
+    "start": 3.47,
+    "end": 3.61
+  },
+  {
+    "text": "got",
+    "start": 3.61,
+    "end": 3.75
+  },
+  {
+    "text": "chicken",
+    "start": 3.75,
+    "end": 4.09,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 5.03,
+    "end": 5.47
+  },
+  {
+    "text": "what",
+    "start": 5.47,
+    "end": 5.67
+  },
+  {
+    "text": "is",
+    "start": 5.67,
+    "end": 5.79
+  },
+  {
+    "text": "this?",
+    "start": 5.79,
+    "end": 6.01,
+    "eos": true
+  },
+  {
+    "text": "Yo,",
+    "start": 8.07,
+    "end": 8.51
+  },
+  {
+    "text": "this",
+    "start": 8.57,
+    "end": 8.65
+  },
+  {
+    "text": "one",
+    "start": 8.65,
+    "end": 8.79
+  },
+  {
+    "text": "looks",
+    "start": 8.79,
+    "end": 8.95
+  },
+  {
+    "text": "good",
+    "start": 8.95,
+    "end": 9.21,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 9.21,
+    "end": 10.03
+  },
+  {
+    "text": "is",
+    "start": 12.04,
+    "end": 12.88
+  },
+  {
+    "text": "this?",
+    "start": 12.88,
+    "end": 13.3
+  },
+  {
+    "text": "What",
+    "start": 15.71,
+    "end": 15.77
+  },
+  {
+    "text": "is",
+    "start": 15.77,
+    "end": 15.89
+  },
+  {
+    "text": "this?",
+    "start": 15.89,
+    "end": 16.33,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 18.73,
+    "end": 19.13
+  },
+  {
+    "text": "no,",
+    "start": 19.33,
+    "end": 19.59
+  },
+  {
+    "text": "no",
+    "start": 19.93,
+    "end": 20.45
+  },
+  {
+    "text": "Rudy.",
+    "start": 20.45,
+    "end": 21.29
+  },
+  {
+    "text": "No,",
+    "start": 21.35,
+    "end": 21.67
+  },
+  {
+    "text": "no,",
+    "start": 21.89,
+    "end": 22.39
+  },
+  {
+    "text": "don't",
+    "start": 22.39,
+    "end": 22.93
+  },
+  {
+    "text": "eat.",
+    "start": 22.93,
+    "end": 23.15
+  },
+  {
+    "text": "It's",
+    "start": 23.35,
+    "end": 23.47
+  },
+  {
+    "text": "not",
+    "start": 23.47,
+    "end": 23.57
+  },
+  {
+    "text": "good",
+    "start": 23.57,
+    "end": 23.71
+  },
+  {
+    "text": "for",
+    "start": 23.71,
+    "end": 23.89
+  },
+  {
+    "text": "you",
+    "start": 23.89,
+    "end": 24.15,
+    "eos": true
+  },
+  {
+    "text": "No,",
+    "start": 24.15,
+    "end": 24.59
+  },
+  {
+    "text": "no",
+    "start": 24.59,
+    "end": 25.33
+  },
+  {
+    "text": "way.",
+    "start": 25.33,
+    "end": 25.65
+  },
+  {
+    "text": "I'm",
+    "start": 25.89,
+    "end": 26.29
+  },
+  {
+    "text": "broke.",
+    "start": 26.29,
+    "end": 26.47
+  },
+  {
+    "text": "I'm",
+    "start": 26.65,
+    "end": 26.71
+  },
+  {
+    "text": "getting",
+    "start": 26.71,
+    "end": 26.85
+  },
+  {
+    "text": "tea.",
+    "start": 26.85,
+    "end": 27.25
+  },
+  {
+    "text": "I",
+    "start": 27.45,
+    "end": 27.49
+  },
+  {
+    "text": "know",
+    "start": 27.49,
+    "end": 27.81
+  },
+  {
+    "text": "I",
+    "start": 27.81,
+    "end": 27.99
+  },
+  {
+    "text": "need",
+    "start": 27.99,
+    "end": 28.13
+  },
+  {
+    "text": "tea.",
+    "start": 28.13,
+    "end": 28.55
+  },
+  {
+    "text": "Oh",
+    "start": 31.11,
+    "end": 31.51,
+    "eos": true
+  },
+  {
+    "text": "With",
+    "start": 31.51,
+    "end": 32.23
+  },
+  {
+    "text": "your",
+    "start": 37.06,
+    "end": 37.2
+  },
+  {
+    "text": "head.",
+    "start": 37.2,
+    "end": 37.44
+  }
+]

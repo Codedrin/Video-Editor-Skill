@@ -1,0 +1,258 @@
+[
+  {
+    "text": "Yeah,",
+    "start": 0.25,
+    "end": 0.69
+  },
+  {
+    "text": "I",
+    "start": 0.69,
+    "end": 1.13
+  },
+  {
+    "text": "watch",
+    "start": 1.13,
+    "end": 1.33
+  },
+  {
+    "text": "it",
+    "start": 1.33,
+    "end": 1.47
+  },
+  {
+    "text": "and",
+    "start": 1.47,
+    "end": 1.61
+  },
+  {
+    "text": "so",
+    "start": 1.61,
+    "end": 1.77
+  },
+  {
+    "text": "I",
+    "start": 1.77,
+    "end": 1.97
+  },
+  {
+    "text": "like",
+    "start": 1.97,
+    "end": 2.25
+  },
+  {
+    "text": "that's",
+    "start": 2.25,
+    "end": 2.47
+  },
+  {
+    "text": "reason",
+    "start": 2.47,
+    "end": 2.63
+  },
+  {
+    "text": "why",
+    "start": 2.63,
+    "end": 2.85
+  },
+  {
+    "text": "I",
+    "start": 2.85,
+    "end": 3.11
+  },
+  {
+    "text": "know",
+    "start": 3.11,
+    "end": 3.25
+  },
+  {
+    "text": "words",
+    "start": 3.25,
+    "end": 3.71,
+    "eos": true
+  },
+  {
+    "text": "That's",
+    "start": 4.67,
+    "end": 5.11
+  },
+  {
+    "text": "the",
+    "start": 5.11,
+    "end": 5.21
+  },
+  {
+    "text": "way",
+    "start": 5.21,
+    "end": 5.35
+  },
+  {
+    "text": "to",
+    "start": 5.35,
+    "end": 5.73
+  },
+  {
+    "text": "learn",
+    "start": 5.73,
+    "end": 5.93
+  },
+  {
+    "text": "a",
+    "start": 5.93,
+    "end": 6.03
+  },
+  {
+    "text": "language",
+    "start": 6.03,
+    "end": 6.31
+  },
+  {
+    "text": "apparently.",
+    "start": 6.31,
+    "end": 6.71
+  },
+  {
+    "text": "Yeah,",
+    "start": 6.93,
+    "end": 7.21
+  },
+  {
+    "text": "watch",
+    "start": 7.21,
+    "end": 7.47
+  },
+  {
+    "text": "a",
+    "start": 7.47,
+    "end": 7.59
+  },
+  {
+    "text": "lot",
+    "start": 7.59,
+    "end": 7.67
+  },
+  {
+    "text": "of",
+    "start": 7.67,
+    "end": 7.75
+  },
+  {
+    "text": "anime",
+    "start": 7.75,
+    "end": 8.09,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 10.01,
+    "end": 10.41
+  },
+  {
+    "text": "yeah,",
+    "start": 10.41,
+    "end": 10.81
+  },
+  {
+    "text": "yeah,",
+    "start": 10.85,
+    "end": 11.11
+  },
+  {
+    "text": "yeah",
+    "start": 11.11,
+    "end": 12.27,
+    "eos": true
+  },
+  {
+    "text": "Okay,",
+    "start": 12.27,
+    "end": 12.59
+  },
+  {
+    "text": "where",
+    "start": 12.63,
+    "end": 12.77
+  },
+  {
+    "text": "are",
+    "start": 12.77,
+    "end": 12.89
+  },
+  {
+    "text": "they",
+    "start": 12.89,
+    "end": 12.99
+  },
+  {
+    "text": "taking",
+    "start": 12.99,
+    "end": 13.37
+  },
+  {
+    "text": "us?",
+    "start": 13.37,
+    "end": 13.85,
+    "eos": true
+  },
+  {
+    "text": "Wait,",
+    "start": 14.99,
+    "end": 15.39
+  },
+  {
+    "text": "where?",
+    "start": 15.39,
+    "end": 15.79
+  },
+  {
+    "text": "Yeah,",
+    "start": 16.01,
+    "end": 16.01
+  },
+  {
+    "text": "we're",
+    "start": 16.05,
+    "end": 16.25,
+    "eos": true
+  },
+  {
+    "text": "Huh?",
+    "start": 17.73,
+    "end": 18.13,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 19.37,
+    "end": 19.77
+  },
+  {
+    "text": "you",
+    "start": 19.79,
+    "end": 19.91
+  },
+  {
+    "text": "can",
+    "start": 19.91,
+    "end": 20.07
+  },
+  {
+    "text": "get",
+    "start": 20.07,
+    "end": 20.17
+  },
+  {
+    "text": "a",
+    "start": 20.17,
+    "end": 20.25
+  },
+  {
+    "text": "picture,",
+    "start": 20.25,
+    "end": 20.47
+  },
+  {
+    "text": "bro.",
+    "start": 20.55,
+    "end": 20.75
+  }
+]

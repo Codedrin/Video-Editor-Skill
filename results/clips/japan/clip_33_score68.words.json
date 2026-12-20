@@ -1,0 +1,204 @@
+[
+  {
+    "text": "oh",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "wait",
+    "start": 0.65,
+    "end": 1.05
+  },
+  {
+    "text": "yeah",
+    "start": 1.05,
+    "end": 1.33
+  },
+  {
+    "text": "wait",
+    "start": 1.33,
+    "end": 1.51
+  },
+  {
+    "text": "this",
+    "start": 1.51,
+    "end": 1.77
+  },
+  {
+    "text": "is",
+    "start": 1.77,
+    "end": 1.93
+  },
+  {
+    "text": "there",
+    "start": 1.93,
+    "end": 2.15
+  },
+  {
+    "text": "yeah",
+    "start": 2.15,
+    "end": 3.23
+  },
+  {
+    "text": "and",
+    "start": 3.23,
+    "end": 3.41
+  },
+  {
+    "text": "the",
+    "start": 3.41,
+    "end": 3.53
+  },
+  {
+    "text": "shoes",
+    "start": 3.53,
+    "end": 3.75
+  },
+  {
+    "text": "are",
+    "start": 3.75,
+    "end": 3.97
+  },
+  {
+    "text": "there",
+    "start": 3.97,
+    "end": 4.09
+  },
+  {
+    "text": "is",
+    "start": 4.09,
+    "end": 4.31
+  },
+  {
+    "text": "too",
+    "start": 4.31,
+    "end": 4.49
+  },
+  {
+    "text": "yeah",
+    "start": 4.49,
+    "end": 4.85
+  },
+  {
+    "text": "wait",
+    "start": 4.85,
+    "end": 5.21,
+    "eos": true
+  },
+  {
+    "text": "try",
+    "start": 5.75,
+    "end": 6.15
+  },
+  {
+    "text": "why",
+    "start": 6.15,
+    "end": 6.31
+  },
+  {
+    "text": "ain't",
+    "start": 6.31,
+    "end": 6.51
+  },
+  {
+    "text": "tell",
+    "start": 6.51,
+    "end": 6.71
+  },
+  {
+    "text": "me",
+    "start": 6.71,
+    "end": 7.05
+  },
+  {
+    "text": "oh",
+    "start": 7.05,
+    "end": 8.27
+  },
+  {
+    "text": "my",
+    "start": 8.27,
+    "end": 8.39
+  },
+  {
+    "text": "god",
+    "start": 8.39,
+    "end": 8.55
+  },
+  {
+    "text": "I",
+    "start": 8.55,
+    "end": 8.71
+  },
+  {
+    "text": "need",
+    "start": 8.71,
+    "end": 8.79
+  },
+  {
+    "text": "some",
+    "start": 8.79,
+    "end": 8.91
+  },
+  {
+    "text": "water",
+    "start": 8.91,
+    "end": 9.19
+  },
+  {
+    "text": "bro",
+    "start": 9.19,
+    "end": 9.45
+  },
+  {
+    "text": "I",
+    "start": 9.45,
+    "end": 10.43
+  },
+  {
+    "text": "need",
+    "start": 14.88,
+    "end": 15.0
+  },
+  {
+    "text": "some",
+    "start": 15.0,
+    "end": 15.16
+  },
+  {
+    "text": "I",
+    "start": 15.16,
+    "end": 15.4
+  },
+  {
+    "text": "go",
+    "start": 15.4,
+    "end": 15.54
+  },
+  {
+    "text": "I",
+    "start": 15.54,
+    "end": 15.68
+  },
+  {
+    "text": "put",
+    "start": 15.68,
+    "end": 15.82
+  },
+  {
+    "text": "a",
+    "start": 15.82,
+    "end": 15.92,
+    "eos": true
+  },
+  {
+    "text": "five",
+    "start": 15.92,
+    "end": 16.1
+  },
+  {
+    "text": "volt",
+    "start": 16.1,
+    "end": 16.46
+  }
+]

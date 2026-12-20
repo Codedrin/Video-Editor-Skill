@@ -1,0 +1,203 @@
+[
+  {
+    "text": "Take",
+    "start": 0.25,
+    "end": 0.63
+  },
+  {
+    "text": "the",
+    "start": 0.63,
+    "end": 0.77
+  },
+  {
+    "text": "picture,",
+    "start": 0.77,
+    "end": 0.93
+  },
+  {
+    "text": "bro.",
+    "start": 1.13,
+    "end": 1.13,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 2.39,
+    "end": 2.51
+  },
+  {
+    "text": "happened?",
+    "start": 2.51,
+    "end": 2.61,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 2.97,
+    "end": 3.07
+  },
+  {
+    "text": "you.",
+    "start": 3.07,
+    "end": 3.27,
+    "eos": true
+  },
+  {
+    "text": "No",
+    "start": 3.61,
+    "end": 3.75
+  },
+  {
+    "text": "problem.",
+    "start": 3.75,
+    "end": 3.97,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 4.89,
+    "end": 5.33
+  },
+  {
+    "text": "go",
+    "start": 5.33,
+    "end": 5.45
+  },
+  {
+    "text": "in.",
+    "start": 5.45,
+    "end": 5.57,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 5.93,
+    "end": 6.03
+  },
+  {
+    "text": "do",
+    "start": 6.03,
+    "end": 6.07
+  },
+  {
+    "text": "you",
+    "start": 6.07,
+    "end": 6.11
+  },
+  {
+    "text": "do?",
+    "start": 6.11,
+    "end": 6.23,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 8.21,
+    "end": 8.51
+  },
+  {
+    "text": "happened?",
+    "start": 8.51,
+    "end": 8.65,
+    "eos": true
+  },
+  {
+    "text": "His",
+    "start": 9.55,
+    "end": 9.85
+  },
+  {
+    "text": "aim",
+    "start": 9.85,
+    "end": 9.99
+  },
+  {
+    "text": "is",
+    "start": 9.99,
+    "end": 10.13
+  },
+  {
+    "text": "in",
+    "start": 10.13,
+    "end": 10.25
+  },
+  {
+    "text": "there.",
+    "start": 10.25,
+    "end": 10.39,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 11.57,
+    "end": 11.79
+  },
+  {
+    "text": "happened?",
+    "start": 11.79,
+    "end": 11.93,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 12.33,
+    "end": 12.49
+  },
+  {
+    "text": "can't",
+    "start": 12.49,
+    "end": 12.81
+  },
+  {
+    "text": "sit",
+    "start": 12.81,
+    "end": 12.93
+  },
+  {
+    "text": "right",
+    "start": 12.93,
+    "end": 13.19
+  },
+  {
+    "text": "here.",
+    "start": 13.19,
+    "end": 13.41,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 17.15,
+    "end": 17.51
+  },
+  {
+    "text": "don't",
+    "start": 17.51,
+    "end": 17.65
+  },
+  {
+    "text": "think",
+    "start": 17.65,
+    "end": 17.75
+  },
+  {
+    "text": "it's",
+    "start": 17.75,
+    "end": 17.89
+  },
+  {
+    "text": "a",
+    "start": 17.89,
+    "end": 17.99
+  },
+  {
+    "text": "four",
+    "start": 17.99,
+    "end": 18.11
+  },
+  {
+    "text": "-drive.",
+    "start": 18.11,
+    "end": 18.35,
+    "eos": true
+  }
+]

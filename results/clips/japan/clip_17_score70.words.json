@@ -1,0 +1,184 @@
+[
+  {
+    "text": "Don't",
+    "start": 0.25,
+    "end": 0.39
+  },
+  {
+    "text": "know",
+    "start": 0.39,
+    "end": 0.57
+  },
+  {
+    "text": "chat.",
+    "start": 0.57,
+    "end": 0.85
+  },
+  {
+    "text": "I'm",
+    "start": 0.91,
+    "end": 1.07
+  },
+  {
+    "text": "just",
+    "start": 1.07,
+    "end": 1.23
+  },
+  {
+    "text": "happy",
+    "start": 1.23,
+    "end": 1.51
+  },
+  {
+    "text": "right",
+    "start": 1.51,
+    "end": 1.77
+  },
+  {
+    "text": "now,",
+    "start": 1.77,
+    "end": 1.99
+  },
+  {
+    "text": "bro.",
+    "start": 2.01,
+    "end": 2.19
+  },
+  {
+    "text": "I'm",
+    "start": 2.27,
+    "end": 2.43
+  },
+  {
+    "text": "back",
+    "start": 2.43,
+    "end": 2.61
+  },
+  {
+    "text": "in",
+    "start": 2.61,
+    "end": 2.73
+  },
+  {
+    "text": "Japan,",
+    "start": 2.73,
+    "end": 2.93
+  },
+  {
+    "text": "but",
+    "start": 2.93,
+    "end": 3.91
+  },
+  {
+    "text": "anyways,",
+    "start": 3.91,
+    "end": 4.29
+  },
+  {
+    "text": "y",
+    "start": 4.51,
+    "end": 4.63
+  },
+  {
+    "text": "'all",
+    "start": 4.63,
+    "end": 4.63
+  },
+  {
+    "text": "let's",
+    "start": 4.63,
+    "end": 5.55
+  },
+  {
+    "text": "have",
+    "start": 5.55,
+    "end": 5.65
+  },
+  {
+    "text": "a",
+    "start": 5.65,
+    "end": 5.77
+  },
+  {
+    "text": "great",
+    "start": 5.77,
+    "end": 5.97
+  },
+  {
+    "text": "stream",
+    "start": 5.97,
+    "end": 6.37,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 7.19,
+    "end": 7.63
+  },
+  {
+    "text": "turn",
+    "start": 7.63,
+    "end": 7.83
+  },
+  {
+    "text": "up",
+    "start": 7.83,
+    "end": 8.01
+  },
+  {
+    "text": "chat.",
+    "start": 8.01,
+    "end": 8.27
+  },
+  {
+    "text": "Let's",
+    "start": 8.99,
+    "end": 9.37
+  },
+  {
+    "text": "go",
+    "start": 9.37,
+    "end": 9.57,
+    "eos": true
+  },
+  {
+    "text": "Let's",
+    "start": 13.44,
+    "end": 13.88
+  },
+  {
+    "text": "start",
+    "start": 13.88,
+    "end": 14.0
+  },
+  {
+    "text": "this",
+    "start": 14.0,
+    "end": 14.18
+  },
+  {
+    "text": "hide",
+    "start": 14.18,
+    "end": 14.52
+  },
+  {
+    "text": "them",
+    "start": 14.52,
+    "end": 14.68
+  },
+  {
+    "text": "in",
+    "start": 14.68,
+    "end": 14.78
+  },
+  {
+    "text": "my",
+    "start": 14.78,
+    "end": 14.94
+  },
+  {
+    "text": "step.",
+    "start": 14.94,
+    "end": 15.16
+  }
+]
