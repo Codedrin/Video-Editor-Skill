@@ -1,0 +1,254 @@
+[
+{
+"text": "PKs?",
+"start": 2.1,
+"end": 2.62,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 4.77,
+"end": 5.01
+},
+{
+"text": "Let's",
+"start": 5.59,
+"end": 6.11
+},
+{
+"text": "do",
+"start": 6.11,
+"end": 6.25
+},
+{
+"text": "it.",
+"start": 6.25,
+"end": 6.37,
+"eos": true
+},
+{
+"text": "All",
+"start": 13.51,
+"end": 13.69
+},
+{
+"text": "right,",
+"start": 13.69,
+"end": 13.71
+},
+{
+"text": "let's",
+"start": 13.79,
+"end": 13.83
+},
+{
+"text": "do",
+"start": 13.83,
+"end": 13.99
+},
+{
+"text": "it,",
+"start": 13.99,
+"end": 14.07
+},
+{
+"text": "baby.",
+"start": 14.11,
+"end": 14.21,
+"eos": true
+},
+{
+"text": "Again,",
+"start": 38.16,
+"end": 38.44
+},
+{
+"text": "again.",
+"start": 38.56,
+"end": 38.8
+},
+{
+"text": "How",
+"start": 41.15,
+"end": 41.33
+},
+{
+"text": "did",
+"start": 41.33,
+"end": 41.41
+},
+{
+"text": "I",
+"start": 41.41,
+"end": 41.55
+},
+{
+"text": "miss",
+"start": 41.55,
+"end": 41.89
+},
+{
+"text": "that?",
+"start": 41.89,
+"end": 42.17,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 66.63,
+"end": 67.03
+},
+{
+"text": "too",
+"start": 67.03,
+"end": 67.21
+},
+{
+"text": "cold,",
+"start": 67.21,
+"end": 67.57
+},
+{
+"text": "baby.",
+"start": 67.63,
+"end": 67.87,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 70.73,
+"end": 71.13
+},
+{
+"text": "go,",
+"start": 71.13,
+"end": 71.33
+},
+{
+"text": "baby.",
+"start": 71.47,
+"end": 71.65,
+"eos": true
+},
+{
+"text": "That's",
+"start": 72.75,
+"end": 73.15
+},
+{
+"text": "how",
+"start": 73.15,
+"end": 73.25
+},
+{
+"text": "we",
+"start": 73.25,
+"end": 73.39
+},
+{
+"text": "do",
+"start": 73.39,
+"end": 73.57
+},
+{
+"text": "it.",
+"start": 73.57,
+"end": 73.85,
+"eos": true
+},
+{
+"text": "That's",
+"start": 73.93,
+"end": 74.13
+},
+{
+"text": "how",
+"start": 74.13,
+"end": 74.31
+},
+{
+"text": "we",
+"start": 74.31,
+"end": 75.33
+},
+{
+"text": "do",
+"start": 75.33,
+"end": 75.51
+},
+{
+"text": "it.",
+"start": 75.51,
+"end": 75.81,
+"eos": true
+},
+{
+"text": "That's",
+"start": 75.91,
+"end": 76.11
+},
+{
+"text": "how",
+"start": 76.11,
+"end": 76.31
+},
+{
+"text": "we",
+"start": 76.31,
+"end": 76.47
+},
+{
+"text": "do",
+"start": 76.47,
+"end": 76.47
+},
+{
+"text": "it.",
+"start": 76.47,
+"end": 76.47,
+"eos": true
+},
+{
+"text": "Thank",
+"start": 77.77,
+"end": 77.93
+},
+{
+"text": "you",
+"start": 77.93,
+"end": 78.23
+},
+{
+"text": "very",
+"start": 78.23,
+"end": 78.49
+},
+{
+"text": "much.",
+"start": 78.49,
+"end": 78.65,
+"eos": true
+},
+{
+"text": "Thank",
+"start": 80.21,
+"end": 80.61
+},
+{
+"text": "you.",
+"start": 80.61,
+"end": 81.01,
+"eos": true
+},
+{
+"text": "Thank",
+"start": 81.21,
+"end": 81.39
+},
+{
+"text": "you.",
+"start": 81.39,
+"end": 81.59,
+"eos": true
+}
+]

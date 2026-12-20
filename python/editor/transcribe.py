@@ -10,30 +10,53 @@ from pathlib import Path
 from .common import write_json
 
 
+CHUNK = 20 * 60  # mahahabang stream: paisa-isang 20-minutong chunk para hindi maubos ang memory
+
+
+def _duration(video: Path) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out or 0)
+
+
+def _audio(video: Path, start: float | None = None, length: float | None = None) -> np.ndarray:
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error"]
+    if start is not None:
+        cmd += ["-ss", f"{start:.3f}", "-t", f"{length:.3f}"]
+    cmd += ["-i", str(video), "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"]
+    return np.frombuffer(subprocess.run(cmd, check=True, capture_output=True).stdout, dtype=np.float32)
+
+
 def transcribe(video: Path, out: Path, model: str = "small", language: str | None = None) -> list[dict]:
     from faster_whisper import WhisperModel
 
     print(f"  loading whisper model '{model}' ...")
     m = WhisperModel(model, device="cpu", compute_type="int8")
+    dur = _duration(video)
     # ffmpeg ang magde-decode ng audio (iwas sa problema ng PyAV version)
-    raw = subprocess.run(
-        ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(video),
-         "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
-        check=True, capture_output=True,
-    ).stdout
-    samples = np.frombuffer(raw, dtype=np.float32)
-    segments, info = m.transcribe(
-        samples, word_timestamps=True, language=language, vad_filter=True,
-    )
-    print(f"  language: {info.language} ({info.language_probability:.0%})")
+    spans = [(None, None)] if dur <= CHUNK * 1.5 else [(t, CHUNK) for t in np.arange(0, dur, CHUNK)]
     words = []
-    for seg in segments:
-        seg_words = [w for w in (seg.words or []) if w.word.strip()]
-        for i, w in enumerate(seg_words):
-            item = {"text": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)}
-            if i == len(seg_words) - 1:
-                item["eos"] = True  # dulo ng pangungusap/segment
-            words.append(item)
+    for k, (start, length) in enumerate(spans):
+        off = float(start or 0)
+        if len(spans) > 1:
+            print(f"  chunk {k + 1}/{len(spans)} ({off / 60:.0f}-{min(dur, off + CHUNK) / 60:.0f} min)", flush=True)
+        samples = _audio(video, start, length)
+        segments, info = m.transcribe(
+            samples, word_timestamps=True, language=language, vad_filter=True,
+        )
+        if k == 0:
+            print(f"  language: {info.language} ({info.language_probability:.0%})")
+            language = language or info.language  # pareho ang wika sa lahat ng chunk
+        for seg in segments:
+            seg_words = [w for w in (seg.words or []) if w.word.strip()]
+            for i, w in enumerate(seg_words):
+                item = {"text": w.word.strip(), "start": round(w.start + off, 3), "end": round(w.end + off, 3)}
+                if i == len(seg_words) - 1:
+                    item["eos"] = True  # dulo ng pangungusap/segment
+                words.append(item)
+        del samples
+        if len(spans) > 1:  # progreso (hindi gagamitin ng clip.py hangga't hindi tapos)
+            write_json(out.with_suffix(".partial.json"), words)
     write_json(out, words)
     return words
 

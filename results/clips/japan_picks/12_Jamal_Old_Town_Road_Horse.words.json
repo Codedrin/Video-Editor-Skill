@@ -1,0 +1,397 @@
+[
+{
+"text": "Hey,",
+"start": 4.38,
+"end": 4.92
+},
+{
+"text": "I'm",
+"start": 5.12,
+"end": 5.36
+},
+{
+"text": "gonna",
+"start": 5.36,
+"end": 5.66
+},
+{
+"text": "take",
+"start": 5.66,
+"end": 6.12
+},
+{
+"text": "my",
+"start": 6.12,
+"end": 6.56
+},
+{
+"text": "horse",
+"start": 6.56,
+"end": 7.1
+},
+{
+"text": "to",
+"start": 7.1,
+"end": 7.38
+},
+{
+"text": "the",
+"start": 7.38,
+"end": 7.64
+},
+{
+"text": "old",
+"start": 7.64,
+"end": 7.86
+},
+{
+"text": "town",
+"start": 7.86,
+"end": 8.22
+},
+{
+"text": "road.",
+"start": 8.22,
+"end": 8.62,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 9.16,
+"end": 9.34
+},
+{
+"text": "going.",
+"start": 9.34,
+"end": 9.56,
+"eos": true
+},
+{
+"text": "Wait.",
+"start": 12.49,
+"end": 13.03,
+"eos": true
+},
+{
+"text": "Yo",
+"start": 22.5,
+"end": 22.82
+},
+{
+"text": "Jamal,",
+"start": 22.82,
+"end": 23.14
+},
+{
+"text": "he's",
+"start": 23.22,
+"end": 23.34
+},
+{
+"text": "not",
+"start": 23.34,
+"end": 23.44
+},
+{
+"text": "letting",
+"start": 23.44,
+"end": 23.64
+},
+{
+"text": "you",
+"start": 23.64,
+"end": 23.78
+},
+{
+"text": "get",
+"start": 23.78,
+"end": 23.94
+},
+{
+"text": "on.",
+"start": 23.94,
+"end": 24.12,
+"eos": true
+},
+{
+"text": "Yo",
+"start": 28.77,
+"end": 29.13
+},
+{
+"text": "bro,",
+"start": 29.13,
+"end": 29.55
+},
+{
+"text": "they're",
+"start": 29.63,
+"end": 29.77
+},
+{
+"text": "telling",
+"start": 29.77,
+"end": 29.95
+},
+{
+"text": "you",
+"start": 29.95,
+"end": 30.13
+},
+{
+"text": "to",
+"start": 30.13,
+"end": 30.19
+},
+{
+"text": "get",
+"start": 30.19,
+"end": 30.35
+},
+{
+"text": "off.",
+"start": 30.35,
+"end": 30.73,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 35.69,
+"end": 35.99
+},
+{
+"text": "gonna",
+"start": 35.99,
+"end": 36.27
+},
+{
+"text": "take",
+"start": 36.27,
+"end": 36.73
+},
+{
+"text": "my",
+"start": 36.73,
+"end": 37.19
+},
+{
+"text": "horse",
+"start": 37.19,
+"end": 37.77
+},
+{
+"text": "to",
+"start": 37.77,
+"end": 38.07
+},
+{
+"text": "the",
+"start": 38.07,
+"end": 38.29
+},
+{
+"text": "old",
+"start": 38.29,
+"end": 38.59
+},
+{
+"text": "town",
+"start": 38.59,
+"end": 38.93
+},
+{
+"text": "road.",
+"start": 38.93,
+"end": 39.49,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 39.51,
+"end": 39.77
+},
+{
+"text": "gonna",
+"start": 39.77,
+"end": 40.09
+},
+{
+"text": "ride",
+"start": 40.09,
+"end": 41.21
+},
+{
+"text": "till",
+"start": 41.21,
+"end": 41.85
+},
+{
+"text": "I",
+"start": 41.85,
+"end": 42.09
+},
+{
+"text": "can't",
+"start": 42.09,
+"end": 42.71
+},
+{
+"text": "no",
+"start": 42.71,
+"end": 43.03
+},
+{
+"text": "more.",
+"start": 43.03,
+"end": 43.55,
+"eos": true
+},
+{
+"text": "Jamal,",
+"start": 43.97,
+"end": 44.55
+},
+{
+"text": "please",
+"start": 44.61,
+"end": 44.93
+},
+{
+"text": "don't.",
+"start": 44.93,
+"end": 45.41,
+"eos": true
+},
+{
+"text": "Oh",
+"start": 52.63,
+"end": 53.21
+},
+{
+"text": "my",
+"start": 53.21,
+"end": 53.79
+},
+{
+"text": "God.",
+"start": 53.79,
+"end": 54.07,
+"eos": true
+},
+{
+"text": "This",
+"start": 54.21,
+"end": 54.31
+},
+{
+"text": "is",
+"start": 54.31,
+"end": 54.45
+},
+{
+"text": "not",
+"start": 54.45,
+"end": 54.63
+},
+{
+"text": "good,",
+"start": 54.63,
+"end": 54.93
+},
+{
+"text": "guys.",
+"start": 55.01,
+"end": 55.29,
+"eos": true
+},
+{
+"text": "Culver.",
+"start": 65.66,
+"end": 66.24,
+"eos": true
+},
+{
+"text": "Oh",
+"start": 77.6,
+"end": 77.82
+},
+{
+"text": "my",
+"start": 77.82,
+"end": 78.06
+},
+{
+"text": "God.",
+"start": 78.06,
+"end": 78.48,
+"eos": true
+},
+{
+"text": "No.",
+"start": 78.74,
+"end": 78.84,
+"eos": true
+},
+{
+"text": "Poor",
+"start": 79.12,
+"end": 79.32
+},
+{
+"text": "horse.",
+"start": 79.32,
+"end": 79.64,
+"eos": true
+},
+{
+"text": "Why",
+"start": 81.06,
+"end": 81.64
+},
+{
+"text": "are",
+"start": 81.64,
+"end": 81.76
+},
+{
+"text": "you",
+"start": 81.76,
+"end": 81.9
+},
+{
+"text": "doing",
+"start": 81.9,
+"end": 82.22
+},
+{
+"text": "this",
+"start": 82.22,
+"end": 82.42
+},
+{
+"text": "to",
+"start": 82.42,
+"end": 82.52
+},
+{
+"text": "this",
+"start": 82.52,
+"end": 82.66
+},
+{
+"text": "horse,",
+"start": 82.66,
+"end": 82.9
+},
+{
+"text": "bro?",
+"start": 83.04,
+"end": 83.22,
+"eos": true
+},
+{
+"text": "They",
+"start": 83.54,
+"end": 84.12
+}
+]

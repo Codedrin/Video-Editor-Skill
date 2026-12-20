@@ -1,0 +1,503 @@
+[
+{
+"text": "Oh",
+"start": 2.44,
+"end": 2.86,
+"eos": true
+},
+{
+"text": "This",
+"start": 2.86,
+"end": 3.52
+},
+{
+"text": "is",
+"start": 12.96,
+"end": 13.18
+},
+{
+"text": "crazy",
+"start": 13.18,
+"end": 13.76
+},
+{
+"text": "bro.",
+"start": 13.76,
+"end": 14.28
+},
+{
+"text": "Wait,",
+"start": 16.8,
+"end": 17.0
+},
+{
+"text": "this",
+"start": 17.02,
+"end": 17.2
+},
+{
+"text": "is",
+"start": 17.2,
+"end": 17.34
+},
+{
+"text": "hard",
+"start": 17.34,
+"end": 17.96,
+"eos": true
+},
+{
+"text": "That",
+"start": 18.8,
+"end": 19.28
+},
+{
+"text": "is",
+"start": 19.28,
+"end": 19.54
+},
+{
+"text": "hard",
+"start": 19.54,
+"end": 20.06,
+"eos": true
+},
+{
+"text": "No,",
+"start": 21.0,
+"end": 21.4
+},
+{
+"text": "this",
+"start": 21.4,
+"end": 21.56
+},
+{
+"text": "is",
+"start": 21.56,
+"end": 21.74
+},
+{
+"text": "a",
+"start": 21.74,
+"end": 21.9
+},
+{
+"text": "like",
+"start": 21.9,
+"end": 22.14
+},
+{
+"text": "sick,",
+"start": 22.14,
+"end": 22.74
+},
+{
+"text": "you",
+"start": 22.92,
+"end": 23.88
+},
+{
+"text": "know",
+"start": 23.88,
+"end": 23.92
+},
+{
+"text": "y",
+"start": 23.92,
+"end": 24.02
+},
+{
+"text": "'all",
+"start": 24.02,
+"end": 24.08
+},
+{
+"text": "should",
+"start": 24.08,
+"end": 24.16
+},
+{
+"text": "become",
+"start": 24.16,
+"end": 24.4
+},
+{
+"text": "like",
+"start": 24.4,
+"end": 24.6
+},
+{
+"text": "artists",
+"start": 24.6,
+"end": 25.06,
+"eos": true
+},
+{
+"text": "This",
+"start": 27.66,
+"end": 28.06
+},
+{
+"text": "is",
+"start": 28.06,
+"end": 28.26
+},
+{
+"text": "crazy",
+"start": 28.26,
+"end": 28.74,
+"eos": true
+},
+{
+"text": "Bro,",
+"start": 30.8,
+"end": 31.2
+},
+{
+"text": "this",
+"start": 31.2,
+"end": 31.6
+},
+{
+"text": "might",
+"start": 31.6,
+"end": 31.84
+},
+{
+"text": "be",
+"start": 31.84,
+"end": 31.98
+},
+{
+"text": "one",
+"start": 31.98,
+"end": 32.12
+},
+{
+"text": "of",
+"start": 32.12,
+"end": 32.18
+},
+{
+"text": "my",
+"start": 32.18,
+"end": 32.32
+},
+{
+"text": "top",
+"start": 32.32,
+"end": 32.82
+},
+{
+"text": "favorite",
+"start": 32.82,
+"end": 33.14
+},
+{
+"text": "kids.",
+"start": 33.14,
+"end": 33.64
+},
+{
+"text": "Yo,",
+"start": 34.32,
+"end": 34.72
+},
+{
+"text": "this",
+"start": 34.74,
+"end": 34.9
+},
+{
+"text": "is",
+"start": 34.9,
+"end": 35.04
+},
+{
+"text": "insane",
+"start": 35.04,
+"end": 35.88,
+"eos": true
+},
+{
+"text": "I",
+"start": 37.44,
+"end": 38.0,
+"eos": true
+},
+{
+"text": "Do",
+"start": 50.3,
+"end": 50.86
+},
+{
+"text": "whatever",
+"start": 50.86,
+"end": 51.42
+},
+{
+"text": "just",
+"start": 51.42,
+"end": 51.9
+},
+{
+"text": "like",
+"start": 51.9,
+"end": 52.12
+},
+{
+"text": "this",
+"start": 52.12,
+"end": 52.4
+},
+{
+"text": "oh",
+"start": 52.4,
+"end": 54.32
+},
+{
+"text": "my",
+"start": 54.32,
+"end": 54.58
+},
+{
+"text": "gosh,",
+"start": 54.58,
+"end": 55.02
+},
+{
+"text": "this",
+"start": 55.02,
+"end": 55.96
+},
+{
+"text": "is",
+"start": 55.96,
+"end": 56.16
+},
+{
+"text": "tough,",
+"start": 56.16,
+"end": 56.58
+},
+{
+"text": "bro.",
+"start": 56.62,
+"end": 56.94
+},
+{
+"text": "Thank",
+"start": 56.98,
+"end": 57.26
+},
+{
+"text": "you.",
+"start": 57.26,
+"end": 57.4
+},
+{
+"text": "Thank",
+"start": 57.42,
+"end": 57.56
+},
+{
+"text": "you.",
+"start": 57.56,
+"end": 57.76
+},
+{
+"text": "Thank",
+"start": 57.76,
+"end": 57.76
+},
+{
+"text": "you",
+"start": 57.76,
+"end": 58.04,
+"eos": true
+},
+{
+"text": "Right",
+"start": 66.42,
+"end": 66.94
+},
+{
+"text": "this",
+"start": 66.94,
+"end": 67.08
+},
+{
+"text": "right",
+"start": 67.08,
+"end": 67.3
+},
+{
+"text": "now",
+"start": 67.3,
+"end": 67.72
+},
+{
+"text": "though,",
+"start": 67.72,
+"end": 67.94
+},
+{
+"text": "right",
+"start": 67.94,
+"end": 69.1
+},
+{
+"text": "now",
+"start": 69.1,
+"end": 69.84
+},
+{
+"text": "though,",
+"start": 69.84,
+"end": 71.36
+},
+{
+"text": "right",
+"start": 71.36,
+"end": 72.86
+},
+{
+"text": "now",
+"start": 72.86,
+"end": 74.4
+},
+{
+"text": "though",
+"start": 74.4,
+"end": 74.4,
+"eos": true
+},
+{
+"text": "Right",
+"start": 74.4,
+"end": 74.78
+},
+{
+"text": "now",
+"start": 74.78,
+"end": 75.24
+},
+{
+"text": "this",
+"start": 75.24,
+"end": 75.7
+},
+{
+"text": "is",
+"start": 75.7,
+"end": 76.46
+},
+{
+"text": "dope",
+"start": 76.46,
+"end": 76.88,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 78.46,
+"end": 78.98
+},
+{
+"text": "probably",
+"start": 78.98,
+"end": 79.12
+},
+{
+"text": "like",
+"start": 79.12,
+"end": 79.28
+},
+{
+"text": "the",
+"start": 79.28,
+"end": 79.34
+},
+{
+"text": "only",
+"start": 79.34,
+"end": 79.56
+},
+{
+"text": "one",
+"start": 79.56,
+"end": 79.68
+},
+{
+"text": "in",
+"start": 79.68,
+"end": 79.78
+},
+{
+"text": "the",
+"start": 79.78,
+"end": 79.88
+},
+{
+"text": "world",
+"start": 79.88,
+"end": 80.08
+},
+{
+"text": "that",
+"start": 80.08,
+"end": 80.3
+},
+{
+"text": "has",
+"start": 80.3,
+"end": 80.5
+},
+{
+"text": "a",
+"start": 80.5,
+"end": 80.76
+},
+{
+"text": "Ronaldo",
+"start": 80.76,
+"end": 81.44
+},
+{
+"text": "shirt",
+"start": 81.44,
+"end": 81.72
+},
+{
+"text": "that",
+"start": 81.72,
+"end": 81.9
+},
+{
+"text": "has",
+"start": 81.9,
+"end": 82.1
+},
+{
+"text": "that",
+"start": 82.1,
+"end": 83.02
+},
+{
+"text": "looks",
+"start": 83.02,
+"end": 83.16
+},
+{
+"text": "like",
+"start": 83.16,
+"end": 83.36
+},
+{
+"text": "this",
+"start": 83.36,
+"end": 83.64,
+"eos": true
+}
+]

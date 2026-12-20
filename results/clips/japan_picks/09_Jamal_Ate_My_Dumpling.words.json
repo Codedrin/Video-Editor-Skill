@@ -1,0 +1,488 @@
+[
+{
+"text": "Sweet.",
+"start": 3.51,
+"end": 3.55,
+"eos": true
+},
+{
+"text": "Where",
+"start": 3.55,
+"end": 3.57
+},
+{
+"text": "did",
+"start": 3.57,
+"end": 3.71
+},
+{
+"text": "my",
+"start": 3.71,
+"end": 3.81
+},
+{
+"text": "dumpling",
+"start": 3.81,
+"end": 4.15
+},
+{
+"text": "go?",
+"start": 4.15,
+"end": 4.57,
+"eos": true
+},
+{
+"text": "Did",
+"start": 7.64,
+"end": 7.76
+},
+{
+"text": "it",
+"start": 7.76,
+"end": 7.86
+},
+{
+"text": "fall",
+"start": 7.86,
+"end": 7.94
+},
+{
+"text": "down?",
+"start": 7.94,
+"end": 8.08,
+"eos": true
+},
+{
+"text": "Hey.",
+"start": 11.25,
+"end": 11.51,
+"eos": true
+},
+{
+"text": "Chad,",
+"start": 12.89,
+"end": 13.31
+},
+{
+"text": "did",
+"start": 13.35,
+"end": 13.43
+},
+{
+"text": "I",
+"start": 13.43,
+"end": 13.51
+},
+{
+"text": "have",
+"start": 13.51,
+"end": 13.67
+},
+{
+"text": "a",
+"start": 13.67,
+"end": 13.77
+},
+{
+"text": "dumpling?",
+"start": 13.77,
+"end": 13.97,
+"eos": true
+},
+{
+"text": "Bro.",
+"start": 22.7,
+"end": 23.12,
+"eos": true
+},
+{
+"text": "Jamal",
+"start": 25.56,
+"end": 25.98
+},
+{
+"text": "ate",
+"start": 25.98,
+"end": 26.24
+},
+{
+"text": "my",
+"start": 26.24,
+"end": 26.46
+},
+{
+"text": "dumpling,",
+"start": 26.46,
+"end": 26.92
+},
+{
+"text": "bro.",
+"start": 27.2,
+"end": 27.38,
+"eos": true
+},
+{
+"text": "Why",
+"start": 28.22,
+"end": 28.64
+},
+{
+"text": "would",
+"start": 28.64,
+"end": 28.78
+},
+{
+"text": "you",
+"start": 28.78,
+"end": 28.92
+},
+{
+"text": "eat",
+"start": 28.92,
+"end": 29.06
+},
+{
+"text": "my",
+"start": 29.06,
+"end": 29.2
+},
+{
+"text": "piece",
+"start": 29.2,
+"end": 29.48
+},
+{
+"text": "of",
+"start": 29.48,
+"end": 29.68
+},
+{
+"text": "dumpling?",
+"start": 29.68,
+"end": 29.98,
+"eos": true
+},
+{
+"text": "I",
+"start": 31.36,
+"end": 31.64
+},
+{
+"text": "didn't.",
+"start": 31.64,
+"end": 31.82
+},
+{
+"text": "What",
+"start": 31.9,
+"end": 31.94
+},
+{
+"text": "are",
+"start": 31.94,
+"end": 31.98
+},
+{
+"text": "you",
+"start": 31.98,
+"end": 32.02
+},
+{
+"text": "talking",
+"start": 32.02,
+"end": 32.2
+},
+{
+"text": "about?",
+"start": 32.2,
+"end": 32.38,
+"eos": true
+},
+{
+"text": "Bro.",
+"start": 34.45,
+"end": 34.87,
+"eos": true
+},
+{
+"text": "How",
+"start": 35.23,
+"end": 35.35
+},
+{
+"text": "do",
+"start": 35.35,
+"end": 35.39
+},
+{
+"text": "you",
+"start": 35.39,
+"end": 35.47
+},
+{
+"text": "eat",
+"start": 35.47,
+"end": 35.65
+},
+{
+"text": "it?",
+"start": 35.65,
+"end": 35.79,
+"eos": true
+},
+{
+"text": "He",
+"start": 38.92,
+"end": 39.34
+},
+{
+"text": "stole",
+"start": 39.34,
+"end": 39.64
+},
+{
+"text": "my",
+"start": 39.64,
+"end": 39.9
+},
+{
+"text": "piece",
+"start": 39.9,
+"end": 40.32
+},
+{
+"text": "of",
+"start": 40.32,
+"end": 40.54
+},
+{
+"text": "dumpling.",
+"start": 40.54,
+"end": 40.84,
+"eos": true
+},
+{
+"text": "I",
+"start": 41.3,
+"end": 41.42
+},
+{
+"text": "don't",
+"start": 41.42,
+"end": 41.56
+},
+{
+"text": "know",
+"start": 41.56,
+"end": 41.64
+},
+{
+"text": "dumpling.",
+"start": 41.64,
+"end": 41.92,
+"eos": true
+},
+{
+"text": "He",
+"start": 44.26,
+"end": 44.74
+},
+{
+"text": "ate",
+"start": 44.74,
+"end": 45.22
+},
+{
+"text": "my",
+"start": 45.22,
+"end": 45.4
+},
+{
+"text": "piece",
+"start": 45.4,
+"end": 45.68
+},
+{
+"text": "of",
+"start": 45.68,
+"end": 45.88
+},
+{
+"text": "dumpling.",
+"start": 45.88,
+"end": 46.08,
+"eos": true
+},
+{
+"text": "He",
+"start": 46.08,
+"end": 46.08
+},
+{
+"text": "ate",
+"start": 46.08,
+"end": 46.08
+},
+{
+"text": "my",
+"start": 46.08,
+"end": 46.08
+},
+{
+"text": "piece",
+"start": 46.08,
+"end": 46.08
+},
+{
+"text": "of",
+"start": 46.08,
+"end": 46.08
+},
+{
+"text": "dumpling.",
+"start": 46.08,
+"end": 46.18,
+"eos": true
+},
+{
+"text": "Huh?",
+"start": 46.5,
+"end": 46.6,
+"eos": true
+},
+{
+"text": "Oh,",
+"start": 49.0,
+"end": 49.48
+},
+{
+"text": "it's",
+"start": 50.72,
+"end": 50.94
+},
+{
+"text": "another",
+"start": 50.94,
+"end": 51.16
+},
+{
+"text": "one.",
+"start": 51.16,
+"end": 51.38,
+"eos": true
+},
+{
+"text": "What?",
+"start": 52.32,
+"end": 52.76,
+"eos": true
+},
+{
+"text": "Henry",
+"start": 54.06,
+"end": 54.3
+},
+{
+"text": "bought",
+"start": 54.3,
+"end": 54.54
+},
+{
+"text": "me",
+"start": 54.54,
+"end": 54.68
+},
+{
+"text": "another",
+"start": 54.68,
+"end": 54.88
+},
+{
+"text": "one.",
+"start": 54.88,
+"end": 55.1,
+"eos": true
+},
+{
+"text": "What?",
+"start": 55.34,
+"end": 55.52,
+"eos": true
+},
+{
+"text": "What",
+"start": 55.62,
+"end": 55.9
+},
+{
+"text": "is",
+"start": 55.9,
+"end": 56.24
+},
+{
+"text": "this?",
+"start": 56.24,
+"end": 57.4,
+"eos": true
+},
+{
+"text": "Henry",
+"start": 59.88,
+"end": 60.18
+},
+{
+"text": "bought",
+"start": 60.18,
+"end": 60.38
+},
+{
+"text": "me",
+"start": 60.38,
+"end": 60.5
+},
+{
+"text": "another",
+"start": 60.5,
+"end": 60.74
+},
+{
+"text": "one.",
+"start": 60.74,
+"end": 61.0,
+"eos": true
+},
+{
+"text": "Really?",
+"start": 61.22,
+"end": 61.44,
+"eos": true
+},
+{
+"text": "Cool.",
+"start": 63.16,
+"end": 63.64,
+"eos": true
+},
+{
+"text": "Thank",
+"start": 65.14,
+"end": 65.62
+},
+{
+"text": "you,",
+"start": 65.62,
+"end": 65.72
+},
+{
+"text": "Henry.",
+"start": 65.78,
+"end": 65.94,
+"eos": true
+},
+{
+"text": "What?",
+"start": 66.32,
+"end": 66.5,
+"eos": true
+}
+]

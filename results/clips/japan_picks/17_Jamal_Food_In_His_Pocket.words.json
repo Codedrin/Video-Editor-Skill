@@ -1,0 +1,752 @@
+[
+{
+"text": "But",
+"start": 0.43,
+"end": 0.83
+},
+{
+"text": "why",
+"start": 0.83,
+"end": 1.23
+},
+{
+"text": "didn't",
+"start": 1.23,
+"end": 1.43
+},
+{
+"text": "take",
+"start": 1.43,
+"end": 1.69
+},
+{
+"text": "that",
+"start": 1.69,
+"end": 1.87
+},
+{
+"text": "though?",
+"start": 1.87,
+"end": 2.17
+},
+{
+"text": "Listen",
+"start": 2.41,
+"end": 2.77,
+"eos": true
+},
+{
+"text": "Do",
+"start": 3.29,
+"end": 3.69
+},
+{
+"text": "you",
+"start": 3.69,
+"end": 3.77
+},
+{
+"text": "want",
+"start": 3.77,
+"end": 3.89
+},
+{
+"text": "to",
+"start": 3.89,
+"end": 3.97
+},
+{
+"text": "be",
+"start": 3.97,
+"end": 4.07
+},
+{
+"text": "slim",
+"start": 4.07,
+"end": 4.27
+},
+{
+"text": "or",
+"start": 4.27,
+"end": 4.47
+},
+{
+"text": "not?",
+"start": 4.47,
+"end": 4.65
+},
+{
+"text": "Yeah?",
+"start": 4.93,
+"end": 5.11,
+"eos": true
+},
+{
+"text": "All",
+"start": 5.53,
+"end": 5.75
+},
+{
+"text": "right",
+"start": 5.75,
+"end": 5.97,
+"eos": true
+},
+{
+"text": "What",
+"start": 5.97,
+"end": 6.17,
+"eos": true
+},
+{
+"text": "I",
+"start": 11.99,
+"end": 12.39
+},
+{
+"text": "told",
+"start": 12.39,
+"end": 12.79
+},
+{
+"text": "bullet",
+"start": 12.79,
+"end": 13.11
+},
+{
+"text": "first",
+"start": 13.11,
+"end": 13.31
+},
+{
+"text": "off",
+"start": 13.31,
+"end": 13.63
+},
+{
+"text": "I",
+"start": 13.63,
+"end": 14.51
+},
+{
+"text": "didn't",
+"start": 14.51,
+"end": 14.65
+},
+{
+"text": "steal",
+"start": 14.65,
+"end": 14.81
+},
+{
+"text": "that",
+"start": 14.81,
+"end": 15.03,
+"eos": true
+},
+{
+"text": "That's",
+"start": 15.77,
+"end": 16.17
+},
+{
+"text": "a",
+"start": 16.17,
+"end": 16.23
+},
+{
+"text": "lot",
+"start": 16.23,
+"end": 16.37,
+"eos": true
+},
+{
+"text": "Okay,",
+"start": 17.67,
+"end": 18.07
+},
+{
+"text": "so",
+"start": 18.07,
+"end": 18.47
+},
+{
+"text": "why",
+"start": 18.47,
+"end": 18.65
+},
+{
+"text": "wasn't",
+"start": 18.65,
+"end": 18.85
+},
+{
+"text": "in",
+"start": 18.85,
+"end": 18.93
+},
+{
+"text": "your",
+"start": 18.93,
+"end": 18.99
+},
+{
+"text": "pocket?",
+"start": 18.99,
+"end": 19.25
+},
+{
+"text": "It",
+"start": 19.67,
+"end": 19.97
+},
+{
+"text": "wasn't",
+"start": 19.97,
+"end": 20.45
+},
+{
+"text": "look",
+"start": 20.45,
+"end": 21.15
+},
+{
+"text": "more",
+"start": 21.15,
+"end": 21.65
+},
+{
+"text": "food.",
+"start": 21.65,
+"end": 22.03
+},
+{
+"text": "That's",
+"start": 22.03,
+"end": 22.29
+},
+{
+"text": "not",
+"start": 22.29,
+"end": 22.43
+},
+{
+"text": "food.",
+"start": 22.43,
+"end": 22.61
+},
+{
+"text": "That's",
+"start": 22.95,
+"end": 23.35
+},
+{
+"text": "not",
+"start": 23.35,
+"end": 23.45
+},
+{
+"text": "food.",
+"start": 23.45,
+"end": 23.61
+},
+{
+"text": "That's",
+"start": 23.71,
+"end": 23.83
+},
+{
+"text": "not",
+"start": 23.83,
+"end": 23.93
+},
+{
+"text": "food",
+"start": 23.93,
+"end": 24.15,
+"eos": true
+},
+{
+"text": "That's",
+"start": 24.15,
+"end": 24.55
+},
+{
+"text": "not",
+"start": 24.55,
+"end": 24.71
+},
+{
+"text": "food",
+"start": 24.71,
+"end": 25.03,
+"eos": true
+},
+{
+"text": "Why",
+"start": 26.11,
+"end": 26.43
+},
+{
+"text": "you",
+"start": 26.43,
+"end": 26.61
+},
+{
+"text": "wasn't",
+"start": 26.61,
+"end": 26.93
+},
+{
+"text": "food",
+"start": 26.93,
+"end": 27.19
+},
+{
+"text": "though?",
+"start": 27.19,
+"end": 27.49,
+"eos": true
+},
+{
+"text": "Look",
+"start": 29.35,
+"end": 29.67
+},
+{
+"text": "at",
+"start": 29.67,
+"end": 29.99
+},
+{
+"text": "my",
+"start": 29.99,
+"end": 30.15
+},
+{
+"text": "pocket,",
+"start": 30.15,
+"end": 30.55
+},
+{
+"text": "bro.",
+"start": 30.69,
+"end": 30.89
+},
+{
+"text": "Why",
+"start": 30.97,
+"end": 31.13
+},
+{
+"text": "you",
+"start": 31.13,
+"end": 31.25
+},
+{
+"text": "always",
+"start": 31.25,
+"end": 31.41
+},
+{
+"text": "got",
+"start": 31.41,
+"end": 31.53
+},
+{
+"text": "food",
+"start": 31.53,
+"end": 31.73
+},
+{
+"text": "in",
+"start": 31.73,
+"end": 31.87
+},
+{
+"text": "your",
+"start": 31.87,
+"end": 31.97
+},
+{
+"text": "pocket?",
+"start": 31.97,
+"end": 32.13
+},
+{
+"text": "I",
+"start": 32.13,
+"end": 32.21
+},
+{
+"text": "ain't",
+"start": 32.21,
+"end": 32.33
+},
+{
+"text": "got",
+"start": 32.33,
+"end": 32.45
+},
+{
+"text": "food",
+"start": 32.45,
+"end": 32.67
+},
+{
+"text": "in",
+"start": 32.67,
+"end": 32.77
+},
+{
+"text": "my",
+"start": 32.77,
+"end": 32.87
+},
+{
+"text": "pockets,",
+"start": 32.87,
+"end": 33.19
+},
+{
+"text": "bro",
+"start": 33.29,
+"end": 33.51,
+"eos": true
+},
+{
+"text": "He's",
+"start": 34.57,
+"end": 34.89
+},
+{
+"text": "gonna",
+"start": 34.89,
+"end": 35.01
+},
+{
+"text": "eat",
+"start": 35.01,
+"end": 35.29
+},
+{
+"text": "this",
+"start": 35.29,
+"end": 35.47,
+"eos": true
+},
+{
+"text": "No,",
+"start": 35.47,
+"end": 35.97
+},
+{
+"text": "it's",
+"start": 35.99,
+"end": 36.59
+},
+{
+"text": "not",
+"start": 36.59,
+"end": 36.59
+},
+{
+"text": "about",
+"start": 36.59,
+"end": 36.81
+},
+{
+"text": "to",
+"start": 36.81,
+"end": 36.99
+},
+{
+"text": "eat",
+"start": 36.99,
+"end": 37.15
+},
+{
+"text": "that,",
+"start": 37.15,
+"end": 37.39
+},
+{
+"text": "bro",
+"start": 37.43,
+"end": 37.73,
+"eos": true
+},
+{
+"text": "Are",
+"start": 38.59,
+"end": 38.91
+},
+{
+"text": "you",
+"start": 38.91,
+"end": 39.03
+},
+{
+"text": "thinking",
+"start": 39.03,
+"end": 39.15
+},
+{
+"text": "about",
+"start": 39.15,
+"end": 39.29
+},
+{
+"text": "to",
+"start": 39.29,
+"end": 39.37
+},
+{
+"text": "eat",
+"start": 39.37,
+"end": 39.49
+},
+{
+"text": "stuff,",
+"start": 39.49,
+"end": 39.69
+},
+{
+"text": "bro?",
+"start": 39.87,
+"end": 40.05
+},
+{
+"text": "Bad,",
+"start": 40.17,
+"end": 40.33
+},
+{
+"text": "man.",
+"start": 40.47,
+"end": 40.55
+},
+{
+"text": "That's",
+"start": 40.59,
+"end": 40.75
+},
+{
+"text": "really",
+"start": 40.75,
+"end": 40.91
+},
+{
+"text": "bad.",
+"start": 40.91,
+"end": 41.19
+},
+{
+"text": "Listen.",
+"start": 41.23,
+"end": 41.47
+},
+{
+"text": "No",
+"start": 41.51,
+"end": 41.67,
+"eos": true
+},
+{
+"text": "It's",
+"start": 42.15,
+"end": 42.47
+},
+{
+"text": "up,",
+"start": 42.47,
+"end": 42.61
+},
+{
+"text": "bro.",
+"start": 42.73,
+"end": 42.85
+},
+{
+"text": "It's",
+"start": 43.23,
+"end": 43.55
+},
+{
+"text": "up.",
+"start": 43.55,
+"end": 43.71
+},
+{
+"text": "You",
+"start": 43.97,
+"end": 44.07
+},
+{
+"text": "I'm",
+"start": 44.07,
+"end": 44.49
+},
+{
+"text": "tired",
+"start": 44.49,
+"end": 44.69
+},
+{
+"text": "of",
+"start": 44.69,
+"end": 44.85
+},
+{
+"text": "you",
+"start": 44.85,
+"end": 44.89
+},
+{
+"text": "bullying",
+"start": 44.89,
+"end": 45.13
+},
+{
+"text": "me,",
+"start": 45.13,
+"end": 45.33
+},
+{
+"text": "bro",
+"start": 45.33,
+"end": 45.45,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 45.45,
+"end": 45.61
+},
+{
+"text": "not",
+"start": 45.61,
+"end": 45.69
+},
+{
+"text": "bullying",
+"start": 45.69,
+"end": 45.91
+},
+{
+"text": "you.",
+"start": 45.91,
+"end": 46.15
+},
+{
+"text": "Yes,",
+"start": 46.21,
+"end": 46.27
+},
+{
+"text": "you",
+"start": 46.33,
+"end": 46.43
+},
+{
+"text": "are",
+"start": 46.43,
+"end": 46.73
+},
+{
+"text": "told",
+"start": 46.73,
+"end": 46.99
+},
+{
+"text": "you",
+"start": 46.99,
+"end": 47.17
+},
+{
+"text": "I",
+"start": 47.17,
+"end": 47.25
+},
+{
+"text": "want",
+"start": 47.25,
+"end": 47.39
+},
+{
+"text": "what's",
+"start": 47.39,
+"end": 47.57
+},
+{
+"text": "best",
+"start": 47.57,
+"end": 47.71
+},
+{
+"text": "for",
+"start": 47.71,
+"end": 47.93
+},
+{
+"text": "you.",
+"start": 47.93,
+"end": 48.01
+},
+{
+"text": "I",
+"start": 48.05,
+"end": 48.21
+},
+{
+"text": "told",
+"start": 48.21,
+"end": 48.35
+},
+{
+"text": "you",
+"start": 48.35,
+"end": 48.47
+},
+{
+"text": "you're",
+"start": 48.47,
+"end": 48.63
+},
+{
+"text": "bullying",
+"start": 48.63,
+"end": 48.89
+},
+{
+"text": "me",
+"start": 48.89,
+"end": 49.19,
+"eos": true
+},
+{
+"text": "I",
+"start": 49.19,
+"end": 49.35
+},
+{
+"text": "want",
+"start": 49.35,
+"end": 49.51
+},
+{
+"text": "what's",
+"start": 49.51,
+"end": 49.77
+},
+{
+"text": "best",
+"start": 49.77,
+"end": 49.89
+},
+{
+"text": "for",
+"start": 49.89,
+"end": 53.87
+}
+]

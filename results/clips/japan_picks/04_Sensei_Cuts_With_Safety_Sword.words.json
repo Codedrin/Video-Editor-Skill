@@ -1,0 +1,1337 @@
+[
+{
+"text": "Whoo!",
+"start": 1.08,
+"end": 1.52,
+"eos": true
+},
+{
+"text": "I",
+"start": 2.98,
+"end": 3.0
+},
+{
+"text": "want",
+"start": 3.0,
+"end": 3.04
+},
+{
+"text": "to",
+"start": 3.04,
+"end": 3.24
+},
+{
+"text": "show",
+"start": 3.24,
+"end": 3.52
+},
+{
+"text": "you",
+"start": 3.52,
+"end": 3.72
+},
+{
+"text": "how",
+"start": 3.72,
+"end": 3.9
+},
+{
+"text": "to",
+"start": 3.9,
+"end": 4.0
+},
+{
+"text": "cut",
+"start": 4.0,
+"end": 4.26
+},
+{
+"text": "with",
+"start": 4.26,
+"end": 5.16
+},
+{
+"text": "the",
+"start": 5.16,
+"end": 5.4
+},
+{
+"text": "sword.",
+"start": 5.4,
+"end": 5.6,
+"eos": true
+},
+{
+"text": "Cut?",
+"start": 5.82,
+"end": 6.18,
+"eos": true
+},
+{
+"text": "Right",
+"start": 6.58,
+"end": 7.02
+},
+{
+"text": "over",
+"start": 7.02,
+"end": 8.16
+},
+{
+"text": "here.",
+"start": 8.16,
+"end": 8.38,
+"eos": true
+},
+{
+"text": "Okay,",
+"start": 8.96,
+"end": 9.4
+},
+{
+"text": "let's",
+"start": 9.52,
+"end": 9.6
+},
+{
+"text": "do",
+"start": 9.6,
+"end": 9.76
+},
+{
+"text": "it.",
+"start": 9.76,
+"end": 9.96,
+"eos": true
+},
+{
+"text": "Your",
+"start": 11.56,
+"end": 12.0
+},
+{
+"text": "hands",
+"start": 12.0,
+"end": 12.44
+},
+{
+"text": "are",
+"start": 12.44,
+"end": 12.7
+},
+{
+"text": "cold",
+"start": 12.7,
+"end": 13.12
+},
+{
+"text": "as",
+"start": 13.12,
+"end": 13.38
+},
+{
+"text": "freak.",
+"start": 13.38,
+"end": 13.86,
+"eos": true
+},
+{
+"text": "Holy",
+"start": 15.02,
+"end": 15.44
+},
+{
+"text": "crap!",
+"start": 15.44,
+"end": 15.86,
+"eos": true
+},
+{
+"text": "Bro,",
+"start": 16.88,
+"end": 17.3
+},
+{
+"text": "why",
+"start": 17.36,
+"end": 17.46
+},
+{
+"text": "is",
+"start": 17.46,
+"end": 17.56
+},
+{
+"text": "it",
+"start": 17.56,
+"end": 17.66
+},
+{
+"text": "so",
+"start": 17.66,
+"end": 17.82
+},
+{
+"text": "cold",
+"start": 17.82,
+"end": 18.24
+},
+{
+"text": "in",
+"start": 18.24,
+"end": 18.38
+},
+{
+"text": "Japan,",
+"start": 18.38,
+"end": 18.84
+},
+{
+"text": "bro?",
+"start": 19.12,
+"end": 19.38,
+"eos": true
+},
+{
+"text": "Do",
+"start": 20.54,
+"end": 20.82
+},
+{
+"text": "you",
+"start": 20.82,
+"end": 20.86
+},
+{
+"text": "want",
+"start": 20.86,
+"end": 20.88
+},
+{
+"text": "to",
+"start": 20.88,
+"end": 20.88
+},
+{
+"text": "hold",
+"start": 20.88,
+"end": 21.08
+},
+{
+"text": "the",
+"start": 21.08,
+"end": 21.24
+},
+{
+"text": "dice",
+"start": 21.24,
+"end": 21.4
+},
+{
+"text": "cone",
+"start": 21.4,
+"end": 21.66
+},
+{
+"text": "that",
+"start": 21.66,
+"end": 21.82
+},
+{
+"text": "he",
+"start": 21.82,
+"end": 21.94
+},
+{
+"text": "cuts?",
+"start": 21.94,
+"end": 22.16,
+"eos": true
+},
+{
+"text": "Huh?",
+"start": 23.08,
+"end": 23.24,
+"eos": true
+},
+{
+"text": "It's",
+"start": 23.46,
+"end": 23.6
+},
+{
+"text": "the",
+"start": 23.6,
+"end": 23.72
+},
+{
+"text": "way",
+"start": 23.72,
+"end": 23.84
+},
+{
+"text": "to",
+"start": 23.84,
+"end": 23.96
+},
+{
+"text": "not",
+"start": 23.96,
+"end": 24.3
+},
+{
+"text": "be",
+"start": 24.3,
+"end": 24.44
+},
+{
+"text": "that",
+"start": 24.44,
+"end": 24.6
+},
+{
+"text": "ninja.",
+"start": 24.6,
+"end": 24.74,
+"eos": true
+},
+{
+"text": "It's",
+"start": 25.62,
+"end": 26.04
+},
+{
+"text": "a",
+"start": 26.04,
+"end": 26.06
+},
+{
+"text": "safety",
+"start": 26.06,
+"end": 27.6
+},
+{
+"text": "sword.",
+"start": 27.6,
+"end": 27.9,
+"eos": true
+},
+{
+"text": "Safety",
+"start": 28.72,
+"end": 28.96
+},
+{
+"text": "sword.",
+"start": 28.96,
+"end": 29.36,
+"eos": true
+},
+{
+"text": "So",
+"start": 29.7,
+"end": 29.86
+},
+{
+"text": "usually",
+"start": 29.86,
+"end": 30.12
+},
+{
+"text": "he",
+"start": 30.12,
+"end": 30.32
+},
+{
+"text": "doesn't",
+"start": 30.32,
+"end": 30.56
+},
+{
+"text": "know",
+"start": 30.56,
+"end": 30.74
+},
+{
+"text": "if",
+"start": 30.74,
+"end": 30.86
+},
+{
+"text": "he",
+"start": 30.86,
+"end": 30.92
+},
+{
+"text": "can",
+"start": 30.92,
+"end": 31.06
+},
+{
+"text": "actually",
+"start": 31.06,
+"end": 31.32
+},
+{
+"text": "cut",
+"start": 31.32,
+"end": 31.52
+},
+{
+"text": "with",
+"start": 31.52,
+"end": 31.68
+},
+{
+"text": "this",
+"start": 31.68,
+"end": 31.86
+},
+{
+"text": "because",
+"start": 31.86,
+"end": 32.16
+},
+{
+"text": "this",
+"start": 32.16,
+"end": 32.4
+},
+{
+"text": "is",
+"start": 32.4,
+"end": 32.62
+},
+{
+"text": "Florida.",
+"start": 32.62,
+"end": 32.84,
+"eos": true
+},
+{
+"text": "Yes.",
+"start": 33.18,
+"end": 33.6,
+"eos": true
+},
+{
+"text": "Even",
+"start": 45.54,
+"end": 45.94
+},
+{
+"text": "if",
+"start": 45.94,
+"end": 46.34
+},
+{
+"text": "it's",
+"start": 46.34,
+"end": 46.5
+},
+{
+"text": "with",
+"start": 46.5,
+"end": 46.62
+},
+{
+"text": "the",
+"start": 46.62,
+"end": 46.74
+},
+{
+"text": "katana",
+"start": 46.74,
+"end": 47.06
+},
+{
+"text": "that's",
+"start": 47.06,
+"end": 47.34
+},
+{
+"text": "not",
+"start": 47.34,
+"end": 47.46
+},
+{
+"text": "used",
+"start": 47.46,
+"end": 47.7
+},
+{
+"text": "to",
+"start": 47.7,
+"end": 47.9
+},
+{
+"text": "cut,",
+"start": 47.9,
+"end": 48.1,
+"eos": true
+},
+{
+"text": "if",
+"start": 48.22,
+"end": 48.36
+},
+{
+"text": "you",
+"start": 48.36,
+"end": 48.48
+},
+{
+"text": "use",
+"start": 48.48,
+"end": 48.76
+},
+{
+"text": "your",
+"start": 48.76,
+"end": 48.98
+},
+{
+"text": "soul",
+"start": 48.98,
+"end": 49.98
+},
+{
+"text": "and",
+"start": 49.98,
+"end": 50.56
+},
+{
+"text": "your",
+"start": 50.56,
+"end": 50.68
+},
+{
+"text": "feelings,",
+"start": 50.68,
+"end": 51.04
+},
+{
+"text": "you",
+"start": 51.22,
+"end": 51.32
+},
+{
+"text": "will",
+"start": 51.32,
+"end": 51.44
+},
+{
+"text": "be",
+"start": 51.44,
+"end": 51.56
+},
+{
+"text": "able",
+"start": 51.56,
+"end": 51.68
+},
+{
+"text": "to",
+"start": 51.68,
+"end": 51.78
+},
+{
+"text": "cut",
+"start": 51.78,
+"end": 52.0
+},
+{
+"text": "this",
+"start": 52.0,
+"end": 52.22
+},
+{
+"text": "sword.",
+"start": 52.22,
+"end": 52.4,
+"eos": true
+},
+{
+"text": "You",
+"start": 52.78,
+"end": 52.78
+},
+{
+"text": "will",
+"start": 52.78,
+"end": 52.78
+},
+{
+"text": "be",
+"start": 52.78,
+"end": 56.02
+},
+{
+"text": "able",
+"start": 56.02,
+"end": 56.02
+},
+{
+"text": "to",
+"start": 56.02,
+"end": 56.02
+},
+{
+"text": "cut",
+"start": 56.02,
+"end": 56.02
+},
+{
+"text": "this",
+"start": 56.02,
+"end": 56.02
+},
+{
+"text": "sword.",
+"start": 56.02,
+"end": 56.02,
+"eos": true
+},
+{
+"text": "You",
+"start": 56.72,
+"end": 57.0
+},
+{
+"text": "cannot",
+"start": 57.0,
+"end": 57.2
+},
+{
+"text": "give",
+"start": 57.2,
+"end": 57.46
+},
+{
+"text": "up.",
+"start": 57.46,
+"end": 57.7,
+"eos": true
+},
+{
+"text": "You",
+"start": 57.94,
+"end": 58.2
+},
+{
+"text": "cannot",
+"start": 58.2,
+"end": 58.38
+},
+{
+"text": "give",
+"start": 58.38,
+"end": 58.52
+},
+{
+"text": "up.",
+"start": 58.52,
+"end": 58.68,
+"eos": true
+},
+{
+"text": "You",
+"start": 58.76,
+"end": 58.9
+},
+{
+"text": "cannot",
+"start": 58.9,
+"end": 59.02
+},
+{
+"text": "give",
+"start": 59.02,
+"end": 59.02
+},
+{
+"text": "up",
+"start": 59.02,
+"end": 59.04
+},
+{
+"text": "from",
+"start": 59.04,
+"end": 59.04
+},
+{
+"text": "the",
+"start": 59.04,
+"end": 59.04
+},
+{
+"text": "beginning.",
+"start": 59.04,
+"end": 59.14,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 59.36,
+"end": 59.62,
+"eos": true
+},
+{
+"text": "You",
+"start": 59.9,
+"end": 60.12
+},
+{
+"text": "have",
+"start": 60.12,
+"end": 60.22
+},
+{
+"text": "to",
+"start": 60.22,
+"end": 60.34
+},
+{
+"text": "believe",
+"start": 60.34,
+"end": 60.54
+},
+{
+"text": "you",
+"start": 60.54,
+"end": 60.78
+},
+{
+"text": "can",
+"start": 60.78,
+"end": 60.88
+},
+{
+"text": "cut",
+"start": 60.88,
+"end": 61.08
+},
+{
+"text": "it.",
+"start": 61.08,
+"end": 61.14,
+"eos": true
+},
+{
+"text": "It's",
+"start": 61.14,
+"end": 61.32
+},
+{
+"text": "safe",
+"start": 61.32,
+"end": 61.72
+},
+{
+"text": "too.",
+"start": 61.72,
+"end": 61.88,
+"eos": true
+},
+{
+"text": "This",
+"start": 62.84,
+"end": 63.24
+},
+{
+"text": "is",
+"start": 63.24,
+"end": 63.36
+},
+{
+"text": "normal.",
+"start": 63.36,
+"end": 63.54,
+"eos": true
+},
+{
+"text": "It's",
+"start": 63.58,
+"end": 63.58
+},
+{
+"text": "usually",
+"start": 63.58,
+"end": 63.58
+},
+{
+"text": "a",
+"start": 63.58,
+"end": 63.82
+},
+{
+"text": "safety",
+"start": 63.82,
+"end": 64.1
+},
+{
+"text": "sword,",
+"start": 64.1,
+"end": 64.42
+},
+{
+"text": "but",
+"start": 64.5,
+"end": 64.6
+},
+{
+"text": "you're",
+"start": 64.6,
+"end": 64.8
+},
+{
+"text": "going",
+"start": 64.8,
+"end": 64.9
+},
+{
+"text": "to",
+"start": 64.9,
+"end": 64.96
+},
+{
+"text": "be",
+"start": 64.96,
+"end": 65.04
+},
+{
+"text": "able",
+"start": 65.04,
+"end": 65.14
+},
+{
+"text": "to",
+"start": 65.14,
+"end": 65.26
+},
+{
+"text": "cut",
+"start": 65.26,
+"end": 65.4
+},
+{
+"text": "it",
+"start": 65.4,
+"end": 65.5
+},
+{
+"text": "today.",
+"start": 65.5,
+"end": 65.74,
+"eos": true
+},
+{
+"text": "I",
+"start": 65.96,
+"end": 65.96
+},
+{
+"text": "got",
+"start": 65.96,
+"end": 66.14
+},
+{
+"text": "you,",
+"start": 66.14,
+"end": 66.32
+},
+{
+"text": "Sensei.",
+"start": 66.36,
+"end": 66.68
+},
+{
+"text": "Don't",
+"start": 66.78,
+"end": 66.94
+},
+{
+"text": "worry.",
+"start": 66.94,
+"end": 67.2,
+"eos": true
+},
+{
+"text": "Alright.",
+"start": 68.98,
+"end": 69.42,
+"eos": true
+},
+{
+"text": "We're",
+"start": 69.78,
+"end": 70.22
+},
+{
+"text": "going",
+"start": 70.22,
+"end": 70.38
+},
+{
+"text": "to",
+"start": 70.38,
+"end": 71.54
+},
+{
+"text": "face",
+"start": 71.54,
+"end": 71.74
+},
+{
+"text": "the",
+"start": 71.74,
+"end": 71.94
+},
+{
+"text": "mountain",
+"start": 71.94,
+"end": 72.16
+},
+{
+"text": "when",
+"start": 72.16,
+"end": 72.46
+},
+{
+"text": "we",
+"start": 72.46,
+"end": 72.56
+},
+{
+"text": "cut",
+"start": 72.56,
+"end": 72.76
+},
+{
+"text": "this.",
+"start": 72.76,
+"end": 73.02,
+"eos": true
+},
+{
+"text": "He's",
+"start": 73.76,
+"end": 74.0
+},
+{
+"text": "going",
+"start": 74.0,
+"end": 74.1
+},
+{
+"text": "to",
+"start": 74.1,
+"end": 74.16
+},
+{
+"text": "face",
+"start": 74.16,
+"end": 74.34
+},
+{
+"text": "this",
+"start": 74.34,
+"end": 74.56
+},
+{
+"text": "way.",
+"start": 74.56,
+"end": 74.78,
+"eos": true
+},
+{
+"text": "Right",
+"start": 81.1,
+"end": 81.22
+},
+{
+"text": "here,",
+"start": 81.22,
+"end": 81.36
+},
+{
+"text": "right?",
+"start": 81.48,
+"end": 81.66,
+"eos": true
+},
+{
+"text": "Sensei,",
+"start": 86.32,
+"end": 86.76
+},
+{
+"text": "shouldn't",
+"start": 87.12,
+"end": 87.46
+},
+{
+"text": "we",
+"start": 87.46,
+"end": 87.64
+},
+{
+"text": "be",
+"start": 87.64,
+"end": 87.88
+},
+{
+"text": "cutting",
+"start": 87.88,
+"end": 88.04
+},
+{
+"text": "a",
+"start": 88.04,
+"end": 88.18
+},
+{
+"text": "rock?",
+"start": 88.18,
+"end": 88.46,
+"eos": true
+},
+{
+"text": "Ishi,",
+"start": 89.94,
+"end": 90.26
+},
+{
+"text": "ishi",
+"start": 90.3,
+"end": 90.58
+},
+{
+"text": "o",
+"start": 90.58,
+"end": 90.66
+},
+{
+"text": "kirubeki",
+"start": 90.66,
+"end": 91.18
+},
+{
+"text": "janai",
+"start": 91.18,
+"end": 91.52
+},
+{
+"text": "ka?",
+"start": 91.52,
+"end": 91.74,
+"eos": true
+},
+{
+"text": "Ishi!",
+"start": 92.26,
+"end": 92.62
+},
+{
+"text": "A",
+"start": 93.14,
+"end": 93.32
+},
+{
+"text": "rock?",
+"start": 93.32,
+"end": 93.58,
+"eos": true
+},
+{
+"text": "This",
+"start": 96.24,
+"end": 96.64
+},
+{
+"text": "is",
+"start": 96.64,
+"end": 96.8
+},
+{
+"text": "a",
+"start": 96.8,
+"end": 96.94
+},
+{
+"text": "rock.",
+"start": 96.94,
+"end": 97.22,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 97.86,
+"end": 98.16,
+"eos": true
+},
+{
+"text": "Alright.",
+"start": 98.16,
+"end": 98.88,
+"eos": true
+},
+{
+"text": "Do",
+"start": 99.64,
+"end": 99.64
+},
+{
+"text": "you",
+"start": 99.64,
+"end": 99.8
+},
+{
+"text": "want",
+"start": 99.8,
+"end": 99.94
+},
+{
+"text": "to",
+"start": 99.94,
+"end": 100.02
+},
+{
+"text": "hold",
+"start": 100.02,
+"end": 100.2
+},
+{
+"text": "this",
+"start": 100.2,
+"end": 100.42
+},
+{
+"text": "that",
+"start": 100.42,
+"end": 100.56
+},
+{
+"text": "he's",
+"start": 100.56,
+"end": 100.72
+},
+{
+"text": "going",
+"start": 100.72,
+"end": 100.82
+},
+{
+"text": "to",
+"start": 100.82,
+"end": 100.88
+},
+{
+"text": "cut?",
+"start": 100.88,
+"end": 101.08,
+"eos": true
+},
+{
+"text": "Yeah.",
+"start": 101.4,
+"end": 101.7,
+"eos": true
+},
+{
+"text": "Hold",
+"start": 102.42,
+"end": 102.66
+},
+{
+"text": "it",
+"start": 102.66,
+"end": 103.9
+},
+{
+"text": "with",
+"start": 103.9,
+"end": 104.06
+},
+{
+"text": "both",
+"start": 104.06,
+"end": 104.24
+},
+{
+"text": "hands.",
+"start": 104.24,
+"end": 104.52,
+"eos": true
+},
+{
+"text": "It's",
+"start": 105.84,
+"end": 106.42
+},
+{
+"text": "what",
+"start": 106.42,
+"end": 106.5
+},
+{
+"text": "they",
+"start": 106.5,
+"end": 106.58
+},
+{
+"text": "want.",
+"start": 106.58,
+"end": 106.72,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 107.6,
+"end": 108.06,
+"eos": true
+},
+{
+"text": "Ready?",
+"start": 110.62,
+"end": 110.98,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 114.49,
+"end": 114.77
+},
+{
+"text": "in",
+"start": 114.77,
+"end": 114.87
+},
+{
+"text": "Japan.",
+"start": 114.87,
+"end": 115.07
+},
+{
+"text": "Let's",
+"start": 115.55,
+"end": 115.71
+},
+{
+"text": "see",
+"start": 115.71,
+"end": 115.83
+},
+{
+"text": "if",
+"start": 115.83,
+"end": 115.89
+},
+{
+"text": "I",
+"start": 115.89,
+"end": 115.99
+},
+{
+"text": "can",
+"start": 115.99,
+"end": 116.09
+},
+{
+"text": "become",
+"start": 116.09,
+"end": 116.33
+},
+{
+"text": "a",
+"start": 116.33,
+"end": 116.53
+},
+{
+"text": "samurai.",
+"start": 116.53,
+"end": 116.85,
+"eos": true
+},
+{
+"text": "Hold",
+"start": 120.41,
+"end": 120.73
+},
+{
+"text": "it.",
+"start": 120.73,
+"end": 120.89,
+"eos": true
+},
+{
+"text": "What",
+"start": 121.43,
+"end": 122.01
+},
+{
+"text": "the",
+"start": 122.01,
+"end": 123.11
+},
+{
+"text": "hell?",
+"start": 140.36,
+"end": 140.74,
+"eos": true
+},
+{
+"text": "Sensei!",
+"start": 142.18,
+"end": 142.76,
+"eos": true
+},
+{
+"text": "That",
+"start": 145.37,
+"end": 145.66
+},
+{
+"text": "was",
+"start": 145.66,
+"end": 145.82
+},
+{
+"text": "amazing.",
+"start": 145.82,
+"end": 146.18,
+"eos": true
+},
+{
+"text": "Sukoi!",
+"start": 148.96,
+"end": 149.54,
+"eos": true
+},
+{
+"text": "I",
+"start": 149.54,
+"end": 150.46
+},
+{
+"text": "can",
+"start": 150.46,
+"end": 151.52
+},
+{
+"text": "do",
+"start": 151.52,
+"end": 151.7
+},
+{
+"text": "it.",
+"start": 151.7,
+"end": 152.46,
+"eos": true
+},
+{
+"text": "Bye,",
+"start": 152.46,
+"end": 153.14
+}
+]

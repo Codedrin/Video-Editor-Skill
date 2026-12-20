@@ -1,0 +1,545 @@
+[
+{
+"text": "Have",
+"start": 1.95,
+"end": 2.03
+},
+{
+"text": "a",
+"start": 2.03,
+"end": 2.11
+},
+{
+"text": "seat.",
+"start": 2.11,
+"end": 2.19,
+"eos": true
+},
+{
+"text": "Go",
+"start": 3.39,
+"end": 3.83
+},
+{
+"text": "around",
+"start": 3.83,
+"end": 4.05
+},
+{
+"text": "in",
+"start": 4.05,
+"end": 4.19
+},
+{
+"text": "a",
+"start": 4.19,
+"end": 4.29
+},
+{
+"text": "circle.",
+"start": 4.29,
+"end": 4.65,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 15.45,
+"end": 15.89
+},
+{
+"text": "go.",
+"start": 15.89,
+"end": 15.99,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 16.17,
+"end": 16.21
+},
+{
+"text": "go.",
+"start": 16.21,
+"end": 16.35,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 16.69,
+"end": 16.97
+},
+{
+"text": "go.",
+"start": 16.97,
+"end": 17.15,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 17.31,
+"end": 17.45
+},
+{
+"text": "go.",
+"start": 17.45,
+"end": 17.45,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 17.45,
+"end": 17.49
+},
+{
+"text": "go.",
+"start": 17.49,
+"end": 17.51,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 17.51,
+"end": 17.51
+},
+{
+"text": "go.",
+"start": 17.51,
+"end": 17.53,
+"eos": true
+},
+{
+"text": "Hajime,",
+"start": 17.53,
+"end": 17.53
+},
+{
+"text": "Hajime.",
+"start": 17.75,
+"end": 18.13,
+"eos": true
+},
+{
+"text": "Woo.",
+"start": 19.47,
+"end": 19.91,
+"eos": true
+},
+{
+"text": "S",
+"start": 21.29,
+"end": 21.73
+},
+{
+"text": "'gooy.",
+"start": 21.73,
+"end": 22.17,
+"eos": true
+},
+{
+"text": "Ya",
+"start": 22.27,
+"end": 22.41
+},
+{
+"text": "-bye,",
+"start": 22.41,
+"end": 22.65
+},
+{
+"text": "in",
+"start": 23.13,
+"end": 23.27
+},
+{
+"text": "Japan.",
+"start": 23.27,
+"end": 23.65,
+"eos": true
+},
+{
+"text": "O",
+"start": 24.39,
+"end": 24.49
+},
+{
+"text": "'bokku",
+"start": 24.49,
+"end": 24.91
+},
+{
+"text": "no",
+"start": 24.91,
+"end": 25.01
+},
+{
+"text": "yume",
+"start": 25.01,
+"end": 25.29
+},
+{
+"text": "no",
+"start": 25.29,
+"end": 25.47
+},
+{
+"text": "kuni.",
+"start": 25.47,
+"end": 25.97,
+"eos": true
+},
+{
+"text": "Ha",
+"start": 28.89,
+"end": 29.33
+},
+{
+"text": "ha",
+"start": 29.33,
+"end": 29.77
+},
+{
+"text": "ha",
+"start": 29.77,
+"end": 30.07
+},
+{
+"text": "ha",
+"start": 30.07,
+"end": 30.31
+},
+{
+"text": "ha",
+"start": 30.31,
+"end": 30.49
+},
+{
+"text": "ha",
+"start": 30.49,
+"end": 30.63
+},
+{
+"text": "ha.",
+"start": 30.63,
+"end": 30.63,
+"eos": true
+},
+{
+"text": "Can",
+"start": 32.57,
+"end": 33.01
+},
+{
+"text": "this",
+"start": 33.01,
+"end": 33.17
+},
+{
+"text": "horse",
+"start": 33.17,
+"end": 33.37
+},
+{
+"text": "run?",
+"start": 33.37,
+"end": 33.73,
+"eos": true
+},
+{
+"text": "Come",
+"start": 34.55,
+"end": 34.99
+},
+{
+"text": "on,",
+"start": 34.99,
+"end": 35.15
+},
+{
+"text": "baby.",
+"start": 35.25,
+"end": 35.39,
+"eos": true
+},
+{
+"text": "Yo,",
+"start": 38.04,
+"end": 38.58
+},
+{
+"text": "Jamal.",
+"start": 38.64,
+"end": 39.02,
+"eos": true
+},
+{
+"text": "Hey,",
+"start": 42.06,
+"end": 42.44
+},
+{
+"text": "hey,",
+"start": 42.66,
+"end": 42.66
+},
+{
+"text": "hey.",
+"start": 42.66,
+"end": 43.1,
+"eos": true
+},
+{
+"text": "Look",
+"start": 43.96,
+"end": 44.32
+},
+{
+"text": "at",
+"start": 44.32,
+"end": 44.5
+},
+{
+"text": "me.",
+"start": 44.5,
+"end": 44.82,
+"eos": true
+},
+{
+"text": "ISO",
+"start": 45.8,
+"end": 46.32
+},
+{
+"text": "speed.",
+"start": 46.32,
+"end": 46.84,
+"eos": true
+},
+{
+"text": "Riding",
+"start": 47.14,
+"end": 47.32
+},
+{
+"text": "a",
+"start": 47.32,
+"end": 47.48
+},
+{
+"text": "horse",
+"start": 47.48,
+"end": 47.72
+},
+{
+"text": "in",
+"start": 47.72,
+"end": 48.38
+},
+{
+"text": "Japan.",
+"start": 48.38,
+"end": 48.78,
+"eos": true
+},
+{
+"text": "Amazing.",
+"start": 54.34,
+"end": 54.86,
+"eos": true
+},
+{
+"text": "This",
+"start": 57.0,
+"end": 57.54
+},
+{
+"text": "is",
+"start": 57.54,
+"end": 57.74
+},
+{
+"text": "amazing,",
+"start": 57.74,
+"end": 58.12
+},
+{
+"text": "guys.",
+"start": 58.26,
+"end": 58.5,
+"eos": true
+},
+{
+"text": "Wait,",
+"start": 66.47,
+"end": 67.01
+},
+{
+"text": "have",
+"start": 67.17,
+"end": 67.27
+},
+{
+"text": "y",
+"start": 67.27,
+"end": 67.37
+},
+{
+"text": "'all",
+"start": 67.37,
+"end": 67.37
+},
+{
+"text": "taken",
+"start": 67.37,
+"end": 67.51
+},
+{
+"text": "pictures",
+"start": 67.51,
+"end": 67.79
+},
+{
+"text": "yet?",
+"start": 67.79,
+"end": 68.05,
+"eos": true
+},
+{
+"text": "Yes.",
+"start": 68.33,
+"end": 68.47,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 69.07,
+"end": 69.25,
+"eos": true
+},
+{
+"text": "Wait,",
+"start": 69.89,
+"end": 70.05
+},
+{
+"text": "are",
+"start": 70.11,
+"end": 70.17
+},
+{
+"text": "we",
+"start": 70.17,
+"end": 70.27
+},
+{
+"text": "taking",
+"start": 70.27,
+"end": 70.49
+},
+{
+"text": "the",
+"start": 70.49,
+"end": 70.63
+},
+{
+"text": "horses",
+"start": 70.63,
+"end": 70.75
+},
+{
+"text": "to",
+"start": 70.75,
+"end": 70.97
+},
+{
+"text": "the",
+"start": 70.97,
+"end": 71.05
+},
+{
+"text": "next",
+"start": 71.05,
+"end": 71.17
+},
+{
+"text": "location?",
+"start": 71.17,
+"end": 71.49,
+"eos": true
+},
+{
+"text": "Huh?",
+"start": 73.79,
+"end": 73.91,
+"eos": true
+},
+{
+"text": "All",
+"start": 76.54,
+"end": 76.8
+},
+{
+"text": "right,",
+"start": 76.8,
+"end": 77.02
+},
+{
+"text": "well.",
+"start": 77.06,
+"end": 77.16,
+"eos": true
+},
+{
+"text": "Yeah,",
+"start": 77.92,
+"end": 78.46
+},
+{
+"text": "let's",
+"start": 78.6,
+"end": 78.7
+},
+{
+"text": "do",
+"start": 78.7,
+"end": 78.7
+},
+{
+"text": "it.",
+"start": 78.7,
+"end": 78.86,
+"eos": true
+},
+{
+"text": "All",
+"start": 82.35,
+"end": 82.45
+},
+{
+"text": "right.",
+"start": 82.45,
+"end": 82.95,
+"eos": true
+},
+{
+"text": "Hey.",
+"start": 83.81,
+"end": 84.13,
+"eos": true
+},
+{
+"text": "Nihon.",
+"start": 86.82,
+"end": 87.36,
+"eos": true
+},
+{
+"text": "I",
+"start": 87.36,
+"end": 87.8
+},
+{
+"text": "love",
+"start": 87.8,
+"end": 90.54
+}
+]

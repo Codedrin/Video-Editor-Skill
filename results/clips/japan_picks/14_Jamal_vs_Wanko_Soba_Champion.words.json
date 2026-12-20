@@ -1,0 +1,1433 @@
+[
+{
+"text": "Jamal,",
+"start": 4.05,
+"end": 4.41
+},
+{
+"text": "don't",
+"start": 4.51,
+"end": 4.61
+},
+{
+"text": "lose",
+"start": 4.61,
+"end": 4.81
+},
+{
+"text": "this.",
+"start": 4.81,
+"end": 4.99,
+"eos": true
+},
+{
+"text": "Jamal,",
+"start": 5.61,
+"end": 5.97
+},
+{
+"text": "Jamal,",
+"start": 6.05,
+"end": 6.23
+},
+{
+"text": "don't",
+"start": 6.29,
+"end": 6.37
+},
+{
+"text": "lose",
+"start": 6.37,
+"end": 6.55
+},
+{
+"text": "this.",
+"start": 6.55,
+"end": 6.71,
+"eos": true
+},
+{
+"text": "Come",
+"start": 7.67,
+"end": 8.03
+},
+{
+"text": "on,",
+"start": 8.03,
+"end": 8.39
+},
+{
+"text": "Jamal,",
+"start": 8.47,
+"end": 8.65
+},
+{
+"text": "don't",
+"start": 8.69,
+"end": 8.75
+},
+{
+"text": "lose.",
+"start": 8.75,
+"end": 8.97,
+"eos": true
+},
+{
+"text": "Come",
+"start": 10.13,
+"end": 10.41
+},
+{
+"text": "on.",
+"start": 10.41,
+"end": 10.57,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 11.95,
+"end": 12.35
+},
+{
+"text": "go",
+"start": 12.35,
+"end": 12.49
+},
+{
+"text": "Jamal.",
+"start": 12.49,
+"end": 12.81,
+"eos": true
+},
+{
+"text": "Sissy,",
+"start": 14.05,
+"end": 14.45
+},
+{
+"text": "come",
+"start": 14.75,
+"end": 14.79
+},
+{
+"text": "on,",
+"start": 14.79,
+"end": 14.91
+},
+{
+"text": "you",
+"start": 14.95,
+"end": 15.05
+},
+{
+"text": "got",
+"start": 15.05,
+"end": 15.19
+},
+{
+"text": "to",
+"start": 15.19,
+"end": 15.29
+},
+{
+"text": "cheer",
+"start": 15.29,
+"end": 15.47
+},
+{
+"text": "him",
+"start": 15.47,
+"end": 15.67
+},
+{
+"text": "on.",
+"start": 15.67,
+"end": 15.77,
+"eos": true
+},
+{
+"text": "Come",
+"start": 18.43,
+"end": 18.83
+},
+{
+"text": "on.",
+"start": 18.83,
+"end": 19.05,
+"eos": true
+},
+{
+"text": "Come",
+"start": 19.89,
+"end": 20.29
+},
+{
+"text": "on.",
+"start": 20.29,
+"end": 20.53,
+"eos": true
+},
+{
+"text": "Come",
+"start": 23.4,
+"end": 23.8
+},
+{
+"text": "on",
+"start": 23.8,
+"end": 23.96
+},
+{
+"text": "Jamal.",
+"start": 23.96,
+"end": 24.28,
+"eos": true
+},
+{
+"text": "Come",
+"start": 26.76,
+"end": 27.16
+},
+{
+"text": "on",
+"start": 27.16,
+"end": 27.32
+},
+{
+"text": "Jamal.",
+"start": 27.32,
+"end": 27.66,
+"eos": true
+},
+{
+"text": "Come",
+"start": 30.24,
+"end": 30.64
+},
+{
+"text": "on,",
+"start": 30.64,
+"end": 30.76
+},
+{
+"text": "come",
+"start": 30.8,
+"end": 30.88
+},
+{
+"text": "on,",
+"start": 30.88,
+"end": 31.22
+},
+{
+"text": "come",
+"start": 31.24,
+"end": 31.32
+},
+{
+"text": "on,",
+"start": 31.32,
+"end": 31.46
+},
+{
+"text": "come",
+"start": 31.46,
+"end": 31.54
+},
+{
+"text": "on,",
+"start": 31.54,
+"end": 31.68
+},
+{
+"text": "come",
+"start": 31.7,
+"end": 31.74
+},
+{
+"text": "on.",
+"start": 31.74,
+"end": 32.22,
+"eos": true
+},
+{
+"text": "Come",
+"start": 32.56,
+"end": 32.96
+},
+{
+"text": "on",
+"start": 32.96,
+"end": 33.12
+},
+{
+"text": "bro,",
+"start": 33.12,
+"end": 33.24
+},
+{
+"text": "you're",
+"start": 33.32,
+"end": 33.4
+},
+{
+"text": "losing.",
+"start": 33.4,
+"end": 33.78,
+"eos": true
+},
+{
+"text": "Come",
+"start": 38.46,
+"end": 38.86
+},
+{
+"text": "on",
+"start": 38.86,
+"end": 39.02
+},
+{
+"text": "Jamal,",
+"start": 39.02,
+"end": 39.28
+},
+{
+"text": "lock",
+"start": 39.36,
+"end": 39.56
+},
+{
+"text": "in.",
+"start": 39.56,
+"end": 40.04,
+"eos": true
+},
+{
+"text": "Jamal,",
+"start": 46.26,
+"end": 46.66
+},
+{
+"text": "he's",
+"start": 46.78,
+"end": 46.9
+},
+{
+"text": "killing",
+"start": 46.9,
+"end": 47.1
+},
+{
+"text": "bro,",
+"start": 47.1,
+"end": 47.36
+},
+{
+"text": "he's",
+"start": 47.38,
+"end": 47.56
+},
+{
+"text": "winning",
+"start": 47.56,
+"end": 47.94
+},
+{
+"text": "right",
+"start": 47.94,
+"end": 48.22
+},
+{
+"text": "now.",
+"start": 48.22,
+"end": 48.5,
+"eos": true
+},
+{
+"text": "Jamal,",
+"start": 54.23,
+"end": 54.63
+},
+{
+"text": "you",
+"start": 54.71,
+"end": 54.77
+},
+{
+"text": "can't.",
+"start": 54.77,
+"end": 55.15,
+"eos": true
+},
+{
+"text": "Don't",
+"start": 56.45,
+"end": 56.85
+},
+{
+"text": "fail",
+"start": 56.85,
+"end": 56.99
+},
+{
+"text": "this.",
+"start": 56.99,
+"end": 57.23,
+"eos": true
+},
+{
+"text": "Just",
+"start": 57.93,
+"end": 58.21
+},
+{
+"text": "eat",
+"start": 58.21,
+"end": 58.41
+},
+{
+"text": "the",
+"start": 58.41,
+"end": 58.53
+},
+{
+"text": "noodles,",
+"start": 58.53,
+"end": 58.73
+},
+{
+"text": "don't",
+"start": 58.87,
+"end": 59.03
+},
+{
+"text": "eat",
+"start": 59.03,
+"end": 59.17
+},
+{
+"text": "the",
+"start": 59.17,
+"end": 59.29
+},
+{
+"text": "broth.",
+"start": 59.29,
+"end": 59.49,
+"eos": true
+},
+{
+"text": "Come",
+"start": 60.27,
+"end": 60.37
+},
+{
+"text": "on.",
+"start": 60.37,
+"end": 60.55,
+"eos": true
+},
+{
+"text": "Don't",
+"start": 62.15,
+"end": 62.55
+},
+{
+"text": "slip",
+"start": 62.55,
+"end": 62.73
+},
+{
+"text": "the",
+"start": 62.73,
+"end": 62.97
+},
+{
+"text": "broth,",
+"start": 62.97,
+"end": 63.15
+},
+{
+"text": "that's",
+"start": 63.27,
+"end": 63.47
+},
+{
+"text": "what's",
+"start": 63.47,
+"end": 63.59
+},
+{
+"text": "making",
+"start": 63.59,
+"end": 63.75
+},
+{
+"text": "you",
+"start": 63.75,
+"end": 64.01
+},
+{
+"text": "cool.",
+"start": 64.01,
+"end": 64.15,
+"eos": true
+},
+{
+"text": "Don't,",
+"start": 65.81,
+"end": 66.21
+},
+{
+"text": "don't,",
+"start": 66.21,
+"end": 66.61
+},
+{
+"text": "don't,",
+"start": 66.61,
+"end": 67.15
+},
+{
+"text": "don't.",
+"start": 67.29,
+"end": 67.83,
+"eos": true
+},
+{
+"text": "He's",
+"start": 72.6,
+"end": 73.0
+},
+{
+"text": "chilling.",
+"start": 73.0,
+"end": 73.38,
+"eos": true
+},
+{
+"text": "Yo,",
+"start": 73.82,
+"end": 74.08
+},
+{
+"text": "he's",
+"start": 74.12,
+"end": 74.36
+},
+{
+"text": "chilling",
+"start": 74.36,
+"end": 74.64
+},
+{
+"text": "on",
+"start": 74.64,
+"end": 74.92
+},
+{
+"text": "you",
+"start": 74.92,
+"end": 75.12
+},
+{
+"text": "bro.",
+"start": 75.12,
+"end": 75.32,
+"eos": true
+},
+{
+"text": "How",
+"start": 101.04,
+"end": 101.54
+},
+{
+"text": "long",
+"start": 101.54,
+"end": 102.04
+},
+{
+"text": "is",
+"start": 102.04,
+"end": 102.2
+},
+{
+"text": "this",
+"start": 102.2,
+"end": 102.32
+},
+{
+"text": "competition?",
+"start": 102.32,
+"end": 102.78,
+"eos": true
+},
+{
+"text": "How",
+"start": 105.54,
+"end": 106.04
+},
+{
+"text": "long",
+"start": 106.04,
+"end": 106.54
+},
+{
+"text": "is",
+"start": 106.54,
+"end": 106.7
+},
+{
+"text": "this?",
+"start": 106.7,
+"end": 106.96,
+"eos": true
+},
+{
+"text": "Fifteen",
+"start": 107.08,
+"end": 107.42
+},
+{
+"text": "minutes.",
+"start": 107.42,
+"end": 107.78,
+"eos": true
+},
+{
+"text": "No,",
+"start": 108.34,
+"end": 108.56
+},
+{
+"text": "no,",
+"start": 108.72,
+"end": 108.84
+},
+{
+"text": "that's",
+"start": 108.88,
+"end": 109.2
+},
+{
+"text": "too",
+"start": 109.2,
+"end": 109.34
+},
+{
+"text": "long.",
+"start": 109.34,
+"end": 109.52,
+"eos": true
+},
+{
+"text": "We're",
+"start": 110.16,
+"end": 110.66
+},
+{
+"text": "going",
+"start": 110.66,
+"end": 110.74
+},
+{
+"text": "to",
+"start": 110.74,
+"end": 110.78
+},
+{
+"text": "do",
+"start": 110.78,
+"end": 110.88
+},
+{
+"text": "five",
+"start": 110.88,
+"end": 111.18
+},
+{
+"text": "minutes.",
+"start": 111.18,
+"end": 111.46,
+"eos": true
+},
+{
+"text": "Bro,",
+"start": 111.84,
+"end": 111.96
+},
+{
+"text": "three",
+"start": 112.02,
+"end": 112.2
+},
+{
+"text": "minutes.",
+"start": 112.2,
+"end": 112.52,
+"eos": true
+},
+{
+"text": "Three",
+"start": 112.88,
+"end": 113.06
+},
+{
+"text": "minutes.",
+"start": 113.06,
+"end": 113.94,
+"eos": true
+},
+{
+"text": "Bro,",
+"start": 115.64,
+"end": 116.14
+},
+{
+"text": "he's,",
+"start": 116.26,
+"end": 116.5
+},
+{
+"text": "Jamal,",
+"start": 116.6,
+"end": 116.98
+},
+{
+"text": "are",
+"start": 117.14,
+"end": 117.24
+},
+{
+"text": "you",
+"start": 117.24,
+"end": 117.38
+},
+{
+"text": "seriously",
+"start": 117.38,
+"end": 117.64
+},
+{
+"text": "losing",
+"start": 117.64,
+"end": 118.04
+},
+{
+"text": "this?",
+"start": 118.04,
+"end": 118.22,
+"eos": true
+},
+{
+"text": "How",
+"start": 118.52,
+"end": 119.02
+},
+{
+"text": "much",
+"start": 119.02,
+"end": 119.12
+},
+{
+"text": "minutes",
+"start": 119.12,
+"end": 119.28
+},
+{
+"text": "do",
+"start": 119.28,
+"end": 119.34
+},
+{
+"text": "you",
+"start": 119.34,
+"end": 119.42
+},
+{
+"text": "have?",
+"start": 119.42,
+"end": 119.52,
+"eos": true
+},
+{
+"text": "One",
+"start": 119.8,
+"end": 119.9
+},
+{
+"text": "more",
+"start": 119.9,
+"end": 119.98
+},
+{
+"text": "minute.",
+"start": 119.98,
+"end": 120.16,
+"eos": true
+},
+{
+"text": "Hundred",
+"start": 121.02,
+"end": 121.52
+},
+{
+"text": "bucks.",
+"start": 121.52,
+"end": 121.86,
+"eos": true
+},
+{
+"text": "Two",
+"start": 122.32,
+"end": 122.72
+},
+{
+"text": "minutes",
+"start": 122.72,
+"end": 123.0
+},
+{
+"text": "and",
+"start": 123.0,
+"end": 123.4
+},
+{
+"text": "thirty",
+"start": 123.4,
+"end": 124.18
+},
+{
+"text": "and...",
+"start": 124.18,
+"end": 124.62,
+"eos": true
+},
+{
+"text": "Come",
+"start": 128.24,
+"end": 128.64
+},
+{
+"text": "on,",
+"start": 128.64,
+"end": 128.78
+},
+{
+"text": "come",
+"start": 128.82,
+"end": 128.96
+},
+{
+"text": "on,",
+"start": 128.96,
+"end": 129.32
+},
+{
+"text": "come",
+"start": 129.32,
+"end": 129.48
+},
+{
+"text": "on,",
+"start": 129.48,
+"end": 129.64
+},
+{
+"text": "come",
+"start": 129.64,
+"end": 129.96
+},
+{
+"text": "on.",
+"start": 129.96,
+"end": 130.18,
+"eos": true
+},
+{
+"text": "Keep",
+"start": 131.56,
+"end": 131.96
+},
+{
+"text": "going.",
+"start": 131.96,
+"end": 132.24,
+"eos": true
+},
+{
+"text": "One",
+"start": 136.26,
+"end": 136.66
+},
+{
+"text": "minute",
+"start": 136.66,
+"end": 137.06
+},
+{
+"text": "left.",
+"start": 137.06,
+"end": 137.38,
+"eos": true
+},
+{
+"text": "One",
+"start": 138.0,
+"end": 138.18
+},
+{
+"text": "minute",
+"start": 138.18,
+"end": 138.36
+},
+{
+"text": "left,",
+"start": 138.36,
+"end": 138.58
+},
+{
+"text": "one",
+"start": 138.62,
+"end": 138.74
+},
+{
+"text": "minute",
+"start": 138.74,
+"end": 138.9
+},
+{
+"text": "left.",
+"start": 138.9,
+"end": 139.18,
+"eos": true
+},
+{
+"text": "Come",
+"start": 140.74,
+"end": 141.14
+},
+{
+"text": "on,",
+"start": 141.14,
+"end": 141.24
+},
+{
+"text": "one",
+"start": 141.26,
+"end": 141.38
+},
+{
+"text": "minute",
+"start": 141.38,
+"end": 141.52
+},
+{
+"text": "left.",
+"start": 141.52,
+"end": 141.82,
+"eos": true
+},
+{
+"text": "Don't",
+"start": 142.02,
+"end": 142.22
+},
+{
+"text": "eat",
+"start": 142.22,
+"end": 142.38
+},
+{
+"text": "the",
+"start": 142.38,
+"end": 142.52
+},
+{
+"text": "broth,",
+"start": 142.52,
+"end": 142.62
+},
+{
+"text": "don't",
+"start": 142.78,
+"end": 142.98
+},
+{
+"text": "eat",
+"start": 142.98,
+"end": 143.1
+},
+{
+"text": "the",
+"start": 143.1,
+"end": 143.24
+},
+{
+"text": "broth.",
+"start": 143.24,
+"end": 143.42,
+"eos": true
+},
+{
+"text": "Come",
+"start": 163.7,
+"end": 164.1
+},
+{
+"text": "on.",
+"start": 164.1,
+"end": 164.3,
+"eos": true
+},
+{
+"text": "Thirty",
+"start": 165.22,
+"end": 165.62
+},
+{
+"text": "seconds",
+"start": 165.62,
+"end": 165.98
+},
+{
+"text": "left.",
+"start": 165.98,
+"end": 166.34,
+"eos": true
+},
+{
+"text": "Thirty",
+"start": 166.6,
+"end": 166.76
+},
+{
+"text": "seconds",
+"start": 166.76,
+"end": 167.06
+},
+{
+"text": "left,",
+"start": 167.06,
+"end": 167.32
+},
+{
+"text": "come",
+"start": 167.4,
+"end": 167.5
+},
+{
+"text": "on.",
+"start": 167.5,
+"end": 167.66,
+"eos": true
+},
+{
+"text": "Come",
+"start": 171.22,
+"end": 171.58
+},
+{
+"text": "on.",
+"start": 171.58,
+"end": 171.74,
+"eos": true
+},
+{
+"text": "Come",
+"start": 179.82,
+"end": 180.7
+},
+{
+"text": "on.",
+"start": 180.7,
+"end": 181.56,
+"eos": true
+},
+{
+"text": "Oh",
+"start": 181.56,
+"end": 181.56
+},
+{
+"text": "my",
+"start": 181.56,
+"end": 182.58
+},
+{
+"text": "God,",
+"start": 182.58,
+"end": 182.84
+},
+{
+"text": "this",
+"start": 182.92,
+"end": 183.08
+},
+{
+"text": "is",
+"start": 183.08,
+"end": 183.24
+},
+{
+"text": "crazy.",
+"start": 183.24,
+"end": 183.52,
+"eos": true
+},
+{
+"text": "Ten.",
+"start": 185.08,
+"end": 185.52,
+"eos": true
+},
+{
+"text": "Nine.",
+"start": 186.32,
+"end": 186.78,
+"eos": true
+},
+{
+"text": "Eight.",
+"start": 187.6,
+"end": 187.76,
+"eos": true
+},
+{
+"text": "Seven.",
+"start": 188.44,
+"end": 188.94,
+"eos": true
+},
+{
+"text": "Six.",
+"start": 189.56,
+"end": 189.96,
+"eos": true
+},
+{
+"text": "Five.",
+"start": 190.56,
+"end": 191.12,
+"eos": true
+},
+{
+"text": "Four.",
+"start": 191.82,
+"end": 192.26,
+"eos": true
+},
+{
+"text": "Three.",
+"start": 192.8,
+"end": 193.3,
+"eos": true
+},
+{
+"text": "Two.",
+"start": 193.66,
+"end": 194.1,
+"eos": true
+},
+{
+"text": "One.",
+"start": 194.92,
+"end": 195.22,
+"eos": true
+},
+{
+"text": "Finish.",
+"start": 195.4,
+"end": 195.7,
+"eos": true
+},
+{
+"text": "Okay,",
+"start": 196.52,
+"end": 196.88
+},
+{
+"text": "who",
+"start": 197.0,
+"end": 197.18
+},
+{
+"text": "is",
+"start": 197.18,
+"end": 197.34
+},
+{
+"text": "the",
+"start": 197.34,
+"end": 197.5
+},
+{
+"text": "winner?",
+"start": 197.5,
+"end": 197.72,
+"eos": true
+},
+{
+"text": "Who",
+"start": 198.8,
+"end": 199.4
+},
+{
+"text": "is",
+"start": 199.4,
+"end": 199.58
+},
+{
+"text": "the",
+"start": 199.58,
+"end": 199.7
+},
+{
+"text": "winner?",
+"start": 199.7,
+"end": 199.94,
+"eos": true
+},
+{
+"text": "Did",
+"start": 199.94,
+"end": 200.76
+},
+{
+"text": "Jamal",
+"start": 200.76,
+"end": 201.18
+},
+{
+"text": "win",
+"start": 201.18,
+"end": 202.96
+},
+{
+"text": "the",
+"start": 202.96,
+"end": 204.0
+},
+{
+"text": "Japan",
+"start": 204.0,
+"end": 204.42
+},
+{
+"text": "Eating",
+"start": 204.42,
+"end": 204.68
+},
+{
+"text": "Contest?",
+"start": 204.68,
+"end": 205.24,
+"eos": true
+},
+{
+"text": "Oh",
+"start": 206.72,
+"end": 207.36
+},
+{
+"text": "my",
+"start": 207.36,
+"end": 207.52
+},
+{
+"text": "gosh.",
+"start": 207.52,
+"end": 207.78,
+"eos": true
+},
+{
+"text": "Okay,",
+"start": 208.38,
+"end": 208.72
+},
+{
+"text": "he",
+"start": 209.62,
+"end": 209.84
+},
+{
+"text": "has",
+"start": 209.84,
+"end": 210.26
+},
+{
+"text": "one,",
+"start": 210.26,
+"end": 211.46
+},
+{
+"text": "two.",
+"start": 211.7,
+"end": 211.84,
+"eos": true
+},
+{
+"text": "That's",
+"start": 212.26,
+"end": 212.58
+},
+{
+"text": "fifty?",
+"start": 212.58,
+"end": 212.86,
+"eos": true
+},
+{
+"text": "Fifty",
+"start": 213.04,
+"end": 213.32
+},
+{
+"text": "-one.",
+"start": 213.32,
+"end": 213.76,
+"eos": true
+},
+{
+"text": "Fifty",
+"start": 214.12,
+"end": 214.56
+},
+{
+"text": "-one.",
+"start": 214.56,
+"end": 214.88,
+"eos": true
+},
+{
+"text": "Fifty",
+"start": 215.1,
+"end": 215.18
+},
+{
+"text": "-one.",
+"start": 215.18,
+"end": 215.36,
+"eos": true
+},
+{
+"text": "And",
+"start": 215.56,
+"end": 215.76
+},
+{
+"text": "this",
+"start": 215.76,
+"end": 215.96
+},
+{
+"text": "he",
+"start": 215.96,
+"end": 216.16
+},
+{
+"text": "has...",
+"start": 216.16,
+"end": 216.66,
+"eos": true
+},
+{
+"text": "One,",
+"start": 216.66,
+"end": 216.86
+},
+{
+"text": "two,",
+"start": 216.98,
+"end": 217.02
+},
+{
+"text": "go",
+"start": 217.08,
+"end": 217.2
+},
+{
+"text": "high.",
+"start": 217.2,
+"end": 217.48,
+"eos": true
+},
+{
+"text": "Forty",
+"start": 217.76,
+"end": 218.0
+},
+{
+"text": "-five.",
+"start": 218.0,
+"end": 218.28,
+"eos": true
+},
+{
+"text": "Forty",
+"start": 218.76,
+"end": 219.3
+},
+{
+"text": "-five.",
+"start": 219.3,
+"end": 219.64,
+"eos": true
+},
+{
+"text": "You",
+"start": 220.74,
+"end": 221.06
+},
+{
+"text": "lost,",
+"start": 221.06,
+"end": 221.4
+},
+{
+"text": "Jamal.",
+"start": 221.56,
+"end": 221.86,
+"eos": true
+},
+{
+"text": "You",
+"start": 222.78,
+"end": 223.1
+},
+{
+"text": "couldn't",
+"start": 223.1,
+"end": 223.46
+},
+{
+"text": "beat",
+"start": 223.46,
+"end": 223.62
+},
+{
+"text": "the",
+"start": 223.62,
+"end": 223.82
+},
+{
+"text": "World",
+"start": 223.82,
+"end": 224.04
+},
+{
+"text": "Japanese",
+"start": 224.04,
+"end": 224.64
+},
+{
+"text": "Eating",
+"start": 224.64,
+"end": 224.98
+},
+{
+"text": "Contest",
+"start": 224.98,
+"end": 225.78
+}
+]

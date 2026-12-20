@@ -1,0 +1,334 @@
+[
+{
+"text": "It's",
+"start": 1.14,
+"end": 1.82
+},
+{
+"text": "a",
+"start": 1.82,
+"end": 1.82
+},
+{
+"text": "challenge.",
+"start": 1.82,
+"end": 2.36,
+"eos": true
+},
+{
+"text": "It's",
+"start": 3.16,
+"end": 3.52
+},
+{
+"text": "your",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "challenge.",
+"start": 3.6,
+"end": 3.98,
+"eos": true
+},
+{
+"text": "Okay.",
+"start": 4.32,
+"end": 4.46,
+"eos": true
+},
+{
+"text": "Come",
+"start": 6.3,
+"end": 6.98
+},
+{
+"text": "on,",
+"start": 19.56,
+"end": 20.12
+},
+{
+"text": "come",
+"start": 20.62,
+"end": 21.02
+},
+{
+"text": "on.",
+"start": 21.02,
+"end": 21.06,
+"eos": true
+},
+{
+"text": "Come",
+"start": 21.18,
+"end": 21.46
+},
+{
+"text": "on,",
+"start": 21.46,
+"end": 21.92
+},
+{
+"text": "come",
+"start": 22.04,
+"end": 22.26
+},
+{
+"text": "on.",
+"start": 22.26,
+"end": 22.7,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 22.98,
+"end": 23.0
+},
+{
+"text": "going",
+"start": 23.0,
+"end": 23.06
+},
+{
+"text": "to",
+"start": 23.06,
+"end": 23.26
+},
+{
+"text": "eat",
+"start": 23.26,
+"end": 23.42
+},
+{
+"text": "this",
+"start": 23.42,
+"end": 23.62
+},
+{
+"text": "right",
+"start": 28.93,
+"end": 29.15
+},
+{
+"text": "now.",
+"start": 29.15,
+"end": 29.55,
+"eos": true
+},
+{
+"text": "Feel",
+"start": 39.12,
+"end": 39.24
+},
+{
+"text": "your",
+"start": 39.24,
+"end": 39.44
+},
+{
+"text": "emotions.",
+"start": 39.44,
+"end": 39.78,
+"eos": true
+},
+{
+"text": "What",
+"start": 40.02,
+"end": 40.32
+},
+{
+"text": "an",
+"start": 62.82,
+"end": 63.04
+},
+{
+"text": "enemy",
+"start": 63.04,
+"end": 63.28
+},
+{
+"text": "I've",
+"start": 63.28,
+"end": 63.54
+},
+{
+"text": "watched",
+"start": 63.54,
+"end": 63.78
+},
+{
+"text": "growing",
+"start": 63.78,
+"end": 64.1
+},
+{
+"text": "up.",
+"start": 64.1,
+"end": 64.54,
+"eos": true
+},
+{
+"text": "Bokuwa",
+"start": 65.26,
+"end": 65.74
+},
+{
+"text": "won't",
+"start": 65.74,
+"end": 66.0
+},
+{
+"text": "be",
+"start": 66.0,
+"end": 66.14
+},
+{
+"text": "somita",
+"start": 66.14,
+"end": 66.52
+},
+{
+"text": "so",
+"start": 66.52,
+"end": 66.78
+},
+{
+"text": "datta.",
+"start": 66.78,
+"end": 67.22,
+"eos": true
+},
+{
+"text": "Nihon",
+"start": 67.92,
+"end": 68.4
+},
+{
+"text": "wo",
+"start": 68.4,
+"end": 68.62
+},
+{
+"text": "boku",
+"start": 68.62,
+"end": 69.14
+},
+{
+"text": "no",
+"start": 69.14,
+"end": 69.48
+},
+{
+"text": "yume",
+"start": 69.48,
+"end": 69.76
+},
+{
+"text": "no",
+"start": 69.76,
+"end": 70.0
+},
+{
+"text": "kuni.",
+"start": 70.0,
+"end": 70.42,
+"eos": true
+},
+{
+"text": "Bokuwa's",
+"start": 72.02,
+"end": 72.68
+},
+{
+"text": "vita",
+"start": 72.68,
+"end": 73.12
+},
+{
+"text": "desu.",
+"start": 73.12,
+"end": 73.45,
+"eos": true
+},
+{
+"text": "Sensei!",
+"start": 78.2,
+"end": 78.86,
+"eos": true
+},
+{
+"text": "Harigatou",
+"start": 80.2,
+"end": 80.86
+},
+{
+"text": "gozaimasu.",
+"start": 80.86,
+"end": 81.22,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 82.26,
+"end": 82.92
+},
+{
+"text": "go,",
+"start": 82.92,
+"end": 83.22
+},
+{
+"text": "bro!",
+"start": 83.48,
+"end": 83.64,
+"eos": true
+},
+{
+"text": "I'm",
+"start": 85.3,
+"end": 85.94
+},
+{
+"text": "a",
+"start": 85.94,
+"end": 86.08
+},
+{
+"text": "samurai!",
+"start": 86.08,
+"end": 86.4,
+"eos": true
+},
+{
+"text": "Let's",
+"start": 88.88,
+"end": 89.24
+},
+{
+"text": "go!",
+"start": 89.24,
+"end": 89.52,
+"eos": true
+},
+{
+"text": "Come",
+"start": 90.6,
+"end": 90.9
+},
+{
+"text": "on,",
+"start": 90.9,
+"end": 91.1
+},
+{
+"text": "bro.",
+"start": 91.18,
+"end": 91.3,
+"eos": true
+},
+{
+"text": "Brother,",
+"start": 91.64,
+"end": 91.64
+}
+]

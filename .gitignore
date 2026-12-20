@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 .venv/
 sounds/sfx/_chop/
+raw-videos/streams/
+results/clips/**/*.mp4

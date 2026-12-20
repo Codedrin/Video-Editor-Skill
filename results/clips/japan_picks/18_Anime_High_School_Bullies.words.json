@@ -1,0 +1,435 @@
+[
+{
+"text": "I'm",
+"start": 2.45,
+"end": 2.89
+},
+{
+"text": "at",
+"start": 2.89,
+"end": 2.99
+},
+{
+"text": "a",
+"start": 2.99,
+"end": 3.33
+},
+{
+"text": "anime",
+"start": 3.33,
+"end": 4.59
+},
+{
+"text": "high",
+"start": 4.59,
+"end": 4.81
+},
+{
+"text": "school.",
+"start": 4.81,
+"end": 5.03
+},
+{
+"text": "I",
+"start": 5.11,
+"end": 5.27
+},
+{
+"text": "mean,",
+"start": 5.27,
+"end": 5.37
+},
+{
+"text": "no,",
+"start": 5.45,
+"end": 5.53
+},
+{
+"text": "I'm",
+"start": 5.53,
+"end": 5.63
+},
+{
+"text": "at",
+"start": 5.63,
+"end": 5.73
+},
+{
+"text": "japan",
+"start": 5.73,
+"end": 5.95,
+"eos": true
+},
+{
+"text": "Hey",
+"start": 7.29,
+"end": 7.73
+},
+{
+"text": "silly",
+"start": 45.72,
+"end": 46.16
+},
+{
+"text": "baka.",
+"start": 46.16,
+"end": 46.78
+},
+{
+"text": "Oh",
+"start": 46.92,
+"end": 47.28
+},
+{
+"text": "my",
+"start": 47.28,
+"end": 47.46
+},
+{
+"text": "god.",
+"start": 47.46,
+"end": 47.74
+},
+{
+"text": "Don't",
+"start": 47.74,
+"end": 48.02
+},
+{
+"text": "you",
+"start": 48.02,
+"end": 48.16
+},
+{
+"text": "do",
+"start": 48.16,
+"end": 48.38
+},
+{
+"text": "that?",
+"start": 48.38,
+"end": 48.6,
+"eos": true
+},
+{
+"text": "Why",
+"start": 49.94,
+"end": 50.38
+},
+{
+"text": "you",
+"start": 50.38,
+"end": 50.54
+},
+{
+"text": "bullying",
+"start": 50.54,
+"end": 50.88
+},
+{
+"text": "him",
+"start": 50.88,
+"end": 51.08
+},
+{
+"text": "bro?",
+"start": 51.08,
+"end": 51.34,
+"eos": true
+},
+{
+"text": "Hey,",
+"start": 52.34,
+"end": 52.76
+},
+{
+"text": "get",
+"start": 52.82,
+"end": 52.96
+},
+{
+"text": "up.",
+"start": 52.96,
+"end": 53.2
+},
+{
+"text": "Don't",
+"start": 55.63,
+"end": 55.81
+},
+{
+"text": "let",
+"start": 55.81,
+"end": 55.99
+},
+{
+"text": "these",
+"start": 55.99,
+"end": 56.13
+},
+{
+"text": "people",
+"start": 56.13,
+"end": 56.43
+},
+{
+"text": "bully",
+"start": 56.43,
+"end": 56.73
+},
+{
+"text": "you",
+"start": 56.73,
+"end": 57.03,
+"eos": true
+},
+{
+"text": "You're",
+"start": 57.91,
+"end": 58.49
+},
+{
+"text": "the",
+"start": 58.49,
+"end": 58.61
+},
+{
+"text": "man",
+"start": 58.61,
+"end": 58.97,
+"eos": true
+},
+{
+"text": "Don't",
+"start": 60.09,
+"end": 60.67
+},
+{
+"text": "let",
+"start": 60.67,
+"end": 60.83
+},
+{
+"text": "them",
+"start": 60.83,
+"end": 60.99
+},
+{
+"text": "bully",
+"start": 60.99,
+"end": 61.27
+},
+{
+"text": "you",
+"start": 61.27,
+"end": 61.85,
+"eos": true
+},
+{
+"text": "Be",
+"start": 62.59,
+"end": 63.17
+},
+{
+"text": "strong",
+"start": 63.17,
+"end": 63.75,
+"eos": true
+},
+{
+"text": "Show",
+"start": 65.03,
+"end": 65.61
+},
+{
+"text": "them",
+"start": 65.61,
+"end": 65.75
+},
+{
+"text": "your",
+"start": 65.75,
+"end": 65.89
+},
+{
+"text": "power",
+"start": 65.89,
+"end": 66.31,
+"eos": true
+},
+{
+"text": "Okay",
+"start": 68.22,
+"end": 68.8,
+"eos": true
+},
+{
+"text": "No,",
+"start": 69.54,
+"end": 70.12
+},
+{
+"text": "no",
+"start": 70.48,
+"end": 70.84,
+"eos": true
+},
+{
+"text": "What",
+"start": 72.08,
+"end": 72.66
+},
+{
+"text": "do",
+"start": 72.66,
+"end": 72.74
+},
+{
+"text": "you",
+"start": 72.74,
+"end": 72.78
+},
+{
+"text": "mean",
+"start": 72.78,
+"end": 72.88
+},
+{
+"text": "no",
+"start": 72.88,
+"end": 73.14,
+"eos": true
+},
+{
+"text": "Yo,",
+"start": 74.42,
+"end": 75.0
+},
+{
+"text": "I",
+"start": 75.02,
+"end": 75.24,
+"eos": true
+},
+{
+"text": "Yo,",
+"start": 75.82,
+"end": 76.14
+},
+{
+"text": "why?",
+"start": 76.18,
+"end": 76.38,
+"eos": true
+},
+{
+"text": "No,",
+"start": 78.82,
+"end": 79.4
+},
+{
+"text": "no",
+"start": 79.4,
+"end": 79.98,
+"eos": true
+},
+{
+"text": "You're",
+"start": 80.84,
+"end": 81.42
+},
+{
+"text": "not",
+"start": 81.42,
+"end": 81.6,
+"eos": true
+},
+{
+"text": "You're",
+"start": 82.52,
+"end": 83.1
+},
+{
+"text": "a",
+"start": 83.1,
+"end": 83.18
+},
+{
+"text": "strong",
+"start": 83.18,
+"end": 83.46
+},
+{
+"text": "guy",
+"start": 83.46,
+"end": 83.7,
+"eos": true
+},
+{
+"text": "Come",
+"start": 85.34,
+"end": 85.52
+},
+{
+"text": "on,",
+"start": 85.52,
+"end": 85.68
+},
+{
+"text": "bro",
+"start": 85.76,
+"end": 85.88,
+"eos": true
+},
+{
+"text": "I",
+"start": 87.02,
+"end": 87.56
+},
+{
+"text": "better",
+"start": 87.56,
+"end": 87.74
+},
+{
+"text": "not",
+"start": 87.74,
+"end": 87.88
+},
+{
+"text": "see",
+"start": 87.88,
+"end": 88.1
+},
+{
+"text": "y",
+"start": 88.1,
+"end": 88.26
+},
+{
+"text": "'all",
+"start": 88.26,
+"end": 88.26
+},
+{
+"text": "people",
+"start": 88.26,
+"end": 88.52
+},
+{
+"text": "bullying",
+"start": 88.52,
+"end": 88.84
+},
+{
+"text": "no",
+"start": 88.84,
+"end": 89.06
+},
+{
+"text": "more",
+"start": 89.06,
+"end": 89.2,
+"eos": true
+}
+]
