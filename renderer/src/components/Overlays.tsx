@@ -209,7 +209,7 @@ export const TitleCardView: React.FC<{ c: TitleCard } & P> = ({ c, palette }) =>
 };
 
 // ------------------------------------------------------------ Watermark
-export const Watermark: React.FC<{ text: string }> = ({ text }) => {
+export const Watermark: React.FC<{ text: string; y?: number }> = ({ text, y }) => {
   const { width, height } = useVideoConfig();
   if (!text) return null;
   const px = 0.036 * width;
@@ -217,7 +217,7 @@ export const Watermark: React.FC<{ text: string }> = ({ text }) => {
     <div
       style={{
         position: "absolute",
-        top: 0.76 * height, // = 84% ng 3:4 frame ni Deagzz, ligtas sa YouTube UI
+        top: (y ?? 0.76) * height, // default = 84% ng 3:4 frame ni Deagzz, ligtas sa YouTube UI
         left: 0,
         right: 0,
         textAlign: "center",

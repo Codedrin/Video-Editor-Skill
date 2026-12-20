@@ -85,6 +85,7 @@ export type EditPlan = {
   fps: number;
   duration: number;
   watermark: string;
+  watermarkY?: number; // 0-1, default 0.76 (ilipat kapag may captions sa ilalim ng blur-fit na frame)
   colors: Record<string, string>;
   captions: Caption[];
   emojis: EmojiItem[];

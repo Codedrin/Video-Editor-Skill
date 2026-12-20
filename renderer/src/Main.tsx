@@ -161,7 +161,7 @@ export const Main: React.FC<{ plan: EditPlan }> = ({ plan }) => {
       <Captions captions={plan.captions} palette={p} />
       {plan.titleCards.map((c, i) => <TitleCardView key={`t${i}`} c={c} palette={p} />)}
       {/* 6. watermark */}
-      <Watermark text={plan.watermark} />
+      <Watermark text={plan.watermark} y={plan.watermarkY} />
       {plan.ending ? <EndingView e={plan.ending} palette={p} /> : null}
       {/* 7. flashes sa ibabaw ng lahat */}
       <FlashLayer flashes={plan.flashes} />
