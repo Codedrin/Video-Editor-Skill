@@ -51,7 +51,7 @@ Would you have paid for it too? 🥹 yes or no 👇
 | 34.5–35.3 | Magkatabi si Speed at ang bata habang kinukunan ng litrato |
 | 35.3–37.7 | PHOTO ending: camera flash + shutter, freeze na may puting polaroid frame, *SPEED FOR A REASON* 🫡 |
 
-**Music:** "Headlights" (ultra slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/11_emotional_headlights-ultra-slowed.mp3`, upload ng user). Pumapasok ang "Baby, I'm all about…" pagkatapos ng "I'LL PAY FOR IT", at **natatapos ang kanta sa "Running in your HEADLIGHTS"**, eksakto sa white flash ng photo ending. Shutter at ding na lang ang maririnig habang naka-freeze ang litrato. Mahina habang nagsasalita si Speed (duck 0.4).
+**Music:** "Headlights" (ultra slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/11_emotional_headlights-ultra-slowed.mp3`, upload ng user). Ang chorus na **"Baby, I'm all about HEADLIGHTS"** ay tumatama sa photo ending ("headlights" sakto sa white flash), tapos **tuloy-tuloy ang kanta hanggang dulo** (fade out lang sa huling segundo). Inulit nang isang beses ang unang linya para may music mula umpisa. Mahina habang nagsasalita si Speed (duck 0.4).
 
 **⚠️ Copyright:** kilalang kanta ito, kaya malamang ma-**Content ID claim**. Sa Shorts, kadalasan ang may-ari ng kanta ang kumikita sa ads at nananatiling live ang video, pero puwede ring ma-mute o ma-block sa ilang bansa. Tingnan ang **YouTube Studio → Content → Restrictions** pagka-upload. Kapag "Blocked", palitan ang kanta gamit ang Studio Editor ("Replace song") o i-request ang no-music na version.
 **SFX (tugma lang sa nangyayari):** reverse whoosh sa rewind, maliit na pop sa "it's a kid", ding sa "I will pay", boom sa climax, chime sa ngiti ni Speed, bell sa ending, at mahinang typing.

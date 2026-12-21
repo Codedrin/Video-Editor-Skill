@@ -146,15 +146,26 @@ p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v, **
                     **({"dur": round(d, 3)} if d else {})} for t, f, v, sk, d in sfx), key=lambda x: x["time"])
 
 # ---------- MUSIC: "Headlights" (ultra slowed), bigay ng user.
-# Nagtatapos ang kanta sa "Running in your HEADLIGHTS" (36.6 s ng kanta). Itinapat ang dulong iyon
-# sa white flash ng photo ending, kaya ang "Baby, I'm all about..." ay pumapasok pagkatapos ng "I'LL PAY FOR IT".
+# Chorus "Baby, I'm all about HEADLIGHTS": ang "headlights" (29.4 s ng kanta) tumatama sa white flash
+# ng photo ending, tapos TULOY-TULOY ang kanta hanggang dulo ng video (walang putol).
+# Para may music mula t=0, inulit nang isang beses ang unang linya ("I know I'm different at the end", 0–6.3 s).
+import subprocess
 lib = {s["file"]: s for s in P._library()}
 song = lib["background-music/11_emotional_headlights-ultra-slowed.mp3"]
-LINE_END = 36.6
-CUT_AT = END(14) - 0.02
-p["music"] = {"file": song["file"], "loop": False, "start": round(LINE_END - CUT_AT, 3), "end": round(CUT_AT + 0.08, 3),
+HEADLIGHTS = 29.4
+FIRST_LINE_END = 6.3
+XF = 0.08
+HIT = END(14) - 0.02
+pre = HIT - HEADLIGHTS + XF                      # gaano kahaba ang dagdag sa unahan
+mus = ROOT / "results/Speed_Helps_Kid_music.m4a"
+src = str(ROOT / song["file"])
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", src, "-filter_complex",
+                f"[0:a]atrim={FIRST_LINE_END - pre:.3f}:{FIRST_LINE_END},asetpts=PTS-STARTPTS[a];"
+                f"[1:a]asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d={XF}:c1=tri:c2=tri",
+                "-vn", "-c:a", "aac", "-b:a", "256k", str(mus)], check=True)
+p["music"] = {"file": "results/Speed_Helps_Kid_music.m4a", "loop": False, "start": 0.0,
               "volume": round(min(10 ** ((-17.0 - song["lufs"]) / 20), 1.0), 3), "duck": 0.4, "name": song["name"]}
-pieces = "headlights-ultra-slowed"
+pieces = f"pre={pre:.2f}"
 
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))
