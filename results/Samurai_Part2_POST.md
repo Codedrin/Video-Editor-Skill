@@ -1,6 +1,6 @@
 # Samurai_Part2: YouTube Shorts post kit (@dailyidols)
 
-**Video:** `results/Samurai_Part2.mp4` (36.9 s, 1080×1920 AI-upscaled HD, −13.9 LUFS)
+**Video:** `results/Samurai_Part2.mp4` (29.2 s, 1080×1920 AI-upscaled HD, −14.7 LUFS) · v2: mas maikli, close-ups, hook = ang hiwa
 **Thumbnail:** `results/Samurai_Part2_thumbnail.jpg`
 **Source:** Japan Morioka stream, clip #05 (1:11:00–1:12:32). **Part 2** ng Samurai arc (Part 1: "That ain't no safety sword 💀").
 
@@ -40,21 +40,21 @@ Should I post Part 3? 👀 yes or no 👇
 - **Martes, Dec 22, 8:00 AM PH** (7 PM EST). 24 oras pagkatapos ng Part 1.
 - Huwag galawin ang video sa loob ng 24–48 oras pagka-post.
 
-## Edit breakdown
-**Layout:** full 9:16, nakasunod ang crop sa tao, at AI-upscaled sa 1080p (`--hd`).
+## Edit breakdown (v2)
+**Layout:** full 9:16, AI-upscaled. Close-up crop kay Speed habang nagsasalita (1.45–1.6×), salitan ang kuha kay Sensei, at wide sa hiwa para kita ang labanos.
 
 | Oras | Nangyayari |
 |---|---|
-| 0.0–2.2 | HOOK: *PART 2*, Speed sumisigaw ng "I'M A SAMURAI!" ⚔️ |
-| 2.2–2.7 | Rewind: *1 MINUTE EARLIER* (cyan, glitch) |
-| 2.7–8.8 | *SPEED'S TURN NOW* 😳, "IT'S YOUR CHALLENGE", Sensei: "FEEL YOUR EMOTIONS", *DRAWS THE SWORD* 🗡️, *HOLD STILL SENSEI* 😬 |
-| 8.8–19.4 | "EVERY ANIME I'VE WATCHED GROWING UP", *IN JAPANESE* 🏯: "I GREW UP WITH ONE PIECE", "JAPAN IS MY DREAM COUNTRY" 🥹, "I AM SPEED" (tahimik na build ng music) |
-| 19.4–20.7 | *WAIT FOR IT* 👀 (red tint, riser + drone) |
-| 20.7 | HIWA: flash + crash, *SLICED*, **AURA drop** |
-| 22.0–25.4 | *INSTANT REPLAY* 0.35× slow-mo, *FIRST TRY* 🤯 |
-| 25.4–34.5 | *HE ACTUALLY DID IT* 😱, "SENSEI!" (red flash), "ARIGATOU GOZAIMASU" 🙇, "LET'S GO BRO!", "I'M A SAMURAI!" ⚔️ (zoom + gold tint) |
-| 34.5–36.9 | Skull ending: freeze + *SAMURAI SPEED* |
+| 0.0–1.8 | HOOK: ang hiwa sa slow-mo, lumilipad ang labanos, "HE SLICED IT FIRST TRY" 😱, *PART 2* |
+| 1.8–2.3 | Rewind: *1 MINUTE EARLIER* |
+| 2.3–6.3 | *SPEED'S TURN NOW* 😳, "IT'S YOUR CHALLENGE", Sensei: "FEEL YOUR EMOTIONS", *DRAWS THE SWORD* 🗡️ |
+| 6.3–14.3 | Close-ups: "EVERY ANIME I'VE WATCHED GROWING UP", *IN JAPANESE* 🏯 "I GREW UP WITH ONE PIECE" (cut kay Sensei), "JAPAN IS MY DREAM COUNTRY" 🥹, "I AM SPEED" |
+| 14.3–15.3 | *WAIT FOR IT* 👀 |
+| 15.3 | HIWA: *SLICED* + AURA drop |
+| 16.7–20.4 | *INSTANT REPLAY* 0.3×, *FIRST TRY* 🤯 |
+| 20.4–26.8 | *HE ACTUALLY DID IT* 😱, "SENSEI!", "I'M A SAMURAI!" ⚔️ |
+| 26.8–29.2 | Skull ending: *SAMURAI SPEED* |
 
-**Music:** `02_aura_phonk-hyper-slowed` (AURA!). Bago ito: hindi pa nagamit sa ibang video (Part 1 at Robot = fight phonk, Bridge = hype funk). 16 s lang ang kanta, kaya inayos ito sa `results/Samurai_Part2_music.m4a`: build at drop sa umpisa, tahimik na intro habang nagsasalita si Speed sa Japanese, tapos ang **drop sa mismong hiwa**.
+**Music:** `02_aura_phonk-hyper-slowed` (AURA!). Bago ito: hindi pa nagamit sa ibang video (Part 1 at Robot = fight phonk, Bridge = hype funk). 16 s lang ang kanta, kaya inayos ito sa `results/Samurai_Part2_music.m4a`: build at drop sa umpisa, tahimik na intro habang nagsasalita si Speed sa Japanese, tapos ang **drop sa mismong hiwa**. Mas malakas na ngayon (−16 LUFS target, duck 0.6).
 
 Paano gawin ulit: `python3 results/Samurai_Part2.build_source.py --hd` → `edit.py all raw-videos/Samurai_Part2_cut.mp4 --name Samurai_Part2 --fit crop --plan-only …` → `results/Samurai_Part2.author_plan.py` → `edit.py render --name Samurai_Part2`.

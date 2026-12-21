@@ -5,33 +5,33 @@ SRC = "results/clips/japan_picks/05_Speed_Becomes_A_Samurai.mp4"
 OUT = "raw-videos/Samurai_Part2_cut.mp4"
 CW = 202  # 9:16 na bintana sa 640x360
 # (start, end, x_start, x_end, speed, mode)  x = gitna ng crop (0-1). mode: n / rev / slow
+# (start, end, x_start, x_end, speed, mode, zoom, y_center)  zoom>1 = close-up (mas maliit na crop window)
 SEG = [
-    (85.2, 87.4, 0.53, 0.46, 1, "n"),       # 0 HOOK: I'M A SAMURAI!
-    (40.0, 87.4, 0.50, 0.50, 95, "rev"),    # 1 rewind
-    (0.9, 4.3, 0.42, 0.40, 1, "n"),         # 2 It's a challenge / it's your challenge
-    (38.9, 40.0, 0.30, 0.30, 1, "n"),       # 3 Sensei: feel your emotions
-    (46.0, 48.6, 0.62, 0.64, 1, "n"),       # 4 Speed binunot ang espada
-    (56.0, 57.6, 0.42, 0.42, 1, "n"),       # 5 Sensei inabot ang labanos
-    (62.8, 64.5, 0.60, 0.60, 1, "n"),       # 6 Every anime I've watched growing up
-    (65.3, 67.3, 0.60, 0.60, 1, "n"),       # 7 (JP) lumaki ako sa One Piece
-    (67.9, 70.5, 0.60, 0.61, 1, "n"),       # 8 (JP) Japan ang dream country ko
-    (71.9, 73.6, 0.61, 0.61, 1, "n"),       # 9 (JP) ako si Speed
-    (73.6, 76.3, 0.58, 0.66, 1, "n"),       # 10 ANG HIWA (~74.9)
-    (74.4, 75.6, 0.60, 0.60, 0.35, "slow"), # 11 instant replay
-    (76.3, 79.2, 0.66, 0.60, 1, "n"),       # 12 sigaw: SENSEI!
-    (80.1, 81.3, 0.50, 0.50, 1, "n"),       # 13 arigatou gozaimasu (bow)
-    (82.3, 83.7, 0.60, 0.60, 1, "n"),       # 14 let's go bro
-    (85.2, 88.7, 0.53, 0.47, 1, "n"),       # 15 I'M A SAMURAI!
+    (74.6, 75.5, 0.50, 0.53, 0.5, "slow", 1.0, 0.5),   # 0 HOOK: ang hiwa sa slow-mo
+    (40.0, 75.5, 0.50, 0.50, 70, "rev", 1.0, 0.5),     # 1 rewind
+    (3.2, 4.3, 0.42, 0.40, 1, "n", 1.25, 0.42),        # 2 It's your challenge (close kay Speed)
+    (38.9, 40.0, 0.25, 0.25, 1, "n", 1.15, 0.4),       # 3 Sensei: feel your emotions
+    (46.6, 48.4, 0.62, 0.64, 1, "n", 1.1, 0.45),       # 4 binunot ang espada
+    (62.8, 64.5, 0.63, 0.63, 1, "n", 1.6, 0.3),       # 5 close-up: every anime I've watched
+    (65.3, 67.3, 0.38, 0.40, 1, "n", 1.0, 0.5),        # 6 kay Sensei hawak ang labanos (JP: One Piece)
+    (67.9, 70.5, 0.63, 0.63, 1, "n", 1.45, 0.3),      # 7 close-up: Japan is my dream country
+    (71.9, 73.6, 0.60, 0.60, 1, "n", 1.5, 0.42),       # 8 extreme close-up: I am Speed
+    (73.9, 76.3, 0.50, 0.58, 1, "n", 1.0, 0.5),        # 9 ANG HIWA (kita ang labanos)
+    (74.5, 75.6, 0.50, 0.53, 0.3, "slow", 1.1, 0.45),   # 10 instant replay
+    (76.3, 79.2, 0.68, 0.60, 1, "n", 1.35, 0.36),      # 11 sigaw: SENSEI!
+    (85.2, 88.7, 0.53, 0.47, 1, "n", 1.05, 0.45),      # 12 I'M A SAMURAI!
 ]
 A = "aresample=48000,aformat=channel_layouts=stereo"
 fc, cat, t, offs = [], "", 0.0, []
-for i, (a, b, x0, x1, sp, m) in enumerate(SEG):
+for i, (a, b, x0, x1, sp, m, z, yc) in enumerate(SEG):
     d = (b - a) / sp
-    lo, hi = CW / 2 / 640, 1 - CW / 2 / 640
+    cw, ch = round(CW / z / 2) * 2, round(360 / z / 2) * 2
+    lo, hi = cw / 2 / 640, 1 - cw / 2 / 640
     x0, x1 = min(max(x0, lo), hi), min(max(x1, lo), hi)
-    cx = f"(({x0}+({x1}-{x0})*min(t/{d:.3f},1))*640-{CW}/2)"
-    post = "" if HD else ",scale=1080:1920:flags=lanczos,unsharp=5:5:1.0"
-    crop = f"crop={CW}:360:'{cx}':0{post},fps=30,format=yuv420p,setsar=1"
+    cx = f"(({x0}+({x1}-{x0})*min(t/{d:.3f},1))*640-{cw}/2)"
+    cy = min(max(yc * 360 - ch / 2, 0), 360 - ch)
+    post = (f",scale={CW}:360:flags=lanczos" if z != 1 else "") if HD else ",scale=1080:1920:flags=lanczos,unsharp=5:5:1.0"
+    crop = f"crop={cw}:{ch}:'{cx}':{cy:.0f}{post},fps=30,format=yuv420p,setsar=1"
     if m == "rev":
         fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,reverse,setpts=PTS/{sp},trim=0:{d:.3f},setpts=PTS-STARTPTS,{crop}[v{i}]")
     else:
