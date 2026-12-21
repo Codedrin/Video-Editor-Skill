@@ -11,6 +11,8 @@ EMOJI_DIR = RENDERER / "public" / "emoji"
 
 # emoji -> pangalan ng folder sa github.com/microsoft/fluentui-emoji/assets
 FLUENT = {
+    "⚔️": "Crossed swords", "🗡️": "Dagger", "😬": "Grimacing face",
+    "🏯": "Japanese castle", "🙇": "Person bowing",
     "😂": "Face with tears of joy", "🤣": "Rolling on the floor laughing", "❤️": "Red heart",
     "😭": "Loudly crying face", "🔥": "Fire", "💀": "Skull", "😱": "Face screaming in fear",
     "💰": "Money bag", "🤯": "Exploding head", "🤔": "Thinking face", "👀": "Eyes",
