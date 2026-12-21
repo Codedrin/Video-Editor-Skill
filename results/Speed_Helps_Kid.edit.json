@@ -1243,13 +1243,13 @@
     }
   ],
   "music": {
-    "file": "background-music/10_emotional_headlights-slowed.mp3",
+    "file": "background-music/11_emotional_headlights-ultra-slowed.mp3",
     "loop": false,
-    "start": 10.367,
-    "end": 35.283,
-    "volume": 0.733,
+    "start": 1.367,
+    "end": 35.313,
+    "volume": 0.292,
     "duck": 0.4,
-    "name": "Headlights (slowed) — Alok & Alan Walker feat. KIDDO"
+    "name": "Headlights (ultra slowed) — Alok & Alan Walker feat. KIDDO"
   },
   "sceneCuts": [
     32.9,
