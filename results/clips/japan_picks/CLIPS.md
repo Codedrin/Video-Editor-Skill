@@ -42,3 +42,6 @@ Unahin ang ⭐⭐⭐, at salitan ang samurai at Jamal: 04+05, 10, 06, 19, 14, 20
 - `NN_Pangalan.words.json`: transcript ng clip, para hindi na ulitin ang whisper kapag ie-edit (`--words`)
 - `stream.words.json`: transcript ng buong 6 na oras
 - `picks.txt`: listahan ng oras
+
+## 21. Speed_Pays_For_Kids_Bike_Crash (5:03:55–5:06:35) · wholesome
+Nakabangga sa kotse ang isang 12 taong gulang na naka-bike. Gusto ng driver ang info ng bata, pero sabi ni Speed: "It's a kid… I'll pay for it, it ain't that serious, just be careful." Na-edit na: `results/Speed_Helps_Kid.mp4`.

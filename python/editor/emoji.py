@@ -13,6 +13,7 @@ EMOJI_DIR = RENDERER / "public" / "emoji"
 FLUENT = {
     "⚔️": "Crossed swords", "🗡️": "Dagger", "😬": "Grimacing face",
     "🏯": "Japanese castle", "🙇": "Person bowing",
+    "🚲": "Bicycle", "😠": "Angry face", "🫶": "Heart hands", "🩷": "Pink heart",
     "😂": "Face with tears of joy", "🤣": "Rolling on the floor laughing", "❤️": "Red heart",
     "😭": "Loudly crying face", "🔥": "Fire", "💀": "Skull", "😱": "Face screaming in fear",
     "💰": "Money bag", "🤯": "Exploding head", "🤔": "Thinking face", "👀": "Eyes",
