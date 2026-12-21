@@ -4,7 +4,7 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "duration": 36.917,
+  "duration": 37.667,
   "watermark": "@DAILYIDOLS",
   "colors": {
     "normal": "#FFFFFF",
@@ -1063,6 +1063,18 @@
       "type": "white",
       "duration": 0.07,
       "zoom": false
+    },
+    {
+      "time": 34.503,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 35.233,
+      "type": "white",
+      "duration": 0.35,
+      "zoom": false
     }
   ],
   "arrows": [
@@ -1127,10 +1139,11 @@
     }
   ],
   "ending": {
-    "start": 34.523,
+    "start": 35.273,
     "text": "*SPEED FOR A REASON*",
     "emoji": "🫡",
     "color": "#3DFF6E",
+    "style": "photo",
     "freeze": true,
     "src": "emoji/1fae1.png"
   },
@@ -1213,15 +1226,20 @@
       "dur": 0.2
     },
     {
-      "time": 34.403,
+      "time": 34.453,
       "file": "sounds/sfx/whoosh_soft_01.wav",
-      "volume": 0.6,
-      "dur": 0.6
+      "volume": 0.5,
+      "dur": 0.4
     },
     {
-      "time": 34.553,
+      "time": 35.233,
+      "file": "sounds/sfx/flash_camera-shutter_01.wav",
+      "volume": 0.9
+    },
+    {
+      "time": 35.553,
       "file": "sounds/sfx/ding_bell_01.wav",
-      "volume": 0.6
+      "volume": 0.5
     }
   ],
   "music": {
@@ -1233,6 +1251,7 @@
     "name": "Headlights (slowed) — Alok & Alan Walker feat. KIDDO"
   },
   "sceneCuts": [
-    32.9
+    32.9,
+    34.5
   ]
 }

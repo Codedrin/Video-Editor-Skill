@@ -291,7 +291,24 @@ const SkullEnding: React.FC<{ e: { start: number; text: string; color: string } 
 
 export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string } } & P> = ({ e, palette }) => {
   if (e.style === "skull") return <SkullEnding e={e} palette={palette} />;
+  if (e.style === "photo") return (<><PhotoFrame start={e.start} /><EmojiEnding e={e} palette={palette} /></>);
   return <EmojiEnding e={e} palette={palette} />;
+};
+
+// puting polaroid na frame na pumapasok kasabay ng camera flash
+const PhotoFrame: React.FC<{ start: number }> = ({ start }) => {
+  const frame = useCurrentFrame();
+  const { fps, width } = useVideoConfig();
+  const t = frame / fps;
+  if (t < start) return null;
+  const k = interpolate(t, [start, start + 0.25], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const b = 0.045 * width;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", opacity: k }}>
+      <AbsoluteFill style={{ borderStyle: "solid", borderColor: "#fff", borderWidth: `${b}px ${b}px ${b * 3.2}px ${b}px`,
+        boxShadow: `inset 0 0 ${b}px rgba(0,0,0,0.45)` }} />
+    </AbsoluteFill>
+  );
 };
 
 const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string } } & P> = ({ e, palette }) => {

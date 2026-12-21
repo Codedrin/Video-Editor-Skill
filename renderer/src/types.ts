@@ -70,7 +70,7 @@ export type Ending = {
   emoji: string;
   src?: string | null;
   color: ColorName;
-  style?: "emoji" | "skull"; // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2)
+  style?: "emoji" | "skull" | "photo"; // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2); photo = malinaw na freeze na may puting polaroid frame
   freeze?: boolean; // i-freeze ang video sa simula ng ending
 };
 

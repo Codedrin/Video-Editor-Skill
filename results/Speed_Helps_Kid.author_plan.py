@@ -104,6 +104,7 @@ p["flashes"] = [
     {"time": 0.0, "type": "white", "duration": 0.15, "zoom": True},
     {"time": SEGS[1]["out"], "type": "glitch", "duration": 0.3, "zoom": False},
     {"time": PAY, "type": "white", "duration": 0.25, "zoom": True},
+    {"time": END(14) - 0.02, "type": "white", "duration": 0.35, "zoom": False},   # camera flash sa litrato
 ]
 for c in cuts:
     if all(abs(c - f["time"]) > 0.2 for f in p["flashes"]):
@@ -123,7 +124,7 @@ p["zooms"] = [
     {"start": SEGS[11]["out"], "end": END(11), "scale": 1.12, "x": 0.5, "y": 0.35},
     {"start": SEGS[13]["out"], "end": END(13), "scale": 1.1, "x": 0.5, "y": 0.35},
 ]
-p["ending"] = {"start": END(13) + 0.02, "text": "*SPEED FOR A REASON*", "emoji": "🫡", "color": "#3DFF6E", "freeze": True}
+p["ending"] = {"start": END(14) + 0.02, "text": "*SPEED FOR A REASON*", "emoji": "🫡", "color": "#3DFF6E", "style": "photo", "freeze": True}
 
 S = "sounds/sfx/"
 # SFX: tugma lang sa nangyayari. (oras, file, volume, seek, dur)
@@ -134,8 +135,9 @@ sfx = [
     (T(7, 67.1), "ding_soft_01", 0.55, 0, 0),                    # "I will pay"
     (PAY, "impact_boom-bass_01", 0.7, 0, 0),                     # climax (kasabay ng music drop)
     (SEGS[11]["out"], "ding_chime-sparkle_01", 0.5, 0, 0),       # W SPEED, nakangiti sa camera
-    (END(13) - 0.1, "whoosh_soft_01", 0.6, 0, 0.6),
-    (END(13) + 0.05, "ding_bell_01", 0.6, 0, 0),                 # wholesome ending
+    (SEGS[14]["out"] - 0.05, "whoosh_soft_01", 0.5, 0, 0.4),
+    (END(14) - 0.02, "flash_camera-shutter_01", 0.9, 0, 0),     # litrato: shutter sa freeze
+    (END(14) + 0.3, "ding_bell_01", 0.5, 0, 0),                  # wholesome ending
 ]
 for c in caps:
     if c["style"] == "action" and c["start"] > SEGS[2]["out"] - 0.1:

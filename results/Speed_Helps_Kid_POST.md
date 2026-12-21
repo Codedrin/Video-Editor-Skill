@@ -1,6 +1,6 @@
 # Speed_Helps_Kid: YouTube Shorts post kit (@dailyidols)
 
-**Video:** `results/Speed_Helps_Kid.mp4` (36.9 s, 1080×1920 AI-upscaled HD, pinaliwanag dahil gabi, −13.6 LUFS)
+**Video:** `results/Speed_Helps_Kid.mp4` (37.7 s, 1080×1920 AI-upscaled HD, pinaliwanag dahil gabi)
 **Thumbnail:** `results/Speed_Helps_Kid_thumbnail.jpg`
 **Source:** Japan Morioka stream, clip #21 (5:03:55–5:06:35): isang 12 taong gulang na naka-bike ang aksidenteng nakabangga sa kotse nila Speed. Gusto ng driver na kunin ang info ng bata, pero sinabi ni Speed na siya na ang magbabayad.
 **Style:** wholesome, gaya ng references #2 ("He Really Changed Her Life") at #10 ("Unc Really Cares For Speed").
@@ -48,7 +48,8 @@ Would you have paid for it too? 🥹 yes or no 👇
 | 23.5–27.3 | CLIMAX + pasok ng chorus: "TELL THAT DRIVER I'LL PAY FOR IT", "IT AIN'T THAT SERIOUS", "JUST WATCH YOUR BIKE BRO" |
 | 27.3–32.9 | "BE CAREFUL" 🥹 (pink tint), *W SPEED* 🩷 (nakangiti sa camera), "THERE'S NO MARK ON THE CAR" |
 | 32.9–34.5 | Sa kotse: "HE'S 12 YEARS OLD" 🥹 |
-| 34.5–36.9 | Ending: freeze + *SPEED FOR A REASON* 🫡 (chorus pa rin) |
+| 34.5–35.3 | Magkatabi si Speed at ang bata habang kinukunan ng litrato |
+| 35.3–37.7 | PHOTO ending: camera flash + shutter, freeze na may puting polaroid frame, *SPEED FOR A REASON* 🫡 |
 
 **Music:** "Headlights" (slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/10_emotional_headlights-slowed.mp3`, upload ng user). Ang chorus (32.95 s ng kanta) ay tumatama sa "I'LL PAY FOR IT", tuloy-tuloy hanggang ending. Mahina habang nagsasalita si Speed (duck 0.4).
 

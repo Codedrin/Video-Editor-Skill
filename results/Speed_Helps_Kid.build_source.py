@@ -21,6 +21,7 @@ SEG = [
     (101.0, 102.3, 0.45, 0.43, 1, "n", 1.1, 0.42),    # 11 thank you + nakangiti si Speed sa camera
     (110.0, 112.6, 0.45, 0.42, 1, "n", 1.0, 0.5),     # 12 there's no mark on the car, driver it's okay
     (135.0, 136.6, 0.47, 0.47, 1, "n", 1.2, 0.42),    # 13 (sa kotse) he's 12 years old
+    (87.5, 88.25, 0.45, 0.45, 1, "n", 1.0, 0.5),      # 14 LITRATO: magkatabi si Speed at ang bata (freeze ending dito)
 ]
 A = "aresample=48000,aformat=channel_layouts=stereo"
 fc, cat, t, offs = [], "", 0.0, []

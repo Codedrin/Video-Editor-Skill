@@ -79,7 +79,10 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
   const e = plan.ending;
   if (e && t >= e.start) {
     const k = interpolate(t, [e.start, e.start + 0.3], [0, 1], clamp);
-    if (e.style === "skull") {
+    if (e.style === "photo") {
+      // photo ending: malinaw na litrato (walang blur/dilim), bahagyang zoom-in
+      scale = Math.max(scale, 1 + 0.03 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
+    } else if (e.style === "skull") {
       // skull ending: halos B&W, madilim, konting blur, mabagal na zoom-in
       gray = Math.max(gray, 0.85 * k);
       blur = Math.max(blur, 3 * k);
