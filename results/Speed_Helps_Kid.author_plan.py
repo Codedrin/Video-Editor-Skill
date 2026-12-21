@@ -143,28 +143,13 @@ for c in caps:
 p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v, **({"seek": round(sk, 3)} if sk else {}),
                     **({"dur": round(d, 3)} if d else {})} for t, f, v, sk, d in sfx), key=lambda x: x["time"])
 
-# ---------- MUSIC: Suelta el Miedo (aura/emotional). Drop sa "I'LL PAY FOR IT" at sa ending.
+# ---------- MUSIC: Headlights (slowed) — Alok & Alan Walker feat. KIDDO (user upload).
+# Tumatama ang chorus (32.95 s ng kanta) sa "I'LL PAY FOR IT"; tuloy-tuloy na chorus hanggang ending.
 lib = {s["file"]: s for s in P._library()}
-song = lib["background-music/01_aura_suelta-el-miedo_108bpm.mp3"]
-src, drop, dur = ROOT / song["file"], song["drop"], song["duration"]
-brk = 12.5                     # tahimik na break bago ang drop
-b0 = PAY - drop + brk          # kailan magsisimula ang break
-pre = []
-t = b0
-while t > 0:                   # punuin ang simula ng tuloy-tuloy na bahagi (0-12.5), paatras
-    ln = min(brk - 3.6, t) if pre else min(brk, t)
-    pre.insert(0, (brk - ln, brk)); t -= ln
-end_drop = p["duration"] - 2.4 + 0.02   # simula ng ending
-mid0 = PAY + (dur - drop)               # kailan matatapos ang unang drop
-c0 = drop - (end_drop - mid0)
-pieces = pre + [(brk, dur), (max(c0, 0), dur)]
-mixf = ROOT / "results/Speed_Helps_Kid_music.m4a"
-fc = "".join(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.03[p{i}];" for i, (a, b) in enumerate(pieces))
-fc += "".join(f"[p{i}]" for i in range(len(pieces))) + f"concat=n={len(pieces)}:v=0:a=1[o]"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_complex", fc, "-map", "[o]",
-                "-c:a", "aac", "-b:a", "192k", str(mixf)], check=True)
-p["music"] = {"file": "results/Speed_Helps_Kid_music.m4a", "loop": False, "start": 0.0,
-              "volume": round(min(10 ** ((-16.0 - song["lufs"]) / 20), 1.0), 3), "duck": 0.55, "name": song["name"]}
+song = lib["background-music/10_emotional_headlights-slowed.mp3"]
+p["music"] = {"file": song["file"], "loop": False, "start": round(song["drop"] - PAY, 3),
+              "volume": round(min(10 ** ((-17.0 - song["lufs"]) / 20), 1.0), 3), "duck": 0.4, "name": song["name"]}
+pieces = "headlights"
 
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))

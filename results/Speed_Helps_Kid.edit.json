@@ -1225,12 +1225,12 @@
     }
   ],
   "music": {
-    "file": "results/Speed_Helps_Kid_music.m4a",
+    "file": "background-music/10_emotional_headlights-slowed.mp3",
     "loop": false,
-    "start": 0.0,
-    "volume": 0.331,
-    "duck": 0.55,
-    "name": "Suelta el Miedo (aura edit)"
+    "start": 9.347,
+    "volume": 0.733,
+    "duck": 0.4,
+    "name": "Headlights (slowed) — Alok & Alan Walker feat. KIDDO"
   },
   "sceneCuts": [
     32.9

@@ -1,6 +1,6 @@
 # Speed_Helps_Kid: YouTube Shorts post kit (@dailyidols)
 
-**Video:** `results/Speed_Helps_Kid.mp4` (36.9 s, 1080×1920 AI-upscaled HD, pinaliwanag dahil gabi, −13.9 LUFS)
+**Video:** `results/Speed_Helps_Kid.mp4` (36.9 s, 1080×1920 AI-upscaled HD, pinaliwanag dahil gabi, −13.6 LUFS)
 **Thumbnail:** `results/Speed_Helps_Kid_thumbnail.jpg`
 **Source:** Japan Morioka stream, clip #21 (5:03:55–5:06:35): isang 12 taong gulang na naka-bike ang aksidenteng nakabangga sa kotse nila Speed. Gusto ng driver na kunin ang info ng bata, pero sinabi ni Speed na siya na ang magbabayad.
 **Style:** wholesome, gaya ng references #2 ("He Really Changed Her Life") at #10 ("Unc Really Cares For Speed").
@@ -50,7 +50,9 @@ Would you have paid for it too? 🥹 yes or no 👇
 | 32.9–34.5 | Sa kotse: "HE'S 12 YEARS OLD" 🥹 |
 | 34.5–36.9 | Ending: freeze + *SPEED FOR A REASON* 🫡, music drop ulit |
 
-**Music:** `01_aura_suelta-el-miedo` (emotional aura). Bago ito, hindi pa nagamit. Inayos sa `results/Speed_Helps_Kid_music.m4a` para tumama ang drop sa "I'LL PAY FOR IT" at muli sa ending.
+**Music:** "Headlights" (slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/10_emotional_headlights-slowed.mp3`, upload ng user). Ang chorus (32.95 s ng kanta) ay tumatama sa "I'LL PAY FOR IT", tuloy-tuloy hanggang ending. Mahina habang nagsasalita si Speed (duck 0.4).
+
+**⚠️ Copyright:** kilalang kanta ito, kaya malamang ma-**Content ID claim**. Sa Shorts, kadalasan ang may-ari ng kanta ang kumikita sa ads at nananatiling live ang video, pero puwede ring ma-mute o ma-block sa ilang bansa. Tingnan ang **YouTube Studio → Content → Restrictions** pagka-upload. Kapag "Blocked", palitan ang kanta gamit ang Studio Editor ("Replace song") o i-request ang no-music na version.
 **SFX (tugma lang sa nangyayari):** reverse whoosh sa rewind, maliit na pop sa "it's a kid", ding sa "I will pay", boom sa climax, chime sa ngiti ni Speed, bell sa ending, at mahinang typing.
 
 Paano gawin ulit: `python3 results/Speed_Helps_Kid.build_source.py --hd` → `edit.py all raw-videos/Speed_Helps_Kid_cut.mp4 --name Speed_Helps_Kid --fit crop --plan-only …` → `results/Speed_Helps_Kid.author_plan.py` → `edit.py render --name Speed_Helps_Kid`.
