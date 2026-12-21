@@ -149,7 +149,11 @@ p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v, **
 # Tumatama ang chorus (32.95 s ng kanta) sa "I'LL PAY FOR IT"; tuloy-tuloy na chorus hanggang ending.
 lib = {s["file"]: s for s in P._library()}
 song = lib["background-music/10_emotional_headlights-slowed.mp3"]
-p["music"] = {"file": song["file"], "loop": False, "start": round(song["drop"] - PAY, 3),
+# Ending: putol ang kanta pagkatapos ng "Baby, I'm all about HEADLIGHTS" (45.6 s ng kanta),
+# eksakto sa white flash ng photo ending. Kaya ang "Light it up..." ng chorus ay tumatama malapit sa PAY.
+LINE_END = 45.6
+CUT_AT = END(14) - 0.02
+p["music"] = {"file": song["file"], "loop": False, "start": round(LINE_END - CUT_AT, 3), "end": round(CUT_AT + 0.05, 3),
               "volume": round(min(10 ** ((-17.0 - song["lufs"]) / 20), 1.0), 3), "duck": 0.4, "name": song["name"]}
 pieces = "headlights"
 

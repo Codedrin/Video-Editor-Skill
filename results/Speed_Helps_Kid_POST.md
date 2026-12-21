@@ -51,7 +51,7 @@ Would you have paid for it too? 🥹 yes or no 👇
 | 34.5–35.3 | Magkatabi si Speed at ang bata habang kinukunan ng litrato |
 | 35.3–37.7 | PHOTO ending: camera flash + shutter, freeze na may puting polaroid frame, *SPEED FOR A REASON* 🫡 |
 
-**Music:** "Headlights" (slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/10_emotional_headlights-slowed.mp3`, upload ng user). Ang chorus (32.95 s ng kanta) ay tumatama sa "I'LL PAY FOR IT", tuloy-tuloy hanggang ending. Mahina habang nagsasalita si Speed (duck 0.4).
+**Music:** "Headlights" (slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/10_emotional_headlights-slowed.mp3`, upload ng user). Chorus ang tumutugtog mula sa "I'LL PAY FOR IT". Sa ending, **putol ang kanta pagkasabi ng "Baby, I'm all about HEADLIGHTS"** (45.6 s ng kanta), eksakto sa white flash ng photo. Shutter at ding na lang ang maririnig habang naka-freeze ang litrato. Mahina habang nagsasalita si Speed (duck 0.4).
 
 **⚠️ Copyright:** kilalang kanta ito, kaya malamang ma-**Content ID claim**. Sa Shorts, kadalasan ang may-ari ng kanta ang kumikita sa ads at nananatiling live ang video, pero puwede ring ma-mute o ma-block sa ilang bansa. Tingnan ang **YouTube Studio → Content → Restrictions** pagka-upload. Kapag "Blocked", palitan ang kanta gamit ang Studio Editor ("Replace song") o i-request ang no-music na version.
 **SFX (tugma lang sa nangyayari):** reverse whoosh sa rewind, maliit na pop sa "it's a kid", ding sa "I will pay", boom sa climax, chime sa ngiti ni Speed, bell sa ending, at mahinang typing.

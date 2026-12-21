@@ -1245,7 +1245,8 @@
   "music": {
     "file": "background-music/10_emotional_headlights-slowed.mp3",
     "loop": false,
-    "start": 9.347,
+    "start": 10.367,
+    "end": 35.283,
     "volume": 0.733,
     "duck": 0.4,
     "name": "Headlights (slowed) — Alok & Alan Walker feat. KIDDO"

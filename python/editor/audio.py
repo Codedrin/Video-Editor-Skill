@@ -40,11 +40,14 @@ def mix_audio(plan: dict, video: Path, out: Path) -> Path:
         speech = _speech_intervals(plan)
         expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
         ms = int(delay * 1000)
+        # opsyonal: "end" = oras sa video kung kailan puputulin ang kanta (hal. tapos ng chorus line), mabilis na fade
+        mend = min(music.get("end", total), total)
+        fo = 0.15 if music.get("end") else 1.0
         filters.append(
-            f"[{idx}:a]aresample=48000,atrim=0:{max(total - delay, 0.1)},asetpts=PTS-STARTPTS,"
+            f"[{idx}:a]aresample=48000,atrim=0:{max(mend - delay, 0.1)},asetpts=PTS-STARTPTS,"
             + (f"adelay={ms}|{ms}," if ms else "")
             + f"volume={vol},volume='if({expr},{duck},1)':eval=frame,"
-            f"afade=t=in:st={delay}:d=0.3,afade=t=out:st={max(total - 1.0, 0)}:d=1[music]"
+            f"afade=t=in:st={delay}:d=0.3,afade=t=out:st={max(mend - fo, 0)}:d={fo}[music]"
         )
         mix.append("[music]")
         idx += 1
