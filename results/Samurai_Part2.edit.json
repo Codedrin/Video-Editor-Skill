@@ -890,6 +890,11 @@
       "volume": 0.9
     },
     {
+      "time": 1.6,
+      "file": "sounds/sfx/riser_reverse-tone_01.wav",
+      "volume": 0.35
+    },
+    {
       "time": 1.8,
       "file": "sounds/sfx/glitch_static_01.wav",
       "volume": 0.6
@@ -901,7 +906,7 @@
     },
     {
       "time": 2.731,
-      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "file": "sounds/sfx/typing_digital_01.wav",
       "volume": 0.35
     },
     {
@@ -936,7 +941,7 @@
     },
     {
       "time": 8.431,
-      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "file": "sounds/sfx/typing_clicks_01.wav",
       "volume": 0.35
     },
     {
@@ -946,8 +951,8 @@
     },
     {
       "time": 12.101,
-      "file": "sounds/sfx/pop_boop_01.wav",
-      "volume": 0.7
+      "file": "sounds/sfx/ding_chime-sparkle_01.wav",
+      "volume": 0.6
     },
     {
       "time": 12.981,
@@ -955,18 +960,18 @@
       "volume": 0.9
     },
     {
-      "time": 14.701,
-      "file": "sounds/sfx/riser_noise-build_01.wav",
-      "volume": 0.7
+      "time": 13.841,
+      "file": "sounds/sfx/riser_click-build_01.wav",
+      "volume": 0.8
     },
     {
       "time": 14.701,
-      "file": "sounds/sfx/drone_bass-hum_01.wav",
-      "volume": 0.4
+      "file": "sounds/sfx/drone_low-fade_01.wav",
+      "volume": 0.45
     },
     {
       "time": 14.701,
-      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "file": "sounds/sfx/typing_digital_01.wav",
       "volume": 0.35
     },
     {
@@ -981,8 +986,8 @@
     },
     {
       "time": 15.701,
-      "file": "sounds/sfx/impact_boom-bass_01.wav",
-      "volume": 0.8
+      "file": "sounds/sfx/impact_drone-hit_01.wav",
+      "volume": 0.7
     },
     {
       "time": 17.101,
@@ -1005,14 +1010,24 @@
       "volume": 1.0
     },
     {
+      "time": 18.434,
+      "file": "sounds/sfx/flash_shimmer_01.wav",
+      "volume": 0.7
+    },
+    {
       "time": 20.748,
       "file": "sounds/sfx/whoosh_burst_01.wav",
       "volume": 0.8
     },
     {
       "time": 20.798,
-      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "file": "sounds/sfx/typing_clicks_01.wav",
       "volume": 0.35
+    },
+    {
+      "time": 20.868,
+      "file": "sounds/sfx/meme_yooo_01.wav",
+      "volume": 0.55
     },
     {
       "time": 22.668,
@@ -1035,8 +1050,13 @@
       "volume": 0.9
     },
     {
+      "time": 27.188,
+      "file": "sounds/sfx/flash_camera-shutter_01.wav",
+      "volume": 0.7
+    },
+    {
       "time": 27.368,
-      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "file": "sounds/sfx/impact_long-tail_01.wav",
       "volume": 1.0
     }
   ],

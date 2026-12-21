@@ -137,28 +137,28 @@ sfx = [
     (0.0, "impact_boom-bass_01", 1.0), (0.02, "whoosh_burst_01", 0.6),
     (T(0, 75.0) - 0.15, "whoosh_laser-sweep_01", 0.9), (T(0, 75.0), "impact_crash_01", 0.9),
     # rewind: ang scrub sound ay nasa source audio na mismo (build_source); dito, maikling glitch sa simula at snap sa paglapag
-    (SEGS[1]["out"], "glitch_static_01", 0.6),
+    (SEGS[1]["out"], "glitch_static_01", 0.6), (SEGS[1]["out"] - 0.2, "riser_reverse-tone_01", 0.35),
     (SEGS[2]["out"], "impact_snap_01", 0.9),
     (T(2, 3.5), "impact_clap_01", 0.7),
     (SEGS[4]["out"] + 0.1, "whoosh_laser-sweep_01", 0.7),
     (SEGS[5]["out"] - 0.02, "impact_hit-reverb_01", 0.6),
-    (T(7, 69.6), "pop_boop_01", 0.7),
+    (T(7, 69.6), "ding_chime-sparkle_01", 0.6),
     (SEGS[8]["out"] - 0.02, "impact_vine-boom_01", 0.9),
-    (SEGS[9]["out"], "riser_noise-build_01", 0.7), (SEGS[9]["out"], "drone_bass-hum_01", 0.4),
-    (CUT - 0.12, "whoosh_laser-sweep_01", 0.9), (CUT, "impact_crash_01", 1.0), (CUT, "impact_boom-bass_01", 0.8),
+    (CUT - 1.86, "riser_click-build_01", 0.8), (SEGS[9]["out"], "drone_low-fade_01", 0.45),
+    (CUT - 0.12, "whoosh_laser-sweep_01", 0.9), (CUT, "impact_crash_01", 1.0), (CUT, "impact_drone-hit_01", 0.7),
     (SEGS[10]["out"], "glitch_stutter-hit_01", 0.8),
-    (RCUT - 0.15, "whoosh_laser-sweep_01", 0.9), (RCUT, "impact_boom-bass_01", 1.0),
-    (SEGS[11]["out"] - 0.02, "whoosh_burst_01", 0.8),
+    (RCUT - 0.15, "whoosh_laser-sweep_01", 0.9), (RCUT, "impact_boom-bass_01", 1.0), (RCUT, "flash_shimmer_01", 0.7),
+    (SEGS[11]["out"] - 0.02, "whoosh_burst_01", 0.8), (SEGS[11]["out"] + 0.1, "meme_yooo_01", 0.55),
     (T(11, 78.2), "impact_vine-boom_01", 0.9),
     (SEGS[12]["out"] - 0.02, "whoosh_burst_01", 0.8), (T(12, 86.1), "impact_boom-bass_01", 1.0),
-    (END(12) - 0.15, "whoosh_deep_01", 0.9), (END(12) + 0.2, "impact_hit-reverb_01", 1.0),
+    (END(12) - 0.15, "whoosh_deep_01", 0.9), (END(12) + 0.02, "flash_camera-shutter_01", 0.7), (END(12) + 0.2, "impact_long-tail_01", 1.0),
 ]
 for c in cuts:
     if all(abs(c - t) > 0.3 for t, _, _ in sfx):
         sfx.append((c - 0.05, "whoosh_soft_01", 0.55))
 for c in caps:
     if c["style"] == "action" and c["start"] > 2.4 and c["lines"][0][0]["text"] not in ("*SLICED*", "*FIRST"):
-        sfx.append((c["start"], "typing_keyboard_01", 0.35))
+        sfx.append((c["start"], ["typing_keyboard_01", "typing_clicks_01", "typing_digital_01"][len(sfx) % 3], 0.35))
 p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v} for t, f, v in sfx), key=lambda x: x["time"])
 
 # ---------- MUSIC: AURA (hyper slowed). 16 s lang ang kanta, kaya inayos:
