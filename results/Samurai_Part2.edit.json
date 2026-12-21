@@ -4,7 +4,7 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "duration": 29.194,
+  "duration": 29.578,
   "watermark": "@DAILYIDOLS",
   "colors": {
     "normal": "#FFFFFF",
@@ -88,7 +88,7 @@
     },
     {
       "start": 1.8,
-      "end": 2.307,
+      "end": 2.701,
       "y": 0.5,
       "style": "action",
       "typing": true,
@@ -97,19 +97,19 @@
           {
             "text": "*1",
             "start": 1.8,
-            "end": 2.307,
+            "end": 2.701,
             "color": "white"
           },
           {
             "text": "MINUTE",
             "start": 1.8,
-            "end": 2.307,
+            "end": 2.701,
             "color": "white"
           },
           {
             "text": "EARLIER*",
             "start": 1.8,
-            "end": 2.307,
+            "end": 2.701,
             "color": "white"
           }
         ]
@@ -117,8 +117,8 @@
       "typeDuration": 0.2
     },
     {
-      "start": 2.337,
-      "end": 3.407,
+      "start": 2.731,
+      "end": 3.801,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -126,92 +126,92 @@
         [
           {
             "text": "*SPEED'S",
-            "start": 2.337,
-            "end": 3.407,
+            "start": 2.731,
+            "end": 3.801,
             "color": "yellow"
           },
           {
             "text": "TURN",
-            "start": 2.337,
-            "end": 3.407,
+            "start": 2.731,
+            "end": 3.801,
             "color": "yellow"
           },
           {
             "text": "NOW*",
-            "start": 2.337,
-            "end": 3.407,
+            "start": 2.731,
+            "end": 3.801,
             "color": "yellow"
           }
         ]
       ],
       "emoji": "😳",
-      "emojiAt": 2.637,
+      "emojiAt": 3.031,
       "typeDuration": 0.3,
       "emojiSrc": "emoji/1f633.png"
     },
     {
-      "start": 2.307,
-      "end": 3.407,
+      "start": 2.701,
+      "end": 3.801,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "IT'S",
-            "start": 2.307,
-            "end": 3.407,
+            "start": 2.701,
+            "end": 3.801,
             "color": "white"
           },
           {
             "text": "YOUR",
-            "start": 2.574,
-            "end": 3.407,
+            "start": 2.968,
+            "end": 3.801,
             "color": "red"
           }
         ],
         [
           {
             "text": "CHALLENGE",
-            "start": 2.84,
-            "end": 3.407,
+            "start": 3.234,
+            "end": 3.801,
             "color": "yellow"
           }
         ]
       ]
     },
     {
-      "start": 3.607,
-      "end": 4.507,
+      "start": 4.001,
+      "end": 4.901,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "FEEL",
-            "start": 3.607,
-            "end": 4.507,
+            "start": 4.001,
+            "end": 4.901,
             "color": "white"
           },
           {
             "text": "YOUR",
-            "start": 3.84,
-            "end": 4.507,
+            "start": 4.234,
+            "end": 4.901,
             "color": "white"
           }
         ],
         [
           {
             "text": "EMOTIONS",
-            "start": 4.074,
-            "end": 4.507,
+            "start": 4.468,
+            "end": 4.901,
             "color": "magenta"
           }
         ]
       ]
     },
     {
-      "start": 4.537,
-      "end": 6.307,
+      "start": 4.931,
+      "end": 6.701,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -219,82 +219,82 @@
         [
           {
             "text": "*DRAWS",
-            "start": 4.537,
-            "end": 6.307,
+            "start": 4.931,
+            "end": 6.701,
             "color": "cyan"
           },
           {
             "text": "THE",
-            "start": 4.537,
-            "end": 6.307,
+            "start": 4.931,
+            "end": 6.701,
             "color": "cyan"
           },
           {
             "text": "SWORD*",
-            "start": 4.537,
-            "end": 6.307,
+            "start": 4.931,
+            "end": 6.701,
             "color": "cyan"
           }
         ]
       ],
       "emoji": "🗡️",
-      "emojiAt": 4.887,
+      "emojiAt": 5.281,
       "typeDuration": 0.35,
       "emojiSrc": "emoji/1f5e1.png"
     },
     {
-      "start": 6.307,
-      "end": 8.007,
+      "start": 6.701,
+      "end": 8.401,
       "y": 0.58,
       "style": "normal",
       "lines": [
         [
           {
             "text": "EVERY",
-            "start": 6.307,
-            "end": 8.007,
+            "start": 6.701,
+            "end": 8.401,
             "color": "white"
           },
           {
             "text": "ANIME",
-            "start": 6.574,
-            "end": 8.007,
+            "start": 6.968,
+            "end": 8.401,
             "color": "yellow"
           }
         ],
         [
           {
             "text": "I'VE",
-            "start": 6.84,
-            "end": 8.007,
+            "start": 7.234,
+            "end": 8.401,
             "color": "white"
           },
           {
             "text": "WATCHED",
-            "start": 7.107,
-            "end": 8.007,
+            "start": 7.501,
+            "end": 8.401,
             "color": "white"
           }
         ],
         [
           {
             "text": "GROWING",
-            "start": 7.374,
-            "end": 8.007,
+            "start": 7.768,
+            "end": 8.401,
             "color": "white"
           },
           {
             "text": "UP",
-            "start": 7.64,
-            "end": 8.007,
+            "start": 8.034,
+            "end": 8.401,
             "color": "white"
           }
         ]
       ]
     },
     {
-      "start": 8.037,
-      "end": 14.307,
+      "start": 8.431,
+      "end": 14.701,
       "y": 0.1,
       "style": "action",
       "typing": true,
@@ -302,141 +302,141 @@
         [
           {
             "text": "*IN",
-            "start": 8.037,
-            "end": 14.307,
+            "start": 8.431,
+            "end": 14.701,
             "color": "cyan"
           },
           {
             "text": "JAPANESE*",
-            "start": 8.037,
-            "end": 14.307,
+            "start": 8.431,
+            "end": 14.701,
             "color": "cyan"
           }
         ]
       ],
       "emoji": "🏯",
-      "emojiAt": 8.337,
+      "emojiAt": 8.731,
       "typeDuration": 0.3,
       "emojiSrc": "emoji/1f3ef.png"
     },
     {
-      "start": 8.007,
-      "end": 10.007,
+      "start": 8.401,
+      "end": 10.401,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "I",
-            "start": 8.007,
-            "end": 10.007,
+            "start": 8.401,
+            "end": 10.401,
             "color": "white"
           },
           {
             "text": "GREW",
-            "start": 8.29,
-            "end": 10.007,
+            "start": 8.684,
+            "end": 10.401,
             "color": "white"
           },
           {
             "text": "UP",
-            "start": 8.574,
-            "end": 10.007,
+            "start": 8.968,
+            "end": 10.401,
             "color": "white"
           }
         ],
         [
           {
             "text": "WITH",
-            "start": 8.857,
-            "end": 10.007,
+            "start": 9.251,
+            "end": 10.401,
             "color": "white"
           },
           {
             "text": "ONE",
-            "start": 9.14,
-            "end": 10.007,
+            "start": 9.534,
+            "end": 10.401,
             "color": "yellow"
           },
           {
             "text": "PIECE",
-            "start": 9.424,
-            "end": 10.007,
+            "start": 9.818,
+            "end": 10.401,
             "color": "yellow"
           }
         ]
       ]
     },
     {
-      "start": 10.007,
-      "end": 12.607,
+      "start": 10.401,
+      "end": 13.001,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "JAPAN",
-            "start": 10.007,
-            "end": 12.607,
+            "start": 10.401,
+            "end": 13.001,
             "color": "red"
           },
           {
             "text": "IS",
-            "start": 10.487,
-            "end": 12.607,
+            "start": 10.881,
+            "end": 13.001,
             "color": "white"
           },
           {
             "text": "MY",
-            "start": 10.967,
-            "end": 12.607,
+            "start": 11.361,
+            "end": 13.001,
             "color": "white"
           }
         ],
         [
           {
             "text": "DREAM",
-            "start": 11.447,
-            "end": 12.607,
+            "start": 11.841,
+            "end": 13.001,
             "color": "magenta"
           },
           {
             "text": "COUNTRY",
-            "start": 11.927,
-            "end": 12.607,
+            "start": 12.321,
+            "end": 13.001,
             "color": "white"
           }
         ]
       ],
       "emoji": "🥹",
-      "emojiAt": 11.707,
+      "emojiAt": 12.101,
       "emojiSrc": "emoji/1f979.png"
     },
     {
-      "start": 12.707,
-      "end": 14.307,
+      "start": 13.101,
+      "end": 14.701,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "I",
-            "start": 12.707,
-            "end": 14.307,
+            "start": 13.101,
+            "end": 14.701,
             "color": "white"
           },
           {
             "text": "AM",
-            "start": 13.14,
-            "end": 14.307,
+            "start": 13.534,
+            "end": 14.701,
             "color": "white"
           }
         ],
         [
           {
             "text": "SPEED",
-            "start": 13.574,
-            "end": 14.307,
+            "start": 13.968,
+            "end": 14.701,
             "color": "yellow"
           }
         ]
@@ -444,8 +444,8 @@
       "size": 1.45
     },
     {
-      "start": 14.307,
-      "end": 15.277,
+      "start": 14.701,
+      "end": 15.671,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -453,32 +453,32 @@
         [
           {
             "text": "*WAIT",
-            "start": 14.307,
-            "end": 15.277,
+            "start": 14.701,
+            "end": 15.671,
             "color": "red"
           },
           {
             "text": "FOR",
-            "start": 14.307,
-            "end": 15.277,
+            "start": 14.701,
+            "end": 15.671,
             "color": "red"
           },
           {
             "text": "IT*",
-            "start": 14.307,
-            "end": 15.277,
+            "start": 14.701,
+            "end": 15.671,
             "color": "red"
           }
         ]
       ],
       "emoji": "👀",
-      "emojiAt": 14.607,
+      "emojiAt": 15.001,
       "typeDuration": 0.3,
       "emojiSrc": "emoji/1f440.png"
     },
     {
-      "start": 15.307,
-      "end": 16.707,
+      "start": 15.701,
+      "end": 17.101,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -486,8 +486,8 @@
         [
           {
             "text": "*SLICED*",
-            "start": 15.307,
-            "end": 16.707,
+            "start": 15.701,
+            "end": 17.101,
             "color": "green"
           }
         ]
@@ -496,8 +496,8 @@
       "typeDuration": 0.12
     },
     {
-      "start": 16.707,
-      "end": 20.324,
+      "start": 17.101,
+      "end": 20.718,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -505,14 +505,14 @@
         [
           {
             "text": "*INSTANT",
-            "start": 16.707,
-            "end": 20.324,
+            "start": 17.101,
+            "end": 20.718,
             "color": "cyan"
           },
           {
             "text": "REPLAY*",
-            "start": 16.707,
-            "end": 20.324,
+            "start": 17.101,
+            "end": 20.718,
             "color": "cyan"
           }
         ]
@@ -520,8 +520,8 @@
       "typeDuration": 0.3
     },
     {
-      "start": 18.04,
-      "end": 20.324,
+      "start": 18.434,
+      "end": 20.718,
       "y": 0.62,
       "style": "action",
       "typing": true,
@@ -529,27 +529,27 @@
         [
           {
             "text": "*FIRST",
-            "start": 18.04,
-            "end": 20.324,
+            "start": 18.434,
+            "end": 20.718,
             "color": "green"
           },
           {
             "text": "TRY*",
-            "start": 18.04,
-            "end": 20.324,
+            "start": 18.434,
+            "end": 20.718,
             "color": "green"
           }
         ]
       ],
       "size": 1.35,
       "emoji": "🤯",
-      "emojiAt": 18.24,
+      "emojiAt": 18.634,
       "typeDuration": 0.2,
       "emojiSrc": "emoji/1f92f.png"
     },
     {
-      "start": 20.404,
-      "end": 22.224,
+      "start": 20.798,
+      "end": 22.618,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -557,46 +557,46 @@
         [
           {
             "text": "*HE",
-            "start": 20.404,
-            "end": 22.224,
+            "start": 20.798,
+            "end": 22.618,
             "color": "yellow"
           },
           {
             "text": "ACTUALLY",
-            "start": 20.404,
-            "end": 22.224,
+            "start": 20.798,
+            "end": 22.618,
             "color": "yellow"
           },
           {
             "text": "DID",
-            "start": 20.404,
-            "end": 22.224,
+            "start": 20.798,
+            "end": 22.618,
             "color": "yellow"
           },
           {
             "text": "IT*",
-            "start": 20.404,
-            "end": 22.224,
+            "start": 20.798,
+            "end": 22.618,
             "color": "yellow"
           }
         ]
       ],
       "emoji": "😱",
-      "emojiAt": 20.754,
+      "emojiAt": 21.148,
       "typeDuration": 0.35,
       "emojiSrc": "emoji/1f631.png"
     },
     {
-      "start": 22.274,
-      "end": 23.274,
+      "start": 22.668,
+      "end": 23.668,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "SENSEI!",
-            "start": 22.274,
-            "end": 23.274,
+            "start": 22.668,
+            "end": 23.668,
             "color": "yellow"
           }
         ]
@@ -604,37 +604,37 @@
       "size": 1.45
     },
     {
-      "start": 23.374,
-      "end": 26.774,
+      "start": 23.768,
+      "end": 27.168,
       "y": 0.62,
       "style": "normal",
       "lines": [
         [
           {
             "text": "I'M",
-            "start": 23.374,
-            "end": 26.774,
+            "start": 23.768,
+            "end": 27.168,
             "color": "white"
           },
           {
             "text": "A",
-            "start": 23.741,
-            "end": 26.774,
+            "start": 24.135,
+            "end": 27.168,
             "color": "white"
           }
         ],
         [
           {
             "text": "SAMURAI!",
-            "start": 24.107,
-            "end": 26.774,
+            "start": 24.501,
+            "end": 27.168,
             "color": "yellow"
           }
         ]
       ],
       "size": 1.45,
       "emoji": "⚔️",
-      "emojiAt": 24.174,
+      "emojiAt": 24.568,
       "emojiSrc": "emoji/2694.png"
     }
   ],
@@ -659,91 +659,91 @@
       "zoom": false
     },
     {
-      "time": 2.307,
+      "time": 2.701,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 3.407,
+      "time": 3.801,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 4.507,
+      "time": 4.901,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 6.307,
+      "time": 6.701,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 8.007,
+      "time": 8.401,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 10.007,
+      "time": 10.401,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 12.607,
+      "time": 13.001,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 14.307,
+      "time": 14.701,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 15.307,
+      "time": 15.701,
       "type": "white",
       "duration": 0.25,
       "zoom": true
     },
     {
-      "time": 16.707,
+      "time": 17.101,
       "type": "glitch",
       "duration": 0.3,
       "zoom": false
     },
     {
-      "time": 18.04,
+      "time": 18.434,
       "type": "white",
       "duration": 0.3,
       "zoom": true
     },
     {
-      "time": 20.374,
+      "time": 20.768,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 22.274,
+      "time": 22.668,
       "type": "red",
       "duration": 0.2,
       "zoom": true
     },
     {
-      "time": 23.274,
+      "time": 23.668,
       "type": "white",
       "duration": 0.08,
       "zoom": true
     },
     {
-      "time": 24.174,
+      "time": 24.568,
       "type": "white",
       "duration": 0.2,
       "zoom": true
@@ -754,8 +754,8 @@
   "ellipses": [],
   "nameTags": [
     {
-      "start": 3.457,
-      "end": 4.507,
+      "start": 3.851,
+      "end": 4.901,
       "text": "SENSEI",
       "x": 0.5,
       "y": 0.22,
@@ -772,64 +772,64 @@
       "y": 0.45
     },
     {
-      "start": 2.307,
-      "end": 3.407,
+      "start": 2.701,
+      "end": 3.801,
       "scale": 1.08,
       "x": 0.5,
       "y": 0.35
     },
     {
-      "start": 6.307,
-      "end": 8.007,
+      "start": 6.701,
+      "end": 8.401,
       "scale": 1.1,
       "x": 0.5,
       "y": 0.35
     },
     {
-      "start": 10.007,
-      "end": 12.607,
+      "start": 10.401,
+      "end": 13.001,
       "scale": 1.1,
       "x": 0.5,
       "y": 0.35
     },
     {
-      "start": 12.607,
-      "end": 14.307,
+      "start": 13.001,
+      "end": 14.701,
       "scale": 1.15,
       "x": 0.5,
       "y": 0.35
     },
     {
-      "start": 14.307,
-      "end": 15.287,
+      "start": 14.701,
+      "end": 15.681000000000001,
       "scale": 1.1,
       "x": 0.5,
       "y": 0.45
     },
     {
-      "start": 16.707,
-      "end": 20.374,
+      "start": 17.101,
+      "end": 20.768,
       "scale": 1.12,
       "x": 0.5,
       "y": 0.45
     },
     {
-      "start": 22.074,
-      "end": 23.274,
+      "start": 22.468,
+      "end": 23.668,
       "scale": 1.12,
       "x": 0.5,
       "y": 0.3
     },
     {
-      "start": 23.974,
-      "end": 26.774,
+      "start": 24.368,
+      "end": 27.168,
       "scale": 1.2,
       "x": 0.5,
       "y": 0.3
     }
   ],
   "ending": {
-    "start": 26.794,
+    "start": 27.188,
     "text": "*SAMURAI SPEED*",
     "emoji": "",
     "color": "#FF5A1F",
@@ -839,31 +839,31 @@
   "tints": [
     {
       "start": 1.8,
-      "end": 2.307,
+      "end": 2.701,
       "color": "cyan",
       "strength": 0.35
     },
     {
-      "start": 14.307,
-      "end": 15.307,
+      "start": 14.701,
+      "end": 15.701,
       "color": "red",
       "strength": 0.18
     },
     {
-      "start": 16.707,
-      "end": 20.374,
+      "start": 17.101,
+      "end": 20.768,
       "color": "cyan",
       "strength": 0.22
     },
     {
-      "start": 22.274,
-      "end": 22.874,
+      "start": 22.668,
+      "end": 23.268,
       "color": "red",
       "strength": 0.25
     },
     {
-      "start": 24.174,
-      "end": 26.774,
+      "start": 24.568,
+      "end": 27.168,
       "color": "yellow",
       "strength": 0.15
     }
@@ -890,157 +890,152 @@
       "volume": 0.9
     },
     {
-      "time": 1.7,
-      "file": "sounds/sfx/whoosh_reverse_01.wav",
-      "volume": 0.7
-    },
-    {
       "time": 1.8,
       "file": "sounds/sfx/glitch_static_01.wav",
-      "volume": 0.85
-    },
-    {
-      "time": 1.82,
-      "file": "sounds/sfx/glitch_digital-stutter_01.wav",
       "volume": 0.6
     },
     {
-      "time": 2.287,
+      "time": 2.701,
       "file": "sounds/sfx/impact_snap_01.wav",
       "volume": 0.9
     },
     {
-      "time": 2.607,
+      "time": 2.731,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.35
+    },
+    {
+      "time": 3.001,
       "file": "sounds/sfx/impact_clap_01.wav",
       "volume": 0.7
     },
     {
-      "time": 3.357,
+      "time": 3.751,
       "file": "sounds/sfx/whoosh_soft_01.wav",
       "volume": 0.55
     },
     {
-      "time": 4.537,
+      "time": 4.931,
       "file": "sounds/sfx/typing_keyboard_01.wav",
       "volume": 0.35
     },
     {
-      "time": 4.607,
+      "time": 5.001,
       "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
       "volume": 0.7
     },
     {
-      "time": 6.287,
+      "time": 6.681,
       "file": "sounds/sfx/impact_hit-reverb_01.wav",
       "volume": 0.6
     },
     {
-      "time": 7.957,
+      "time": 8.351,
       "file": "sounds/sfx/whoosh_soft_01.wav",
       "volume": 0.55
     },
     {
-      "time": 8.037,
+      "time": 8.431,
       "file": "sounds/sfx/typing_keyboard_01.wav",
       "volume": 0.35
     },
     {
-      "time": 9.957,
+      "time": 10.351,
       "file": "sounds/sfx/whoosh_soft_01.wav",
       "volume": 0.55
     },
     {
-      "time": 11.707,
+      "time": 12.101,
       "file": "sounds/sfx/pop_boop_01.wav",
       "volume": 0.7
     },
     {
-      "time": 12.587,
+      "time": 12.981,
       "file": "sounds/sfx/impact_vine-boom_01.wav",
       "volume": 0.9
     },
     {
-      "time": 14.307,
+      "time": 14.701,
       "file": "sounds/sfx/riser_noise-build_01.wav",
       "volume": 0.7
     },
     {
-      "time": 14.307,
+      "time": 14.701,
       "file": "sounds/sfx/drone_bass-hum_01.wav",
       "volume": 0.4
     },
     {
-      "time": 14.307,
+      "time": 14.701,
       "file": "sounds/sfx/typing_keyboard_01.wav",
       "volume": 0.35
     },
     {
-      "time": 15.187,
+      "time": 15.581,
       "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
       "volume": 0.9
     },
     {
-      "time": 15.307,
+      "time": 15.701,
       "file": "sounds/sfx/impact_crash_01.wav",
       "volume": 1.0
     },
     {
-      "time": 15.307,
+      "time": 15.701,
       "file": "sounds/sfx/impact_boom-bass_01.wav",
       "volume": 0.8
     },
     {
-      "time": 16.707,
+      "time": 17.101,
       "file": "sounds/sfx/glitch_stutter-hit_01.wav",
       "volume": 0.8
     },
     {
-      "time": 16.707,
+      "time": 17.101,
       "file": "sounds/sfx/typing_keyboard_01.wav",
       "volume": 0.35
     },
     {
-      "time": 17.89,
+      "time": 18.284,
       "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
       "volume": 0.9
     },
     {
-      "time": 18.04,
+      "time": 18.434,
       "file": "sounds/sfx/impact_boom-bass_01.wav",
       "volume": 1.0
     },
     {
-      "time": 20.354,
+      "time": 20.748,
       "file": "sounds/sfx/whoosh_burst_01.wav",
       "volume": 0.8
     },
     {
-      "time": 20.404,
+      "time": 20.798,
       "file": "sounds/sfx/typing_keyboard_01.wav",
       "volume": 0.35
     },
     {
-      "time": 22.274,
+      "time": 22.668,
       "file": "sounds/sfx/impact_vine-boom_01.wav",
       "volume": 0.9
     },
     {
-      "time": 23.254,
+      "time": 23.648,
       "file": "sounds/sfx/whoosh_burst_01.wav",
       "volume": 0.8
     },
     {
-      "time": 24.174,
+      "time": 24.568,
       "file": "sounds/sfx/impact_boom-bass_01.wav",
       "volume": 1.0
     },
     {
-      "time": 26.624,
+      "time": 27.018,
       "file": "sounds/sfx/whoosh_deep_01.wav",
       "volume": 0.9
     },
     {
-      "time": 26.974,
+      "time": 27.368,
       "file": "sounds/sfx/impact_hit-reverb_01.wav",
       "volume": 1.0
     }
@@ -1054,16 +1049,16 @@
     "name": "AURA! (hyper slowed) — VayzE Framess"
   },
   "sceneCuts": [
-    2.3,
-    3.4,
-    4.5,
-    6.3,
-    8.0,
-    10.0,
-    12.6,
-    14.3,
-    16.7,
-    20.367,
-    23.267
+    2.667,
+    3.8,
+    4.9,
+    6.7,
+    8.4,
+    10.4,
+    13.0,
+    14.7,
+    17.1,
+    20.767,
+    23.667
   ]
 }

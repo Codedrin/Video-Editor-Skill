@@ -8,7 +8,7 @@ CW = 202  # 9:16 na bintana sa 640x360
 # (start, end, x_start, x_end, speed, mode, zoom, y_center)  zoom>1 = close-up (mas maliit na crop window)
 SEG = [
     (74.6, 75.5, 0.50, 0.53, 0.5, "slow", 1.0, 0.5),   # 0 HOOK: ang hiwa sa slow-mo
-    (40.0, 75.5, 0.50, 0.50, 70, "rev", 1.0, 0.5),     # 1 rewind
+    (40.0, 75.5, 0.50, 0.50, 39.4, "rev", 1.0, 0.5),   # 1 rewind (~0.9 s)
     (3.2, 4.3, 0.42, 0.40, 1, "n", 1.25, 0.42),        # 2 It's your challenge (close kay Speed)
     (38.9, 40.0, 0.25, 0.25, 1, "n", 1.15, 0.4),       # 3 Sensei: feel your emotions
     (46.6, 48.4, 0.62, 0.64, 1, "n", 1.1, 0.45),       # 4 binunot ang espada
@@ -36,8 +36,15 @@ for i, (a, b, x0, x1, sp, m, z, yc) in enumerate(SEG):
         fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,reverse,setpts=PTS/{sp},trim=0:{d:.3f},setpts=PTS-STARTPTS,{crop}[v{i}]")
     else:
         fc.append(f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{sp},{crop}[v{i}]")
-    fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,{A}[a{i}]" if m == "n"
-              else f"anullsrc=r=48000:cl=stereo,atrim=0:{d:.3f}[a{i}]")
+    if m == "n":
+        fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,{A}[a{i}]")
+    elif m == "rev":
+        # totoong rewind sound: ang audio mismo, baligtad + pinabilis (chipmunk scrub), eksaktong haba ng video
+        fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,areverse,aresample=48000,asetrate=192000,aresample=48000,"
+                  f"atempo={sp / 4:.3f},atrim=0:{d:.3f},asetpts=PTS-STARTPTS,volume=14dB,alimiter=limit=0.7,"
+                  f"afade=t=in:d=0.04,afade=t=out:st={d - 0.08:.3f}:d=0.08,{A}[a{i}]")
+    else:
+        fc.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{d:.3f}[a{i}]")
     cat += f"[v{i}][a{i}]"
     offs.append({"a": a, "b": b, "speed": sp, "mode": m, "out": round(t, 3), "dur": round(d, 3)})
     t += d

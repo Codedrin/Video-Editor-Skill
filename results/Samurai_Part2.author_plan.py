@@ -136,9 +136,9 @@ S = "sounds/sfx/"
 sfx = [
     (0.0, "impact_boom-bass_01", 1.0), (0.02, "whoosh_burst_01", 0.6),
     (T(0, 75.0) - 0.15, "whoosh_laser-sweep_01", 0.9), (T(0, 75.0), "impact_crash_01", 0.9),
-    (SEGS[1]["out"] - 0.1, "whoosh_reverse_01", 0.7),
-    (SEGS[1]["out"], "glitch_static_01", 0.85), (SEGS[1]["out"] + 0.02, "glitch_digital-stutter_01", 0.6),
-    (SEGS[2]["out"] - 0.02, "impact_snap_01", 0.9),
+    # rewind: ang scrub sound ay nasa source audio na mismo (build_source); dito, maikling glitch sa simula at snap sa paglapag
+    (SEGS[1]["out"], "glitch_static_01", 0.6),
+    (SEGS[2]["out"], "impact_snap_01", 0.9),
     (T(2, 3.5), "impact_clap_01", 0.7),
     (SEGS[4]["out"] + 0.1, "whoosh_laser-sweep_01", 0.7),
     (SEGS[5]["out"] - 0.02, "impact_hit-reverb_01", 0.6),

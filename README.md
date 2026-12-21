@@ -249,6 +249,8 @@ python3 python/edit.py all raw-videos/x.mp4 --name x \
 ## Post checklist (from YouTube Studio analytics, Dec 2026)
 The flash-forward + rewind hook works: Bridge_Jump v2 had 83% "stayed to watch" (the channel's typical range is 40–55%) and 109% average viewed. Keep it on every edit.
 
+**Rewind sound (dapat sabay sa video):** huwag gumamit ng mahahabang SFX (whoosh_reverse 1.4 s, glitch_digital-stutter 1.8 s) sa rewind na 0.5–1 s, dahil lalampas ito sa kuwento at paulit-ulit pakinggan. Gamitin ang `rev` mode sa `build_source.py`: ang audio ng mismong nire-rewind na parte ay binabaligtad at pinapabilis (chipmunk scrub), kaya eksaktong kasinghaba ng video. Dagdagan lang ng maikling `glitch_static` sa simula at `impact_snap` sa paglapag. Mga 0.9 s ang rewind para kita at dinig.
+
 After publishing:
 1. **Pinned question comment:** post a short question viewers can answer fast (yes/no, a number, "what would you do"), then pin it. Every `*_POST.md` has one ready.
 2. **Reply to or heart the early comments** within the first hour.

@@ -1,6 +1,6 @@
 # Samurai_Part2: YouTube Shorts post kit (@dailyidols)
 
-**Video:** `results/Samurai_Part2.mp4` (29.2 s, 1080×1920 AI-upscaled HD, −14.7 LUFS) · v2: mas maikli, close-ups, hook = ang hiwa
+**Video:** `results/Samurai_Part2.mp4` (29.6 s, 1080×1920 AI-upscaled HD, −14.6 LUFS) · v2: mas maikli, close-ups, hook = ang hiwa
 **Thumbnail:** `results/Samurai_Part2_thumbnail.jpg`
 **Source:** Japan Morioka stream, clip #05 (1:11:00–1:12:32). **Part 2** ng Samurai arc (Part 1: "That ain't no safety sword 💀").
 
@@ -46,7 +46,7 @@ Should I post Part 3? 👀 yes or no 👇
 | Oras | Nangyayari |
 |---|---|
 | 0.0–1.8 | HOOK: ang hiwa sa slow-mo, lumilipad ang labanos, "HE SLICED IT FIRST TRY" 😱, *PART 2* |
-| 1.8–2.3 | Rewind: *1 MINUTE EARLIER* |
+| 1.8–2.7 | Rewind: *1 MINUTE EARLIER*, totoong rewind sound (baligtad at pinabilis ang audio ng clip, sabay sa video) |
 | 2.3–6.3 | *SPEED'S TURN NOW* 😳, "IT'S YOUR CHALLENGE", Sensei: "FEEL YOUR EMOTIONS", *DRAWS THE SWORD* 🗡️ |
 | 6.3–14.3 | Close-ups: "EVERY ANIME I'VE WATCHED GROWING UP", *IN JAPANESE* 🏯 "I GREW UP WITH ONE PIECE" (cut kay Sensei), "JAPAN IS MY DREAM COUNTRY" 🥹, "I AM SPEED" |
 | 14.3–15.3 | *WAIT FOR IT* 👀 |
