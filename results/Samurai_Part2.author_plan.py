@@ -62,8 +62,8 @@ def action(text, start, end, color, y=0.27, size=None, emoji=None, type_dur=None
 
 
 import subprocess  # noqa: E402
-CUT = T(9, 74.9)
-RCUT = T(10, 74.9)
+CUT = T(9, 75.05)   # tama ng espada sa labanos
+RCUT = T(10, 75.05)
 caps = [
     # ---------- HOOK: ang hiwa sa slow-mo
     action("PART 2", 0.05, END(0) - 0.03, "cyan", y=0.08, size=1.1, type_dur=0.12),
@@ -96,7 +96,7 @@ p["emojis"] = []
 cuts = [SEGS[i]["out"] for i in range(2, len(SEGS))]
 p["flashes"] = [
     {"time": 0.0, "type": "white", "duration": 0.15, "zoom": True},
-    {"time": T(0, 75.0), "type": "white", "duration": 0.2, "zoom": True},
+    {"time": T(0, 75.05), "type": "white", "duration": 0.2, "zoom": True},
     {"time": SEGS[1]["out"], "type": "glitch", "duration": 0.35, "zoom": False},
     {"time": CUT, "type": "white", "duration": 0.25, "zoom": True},
     {"time": SEGS[10]["out"], "type": "glitch", "duration": 0.3, "zoom": False},
@@ -133,33 +133,39 @@ p["ending"] = {"start": END(12) + 0.02, "text": "*SAMURAI SPEED*", "emoji": "", 
                "style": "skull", "freeze": True}
 
 S = "sounds/sfx/"
+# SFX = tumutugma lang sa nakikitang galaw (wasiwas, tama, sigaw, rewind). Walang meme/whoosh sa bawat cut.
+WAIT = CUT - SEGS[9]["out"]
 sfx = [
-    (0.0, "impact_boom-bass_01", 1.0), (0.02, "whoosh_burst_01", 0.6),
-    (T(0, 75.0) - 0.15, "whoosh_laser-sweep_01", 0.9), (T(0, 75.0), "impact_crash_01", 0.9),
-    # rewind: ang scrub sound ay nasa source audio na mismo (build_source); dito, maikling glitch sa simula at snap sa paglapag
-    (SEGS[1]["out"], "glitch_static_01", 0.6), (SEGS[1]["out"] - 0.2, "riser_reverse-tone_01", 0.35),
-    (SEGS[2]["out"], "impact_snap_01", 0.9),
-    (T(2, 3.5), "impact_clap_01", 0.7),
-    (SEGS[4]["out"] + 0.1, "whoosh_laser-sweep_01", 0.7),
-    (SEGS[5]["out"] - 0.02, "impact_hit-reverb_01", 0.6),
-    (T(7, 69.6), "ding_chime-sparkle_01", 0.6),
-    (SEGS[8]["out"] - 0.02, "impact_vine-boom_01", 0.9),
-    (CUT - 1.86, "riser_click-build_01", 0.8), (SEGS[9]["out"], "drone_low-fade_01", 0.45),
-    (CUT - 0.12, "whoosh_laser-sweep_01", 0.9), (CUT, "impact_crash_01", 1.0), (CUT, "impact_drone-hit_01", 0.7),
-    (SEGS[10]["out"], "glitch_stutter-hit_01", 0.8),
-    (RCUT - 0.15, "whoosh_laser-sweep_01", 0.9), (RCUT, "impact_boom-bass_01", 1.0), (RCUT, "flash_shimmer_01", 0.7),
-    (SEGS[11]["out"] - 0.02, "whoosh_burst_01", 0.8), (SEGS[11]["out"] + 0.1, "meme_yooo_01", 0.55),
-    (T(11, 78.2), "impact_vine-boom_01", 0.9),
-    (SEGS[12]["out"] - 0.02, "whoosh_burst_01", 0.8), (T(12, 86.1), "impact_boom-bass_01", 1.0),
-    (END(12) - 0.15, "whoosh_deep_01", 0.9), (END(12) + 0.02, "flash_camera-shutter_01", 0.7), (END(12) + 0.2, "impact_long-tail_01", 1.0),
+    # HOOK: slow-mo na wasiwas -> tama
+    (T(0, 74.95) - 0.25, "whoosh_deep_01", 0.8, 0, 0.6),
+    (T(0, 75.05), "impact_snap_01", 0.9, 0, 0),
+    (T(0, 75.05), "impact_boom-bass_01", 0.75, 0, 0),
+    # REWIND: isang reverse whoosh, eksaktong haba ng rewind (ang swell ay tumatapos sa paglapag)
+    (SEGS[1]["out"], "whoosh_reverse_01", 0.75, 1.39 - SEGS[1]["dur"], SEGS[1]["dur"]),
+    # binunot at iwinasiwas ang espada
+    (T(4, 47.25), "whoosh_burst_01", 0.6, 0, 0.5),
+    # WAIT FOR IT: riser na tumatapos mismo sa tama
+    (SEGS[9]["out"], "riser_noise-build_01", 0.6, 2.12 - WAIT, WAIT),
+    # ANG HIWA
+    (T(9, 74.95) - 0.05, "whoosh_burst_01", 0.8, 0, 0.35),
+    (CUT, "impact_snap_01", 1.0, 0, 0),
+    (CUT, "impact_boom-bass_01", 0.9, 0, 0),
+    # INSTANT REPLAY (0.3x): mabagal na wasiwas -> tama
+    (T(10, 74.95) - 0.3, "whoosh_deep_01", 0.8, 0, 0.75),
+    (RCUT, "impact_snap_01", 0.8, 0, 0),
+    (RCUT, "impact_boom-bass_01", 0.8, 0, 0),
+    # "SAMURAI!" na sigaw
+    (T(12, 86.1), "impact_boom-bass_01", 0.7, 0, 0),
+    # skull ending
+    (END(12) - 0.15, "whoosh_deep_01", 0.8, 0, 0),
+    (END(12) + 0.2, "impact_hit-reverb_01", 0.9, 0, 0),
 ]
-for c in cuts:
-    if all(abs(c - t) > 0.3 for t, _, _ in sfx):
-        sfx.append((c - 0.05, "whoosh_soft_01", 0.55))
+# mahinang typing habang tina-type ang action caption (kasinghaba lang ng pag-type)
 for c in caps:
-    if c["style"] == "action" and c["start"] > 2.4 and c["lines"][0][0]["text"] not in ("*SLICED*", "*FIRST"):
-        sfx.append((c["start"], ["typing_keyboard_01", "typing_clicks_01", "typing_digital_01"][len(sfx) % 3], 0.35))
-p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v} for t, f, v in sfx), key=lambda x: x["time"])
+    if c["style"] == "action" and c["start"] > SEGS[2]["out"] - 0.1 and c["lines"][0][0]["text"] not in ("*SLICED*", "*FIRST"):
+        sfx.append((c["start"], "typing_keyboard_01", 0.25, 0, c.get("typeDuration", 0.4)))
+p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v, **({"seek": round(sk, 3)} if sk else {}),
+                    **({"dur": round(d, 3)} if d else {})} for t, f, v, sk, d in sfx), key=lambda x: x["time"])
 
 # ---------- MUSIC: AURA (hyper slowed). 16 s lang ang kanta, kaya inayos:
 # [A: build->drop, pambungad] + [B: buong kanta, tumatama ang drop sa hiwa] + [C: drop section ulit hanggang dulo]

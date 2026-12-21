@@ -1,6 +1,7 @@
 """Samurai Part 2 (I'm a samurai): full 9:16 tracked crop + AI upscale (--hd)."""
 import json, subprocess, sys
-HD = "--hd" in sys.argv  # native 202x360 na crop -> AI upscale (python/upscale.py) -> 1080x1920
+HD = "--hd" in sys.argv
+AUDIO_ONLY = "--audio-only" in sys.argv  # palitan lang ang audio ng existing OUT (walang re-upscale)  # native 202x360 na crop -> AI upscale (python/upscale.py) -> 1080x1920
 SRC = "results/clips/japan_picks/05_Speed_Becomes_A_Samurai.mp4"
 OUT = "raw-videos/Samurai_Part2_cut.mp4"
 CW = 202  # 9:16 na bintana sa 640x360
@@ -38,22 +39,25 @@ for i, (a, b, x0, x1, sp, m, z, yc) in enumerate(SEG):
         fc.append(f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{sp},{crop}[v{i}]")
     if m == "n":
         fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,{A}[a{i}]")
-    elif m == "rev":
-        # totoong rewind sound: ang audio mismo, baligtad + pinabilis (chipmunk scrub), eksaktong haba ng video
-        fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,areverse,aresample=48000,asetrate=192000,aresample=48000,"
-                  f"atempo={sp / 4:.3f},atrim=0:{d:.3f},asetpts=PTS-STARTPTS,volume=14dB,alimiter=limit=0.7,"
-                  f"afade=t=in:d=0.04,afade=t=out:st={d - 0.08:.3f}:d=0.08,{A}[a{i}]")
     else:
         fc.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{d:.3f}[a{i}]")
     cat += f"[v{i}][a{i}]"
     offs.append({"a": a, "b": b, "speed": sp, "mode": m, "out": round(t, 3), "dur": round(d, 3)})
     t += d
 fc.append(f"{cat}concat=n={len(SEG)}:v=1:a=1[v][a]")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
-                "-c:v", "libx264", "-crf", "8" if HD else "16", "-preset", "fast", "-c:a", "aac", "-b:a", "192k",
-                OUT.replace(".mp4", "_lo.mp4") if HD else OUT], check=True)
-if HD:
-    subprocess.run([sys.executable, "python/upscale.py", OUT.replace(".mp4", "_lo.mp4"), OUT], check=True)
+if AUDIO_ONLY:
+    afc = [x for x in fc if not x.startswith("[0:v]")]
+    afc[-1] = "".join(f"[a{i}]" for i in range(len(SEG))) + f"concat=n={len(SEG)}:v=0:a=1[a]"
+    tmp = OUT.replace(".mp4", "_a.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-i", OUT, "-filter_complex", ";".join(afc), "-map", "1:v",
+                    "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", tmp], check=True)
+    import os; os.replace(tmp, OUT)
+else:
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
+                    "-c:v", "libx264", "-crf", "8" if HD else "16", "-preset", "fast", "-c:a", "aac", "-b:a", "192k",
+                    OUT.replace(".mp4", "_lo.mp4") if HD else OUT], check=True)
+    if HD:
+        subprocess.run([sys.executable, "python/upscale.py", OUT.replace(".mp4", "_lo.mp4"), OUT], check=True)
 json.dump(offs, open("results/Samurai_Part2.segs.json", "w"), indent=1)
 for i, o in enumerate(offs): print(i, o)
 print("total", round(t, 2))

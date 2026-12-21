@@ -445,7 +445,7 @@
     },
     {
       "start": 14.701,
-      "end": 15.671,
+      "end": 15.821,
       "y": 0.27,
       "style": "action",
       "typing": true,
@@ -454,19 +454,19 @@
           {
             "text": "*WAIT",
             "start": 14.701,
-            "end": 15.671,
+            "end": 15.821,
             "color": "red"
           },
           {
             "text": "FOR",
             "start": 14.701,
-            "end": 15.671,
+            "end": 15.821,
             "color": "red"
           },
           {
             "text": "IT*",
             "start": 14.701,
-            "end": 15.671,
+            "end": 15.821,
             "color": "red"
           }
         ]
@@ -477,7 +477,7 @@
       "emojiSrc": "emoji/1f440.png"
     },
     {
-      "start": 15.701,
+      "start": 15.851,
       "end": 17.101,
       "y": 0.27,
       "style": "action",
@@ -486,7 +486,7 @@
         [
           {
             "text": "*SLICED*",
-            "start": 15.701,
+            "start": 15.851,
             "end": 17.101,
             "color": "green"
           }
@@ -520,7 +520,7 @@
       "typeDuration": 0.3
     },
     {
-      "start": 18.434,
+      "start": 18.934,
       "end": 20.718,
       "y": 0.62,
       "style": "action",
@@ -529,13 +529,13 @@
         [
           {
             "text": "*FIRST",
-            "start": 18.434,
+            "start": 18.934,
             "end": 20.718,
             "color": "green"
           },
           {
             "text": "TRY*",
-            "start": 18.434,
+            "start": 18.934,
             "end": 20.718,
             "color": "green"
           }
@@ -543,7 +543,7 @@
       ],
       "size": 1.35,
       "emoji": "🤯",
-      "emojiAt": 18.634,
+      "emojiAt": 19.134,
       "typeDuration": 0.2,
       "emojiSrc": "emoji/1f92f.png"
     },
@@ -647,7 +647,7 @@
       "zoom": true
     },
     {
-      "time": 0.8,
+      "time": 0.9,
       "type": "white",
       "duration": 0.2,
       "zoom": true
@@ -707,7 +707,7 @@
       "zoom": true
     },
     {
-      "time": 15.701,
+      "time": 15.851,
       "type": "white",
       "duration": 0.25,
       "zoom": true
@@ -719,7 +719,7 @@
       "zoom": false
     },
     {
-      "time": 18.434,
+      "time": 18.934,
       "type": "white",
       "duration": 0.3,
       "zoom": true
@@ -801,7 +801,7 @@
     },
     {
       "start": 14.701,
-      "end": 15.681000000000001,
+      "end": 15.831000000000001,
       "scale": 1.1,
       "x": 0.5,
       "y": 0.45
@@ -845,7 +845,7 @@
     },
     {
       "start": 14.701,
-      "end": 15.701,
+      "end": 15.851,
       "color": "red",
       "strength": 0.18
     },
@@ -870,194 +870,123 @@
   ],
   "sfx": [
     {
-      "time": 0.0,
-      "file": "sounds/sfx/impact_boom-bass_01.wav",
-      "volume": 1.0
+      "time": 0.45,
+      "file": "sounds/sfx/whoosh_deep_01.wav",
+      "volume": 0.8,
+      "dur": 0.6
     },
     {
-      "time": 0.02,
-      "file": "sounds/sfx/whoosh_burst_01.wav",
-      "volume": 0.6
-    },
-    {
-      "time": 0.65,
-      "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
-      "volume": 0.9
-    },
-    {
-      "time": 0.8,
-      "file": "sounds/sfx/impact_crash_01.wav",
-      "volume": 0.9
-    },
-    {
-      "time": 1.6,
-      "file": "sounds/sfx/riser_reverse-tone_01.wav",
-      "volume": 0.35
-    },
-    {
-      "time": 1.8,
-      "file": "sounds/sfx/glitch_static_01.wav",
-      "volume": 0.6
-    },
-    {
-      "time": 2.701,
+      "time": 0.9,
       "file": "sounds/sfx/impact_snap_01.wav",
       "volume": 0.9
     },
     {
+      "time": 0.9,
+      "file": "sounds/sfx/impact_boom-bass_01.wav",
+      "volume": 0.75
+    },
+    {
+      "time": 1.8,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.489,
+      "dur": 0.901
+    },
+    {
       "time": 2.731,
-      "file": "sounds/sfx/typing_digital_01.wav",
-      "volume": 0.35
-    },
-    {
-      "time": 3.001,
-      "file": "sounds/sfx/impact_clap_01.wav",
-      "volume": 0.7
-    },
-    {
-      "time": 3.751,
-      "file": "sounds/sfx/whoosh_soft_01.wav",
-      "volume": 0.55
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.25,
+      "dur": 0.3
     },
     {
       "time": 4.931,
       "file": "sounds/sfx/typing_keyboard_01.wav",
-      "volume": 0.35
+      "volume": 0.25,
+      "dur": 0.35
     },
     {
-      "time": 5.001,
-      "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
-      "volume": 0.7
-    },
-    {
-      "time": 6.681,
-      "file": "sounds/sfx/impact_hit-reverb_01.wav",
-      "volume": 0.6
-    },
-    {
-      "time": 8.351,
-      "file": "sounds/sfx/whoosh_soft_01.wav",
-      "volume": 0.55
+      "time": 5.551,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.6,
+      "dur": 0.5
     },
     {
       "time": 8.431,
-      "file": "sounds/sfx/typing_clicks_01.wav",
-      "volume": 0.35
-    },
-    {
-      "time": 10.351,
-      "file": "sounds/sfx/whoosh_soft_01.wav",
-      "volume": 0.55
-    },
-    {
-      "time": 12.101,
-      "file": "sounds/sfx/ding_chime-sparkle_01.wav",
-      "volume": 0.6
-    },
-    {
-      "time": 12.981,
-      "file": "sounds/sfx/impact_vine-boom_01.wav",
-      "volume": 0.9
-    },
-    {
-      "time": 13.841,
-      "file": "sounds/sfx/riser_click-build_01.wav",
-      "volume": 0.8
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.25,
+      "dur": 0.3
     },
     {
       "time": 14.701,
-      "file": "sounds/sfx/drone_low-fade_01.wav",
-      "volume": 0.45
+      "file": "sounds/sfx/riser_noise-build_01.wav",
+      "volume": 0.6,
+      "seek": 0.97,
+      "dur": 1.15
     },
     {
       "time": 14.701,
-      "file": "sounds/sfx/typing_digital_01.wav",
-      "volume": 0.35
-    },
-    {
-      "time": 15.581,
-      "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
-      "volume": 0.9
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.25,
+      "dur": 0.3
     },
     {
       "time": 15.701,
-      "file": "sounds/sfx/impact_crash_01.wav",
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.8,
+      "dur": 0.35
+    },
+    {
+      "time": 15.851,
+      "file": "sounds/sfx/impact_snap_01.wav",
       "volume": 1.0
     },
     {
-      "time": 15.701,
-      "file": "sounds/sfx/impact_drone-hit_01.wav",
-      "volume": 0.7
-    },
-    {
-      "time": 17.101,
-      "file": "sounds/sfx/glitch_stutter-hit_01.wav",
-      "volume": 0.8
+      "time": 15.851,
+      "file": "sounds/sfx/impact_boom-bass_01.wav",
+      "volume": 0.9
     },
     {
       "time": 17.101,
       "file": "sounds/sfx/typing_keyboard_01.wav",
-      "volume": 0.35
+      "volume": 0.25,
+      "dur": 0.3
     },
     {
-      "time": 18.284,
-      "file": "sounds/sfx/whoosh_laser-sweep_01.wav",
-      "volume": 0.9
+      "time": 18.301,
+      "file": "sounds/sfx/whoosh_deep_01.wav",
+      "volume": 0.8,
+      "dur": 0.75
     },
     {
-      "time": 18.434,
+      "time": 18.934,
+      "file": "sounds/sfx/impact_snap_01.wav",
+      "volume": 0.8
+    },
+    {
+      "time": 18.934,
       "file": "sounds/sfx/impact_boom-bass_01.wav",
-      "volume": 1.0
-    },
-    {
-      "time": 18.434,
-      "file": "sounds/sfx/flash_shimmer_01.wav",
-      "volume": 0.7
-    },
-    {
-      "time": 20.748,
-      "file": "sounds/sfx/whoosh_burst_01.wav",
       "volume": 0.8
     },
     {
       "time": 20.798,
-      "file": "sounds/sfx/typing_clicks_01.wav",
-      "volume": 0.35
-    },
-    {
-      "time": 20.868,
-      "file": "sounds/sfx/meme_yooo_01.wav",
-      "volume": 0.55
-    },
-    {
-      "time": 22.668,
-      "file": "sounds/sfx/impact_vine-boom_01.wav",
-      "volume": 0.9
-    },
-    {
-      "time": 23.648,
-      "file": "sounds/sfx/whoosh_burst_01.wav",
-      "volume": 0.8
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.25,
+      "dur": 0.35
     },
     {
       "time": 24.568,
       "file": "sounds/sfx/impact_boom-bass_01.wav",
-      "volume": 1.0
+      "volume": 0.7
     },
     {
       "time": 27.018,
       "file": "sounds/sfx/whoosh_deep_01.wav",
-      "volume": 0.9
-    },
-    {
-      "time": 27.188,
-      "file": "sounds/sfx/flash_camera-shutter_01.wav",
-      "volume": 0.7
+      "volume": 0.8
     },
     {
       "time": 27.368,
-      "file": "sounds/sfx/impact_long-tail_01.wav",
-      "volume": 1.0
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.9
     }
   ],
   "music": {

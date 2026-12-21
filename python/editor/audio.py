@@ -52,7 +52,14 @@ def mix_audio(plan: dict, video: Path, out: Path) -> Path:
     for i, s in enumerate(plan.get("sfx", [])):
         inputs += ["-i", str(ROOT / s["file"])]
         ms = int(s["time"] * 1000)
-        filters.append(f"[{idx}:a]aresample=48000,volume={s.get('volume', 0.8)},adelay={ms}|{ms}[s{i}]")
+        # opsyonal: "seek" (simula sa loob ng file) at "dur" (putulin + mabilis na fade) para eksakto sa eksena
+        cut = ""
+        if s.get("seek") or s.get("dur"):
+            a0 = s.get("seek", 0.0)
+            cut = f"atrim={a0}" + (f":{a0 + s['dur']}" if s.get("dur") else "") + ",asetpts=PTS-STARTPTS,"
+            if s.get("dur"):
+                cut += f"afade=t=out:st={max(s['dur'] - 0.06, 0)}:d=0.06,"
+        filters.append(f"[{idx}:a]{cut}aresample=48000,volume={s.get('volume', 0.8)},adelay={ms}|{ms}[s{i}]")
         mix.append(f"[s{i}]")
         idx += 1
 
