@@ -45,10 +45,10 @@ Would you have paid for it too? 🥹 yes or no 👇
 | 1.6–2.5 | Rewind: *2 MINUTES EARLIER* (isang reverse whoosh na eksaktong haba) |
 | 2.5–13.2 | Sa kotse: *DRIVER WANTS HIS INFO* 😠, "HE HAS TO GIVE HIM HIS NUMBER", Speed: "LET ME GET OUT… BRO, IT'S A KID", "HE ACCIDENTALLY HIT THE CAR" |
 | 13.2–23.5 | Sa labas: label at arrow na **12 YEAR OLD KID**, "IT'S OKAY, NO PROBLEM" 🫶, "DRIVER, IT'S OKAY… I WILL PAY" 💰 (green tint), "YOU GOOD" |
-| 23.5–27.3 | CLIMAX + music drop: "TELL THAT DRIVER I'LL PAY FOR IT", "IT AIN'T THAT SERIOUS", "JUST WATCH YOUR BIKE BRO" |
+| 23.5–27.3 | CLIMAX + pasok ng chorus: "TELL THAT DRIVER I'LL PAY FOR IT", "IT AIN'T THAT SERIOUS", "JUST WATCH YOUR BIKE BRO" |
 | 27.3–32.9 | "BE CAREFUL" 🥹 (pink tint), *W SPEED* 🩷 (nakangiti sa camera), "THERE'S NO MARK ON THE CAR" |
 | 32.9–34.5 | Sa kotse: "HE'S 12 YEARS OLD" 🥹 |
-| 34.5–36.9 | Ending: freeze + *SPEED FOR A REASON* 🫡, music drop ulit |
+| 34.5–36.9 | Ending: freeze + *SPEED FOR A REASON* 🫡 (chorus pa rin) |
 
 **Music:** "Headlights" (slowed) ni Alok at Alan Walker feat. KIDDO (`background-music/10_emotional_headlights-slowed.mp3`, upload ng user). Ang chorus (32.95 s ng kanta) ay tumatama sa "I'LL PAY FOR IT", tuloy-tuloy hanggang ending. Mahina habang nagsasalita si Speed (duck 0.4).
 
