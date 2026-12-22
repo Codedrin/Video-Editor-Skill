@@ -45,3 +45,6 @@ Unahin ang ⭐⭐⭐, at salitan ang samurai at Jamal: 04+05, 10, 06, 19, 14, 20
 
 ## 21. Speed_Pays_For_Kids_Bike_Crash (5:03:55–5:06:35) · wholesome
 Nakabangga sa kotse ang isang 12 taong gulang na naka-bike. Gusto ng driver ang info ng bata, pero sabi ni Speed: "It's a kid… I'll pay for it, it ain't that serious, just be careful." Na-edit na: `results/Speed_Helps_Kid.mp4`.
+
+## 15. Bro_Became_A_Fabric_Expert · comedy
+Na-edit na: `results/Fabric_Expert.mp4` (style ng ref "Bro leaked his secret game": captions na may kulay, color/B&W flash, skull ending 😭).

@@ -1,0 +1,1124 @@
+{
+  "name": "Fabric_Expert",
+  "video": "work/Fabric_Expert/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 29.267,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 3.61,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*FABRIC",
+            "start": 0.05,
+            "end": 3.61,
+            "color": "yellow"
+          },
+          {
+            "text": "EXPERT*",
+            "start": 0.05,
+            "end": 3.61,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.1,
+      "emoji": "🤓",
+      "emojiAt": 0.3,
+      "typeDuration": 0.25,
+      "emojiSrc": "emoji/1f913.png"
+    },
+    {
+      "start": 0.0,
+      "end": 0.54,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 0.0,
+            "end": 0.54,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "PATCH",
+            "start": 0.17,
+            "end": 0.54,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 0.54,
+      "end": 1.96,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GOES",
+            "start": 0.54,
+            "end": 1.96,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 0.865,
+            "end": 1.96,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "AROUND",
+            "start": 1.19,
+            "end": 1.96,
+            "color": "white"
+          },
+          {
+            "text": "LIKE",
+            "start": 1.515,
+            "end": 1.96,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.96,
+      "end": 2.7,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "$500",
+            "start": 1.96,
+            "end": 2.7,
+            "color": "green"
+          }
+        ]
+      ],
+      "size": 1.5
+    },
+    {
+      "start": 2.7,
+      "end": 3.61,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "ON",
+            "start": 2.7,
+            "end": 3.61,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 2.913,
+            "end": 3.61,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MARKET",
+            "start": 3.127,
+            "end": 3.61,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.64,
+      "end": 4.551,
+      "y": 0.5,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*1",
+            "start": 3.64,
+            "end": 4.551,
+            "color": "white"
+          },
+          {
+            "text": "MINUTE",
+            "start": 3.64,
+            "end": 4.551,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER*",
+            "start": 3.64,
+            "end": 4.551,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 4.551,
+      "end": 5.871,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "DO",
+            "start": 4.551,
+            "end": 5.871,
+            "color": "white"
+          },
+          {
+            "text": "YOU",
+            "start": 4.767,
+            "end": 5.871,
+            "color": "white"
+          },
+          {
+            "text": "SEE",
+            "start": 4.983,
+            "end": 5.871,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THIS",
+            "start": 5.199,
+            "end": 5.871,
+            "color": "white"
+          },
+          {
+            "text": "PATTERN",
+            "start": 5.415,
+            "end": 5.871,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.871,
+      "end": 6.381,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "RIGHT",
+            "start": 5.871,
+            "end": 6.381,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HERE?",
+            "start": 6.051,
+            "end": 6.381,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.401,
+      "end": 7.181,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 6.401,
+            "end": 7.181,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 6.546,
+            "end": 7.181,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "REALLY",
+            "start": 6.691,
+            "end": 7.181,
+            "color": "white"
+          },
+          {
+            "text": "RARE",
+            "start": 6.836,
+            "end": 7.181,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.201,
+      "end": 9.061,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 7.201,
+            "end": 9.061,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 7.493,
+            "end": 9.061,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 7.785,
+            "end": 9.061,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "TAKINA",
+            "start": 8.077,
+            "end": 9.061,
+            "color": "magenta"
+          },
+          {
+            "text": "PATTERN",
+            "start": 8.369,
+            "end": 9.061,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🧐",
+      "emojiAt": 7.961,
+      "emojiSrc": "emoji/1f9d0.png"
+    },
+    {
+      "start": 9.081,
+      "end": 11.181,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "IT'S",
+            "start": 9.081,
+            "end": 11.181,
+            "color": "white"
+          },
+          {
+            "text": "NEVER",
+            "start": 9.445,
+            "end": 11.181,
+            "color": "red"
+          },
+          {
+            "text": "SEEN",
+            "start": 9.809,
+            "end": 11.181,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ANYWHERE",
+            "start": 10.173,
+            "end": 11.181,
+            "color": "white"
+          },
+          {
+            "text": "ELSE",
+            "start": 10.537,
+            "end": 11.181,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.181,
+      "end": 12.001,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BUT",
+            "start": 11.181,
+            "end": 12.001,
+            "color": "white"
+          },
+          {
+            "text": "IN",
+            "start": 11.354,
+            "end": 12.001,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JAPAN",
+            "start": 11.528,
+            "end": 12.001,
+            "color": "red"
+          }
+        ]
+      ],
+      "emoji": "🏯",
+      "emojiAt": 11.741,
+      "emojiSrc": "emoji/1f3ef.png"
+    },
+    {
+      "start": 12.021,
+      "end": 13.951,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 12.021,
+            "end": 13.951,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 12.247,
+            "end": 13.951,
+            "color": "white"
+          },
+          {
+            "text": "LIKE",
+            "start": 12.472,
+            "end": 13.951,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 12.698,
+            "end": 13.951,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MOST",
+            "start": 12.924,
+            "end": 13.951,
+            "color": "white"
+          },
+          {
+            "text": "FLEXIBLE",
+            "start": 13.15,
+            "end": 13.951,
+            "color": "yellow"
+          },
+          {
+            "text": "ONE",
+            "start": 13.375,
+            "end": 13.951,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.951,
+      "end": 14.491,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 13.951,
+            "end": 14.491,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "PATCH",
+            "start": 14.121,
+            "end": 14.491,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.491,
+      "end": 15.911,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GOES",
+            "start": 14.491,
+            "end": 15.911,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 14.816,
+            "end": 15.911,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "AROUND",
+            "start": 15.141,
+            "end": 15.911,
+            "color": "white"
+          },
+          {
+            "text": "LIKE",
+            "start": 15.466,
+            "end": 15.911,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.911,
+      "end": 16.651,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "$500",
+            "start": 15.911,
+            "end": 16.651,
+            "color": "green"
+          }
+        ]
+      ],
+      "size": 1.5,
+      "emoji": "💰",
+      "emojiAt": 16.091,
+      "emojiSrc": "emoji/1f4b0.png"
+    },
+    {
+      "start": 16.651,
+      "end": 17.591,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "ON",
+            "start": 16.651,
+            "end": 17.591,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 16.864,
+            "end": 17.591,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MARKET",
+            "start": 17.078,
+            "end": 17.591,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.611,
+      "end": 19.131,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THE",
+            "start": 17.611,
+            "end": 19.131,
+            "color": "white"
+          },
+          {
+            "text": "TEXAS",
+            "start": 18.018,
+            "end": 19.131,
+            "color": "yellow"
+          }
+        ],
+        [
+          {
+            "text": "STAPLE",
+            "start": 18.424,
+            "end": 19.131,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🤠",
+      "emojiAt": 18.131,
+      "emojiSrc": "emoji/1f920.png"
+    },
+    {
+      "start": 19.131,
+      "end": 19.731,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "RIGHT",
+            "start": 19.131,
+            "end": 19.731,
+            "color": "white"
+          },
+          {
+            "text": "HERE",
+            "start": 19.291,
+            "end": 19.731,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "WOW",
+            "start": 19.451,
+            "end": 19.731,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.751,
+      "end": 20.431,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "DON'T",
+            "start": 19.751,
+            "end": 20.431,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "CHAT",
+            "start": 19.991,
+            "end": 20.431,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.431,
+      "end": 21.931,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "DID",
+            "start": 20.431,
+            "end": 21.931,
+            "color": "white"
+          },
+          {
+            "text": "Y'ALL",
+            "start": 20.602,
+            "end": 21.931,
+            "color": "white"
+          },
+          {
+            "text": "KNOW",
+            "start": 20.774,
+            "end": 21.931,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THE",
+            "start": 20.945,
+            "end": 21.931,
+            "color": "white"
+          },
+          {
+            "text": "SYMBOL",
+            "start": 21.117,
+            "end": 21.931,
+            "color": "magenta"
+          },
+          {
+            "text": "OF",
+            "start": 21.288,
+            "end": 21.931,
+            "color": "white"
+          },
+          {
+            "text": "LIFE?",
+            "start": 21.46,
+            "end": 21.931,
+            "color": "magenta"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.951,
+      "end": 22.851,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 21.951,
+            "end": 22.851,
+            "color": "white"
+          },
+          {
+            "text": "ONE",
+            "start": 22.131,
+            "end": 22.851,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "RIGHT",
+            "start": 22.311,
+            "end": 22.851,
+            "color": "white"
+          },
+          {
+            "text": "HERE",
+            "start": 22.491,
+            "end": 22.851,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.851,
+      "end": 23.911,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THE",
+            "start": 22.851,
+            "end": 23.911,
+            "color": "white"
+          },
+          {
+            "text": "SYMBOL",
+            "start": 23.066,
+            "end": 23.911,
+            "color": "magenta"
+          }
+        ],
+        [
+          {
+            "text": "OF",
+            "start": 23.281,
+            "end": 23.911,
+            "color": "white"
+          },
+          {
+            "text": "LIFE",
+            "start": 23.496,
+            "end": 23.911,
+            "color": "magenta"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.911,
+      "end": 24.351,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "MEANS...",
+            "start": 23.911,
+            "end": 24.351,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 24.351,
+      "end": 25.811,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THE",
+            "start": 24.351,
+            "end": 25.811,
+            "color": "white"
+          },
+          {
+            "text": "SYMBOL",
+            "start": 24.676,
+            "end": 25.811,
+            "color": "magenta"
+          }
+        ],
+        [
+          {
+            "text": "OF",
+            "start": 25.001,
+            "end": 25.811,
+            "color": "white"
+          },
+          {
+            "text": "LIFE",
+            "start": 25.326,
+            "end": 25.811,
+            "color": "magenta"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 25.811,
+      "end": 26.521,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "IF",
+            "start": 25.811,
+            "end": 26.521,
+            "color": "white"
+          },
+          {
+            "text": "YOU",
+            "start": 25.921,
+            "end": 26.521,
+            "color": "white"
+          },
+          {
+            "text": "KNOW",
+            "start": 26.031,
+            "end": 26.521,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "WHAT",
+            "start": 26.141,
+            "end": 26.521,
+            "color": "white"
+          },
+          {
+            "text": "I",
+            "start": 26.251,
+            "end": 26.521,
+            "color": "white"
+          },
+          {
+            "text": "MEAN",
+            "start": 26.361,
+            "end": 26.521,
+            "color": "yellow"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 1.96,
+      "type": "green",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 3.64,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 4.551,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 6.381,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 7.181,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 7.941,
+      "type": "yellow",
+      "duration": 0.22,
+      "zoom": false
+    },
+    {
+      "time": 9.061,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 12.001,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 13.261,
+      "type": "yellow",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 13.951,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 14.491,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 15.911,
+      "type": "green",
+      "duration": 0.25,
+      "zoom": true
+    },
+    {
+      "time": 17.591,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 19.611,
+      "type": "white",
+      "duration": 0.12,
+      "zoom": false
+    },
+    {
+      "time": 21.931,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 23.911,
+      "type": "bw",
+      "duration": 0.4399999999999977,
+      "zoom": false
+    },
+    {
+      "time": 26.521,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    }
+  ],
+  "arrows": [],
+  "circles": [
+    {
+      "start": 0.05,
+      "end": 0.54,
+      "keyframes": [
+        {
+          "t": 0.0,
+          "x": 0.33,
+          "y": 0.47
+        }
+      ],
+      "size": 0.24,
+      "color": "red"
+    },
+    {
+      "start": 14.001000000000001,
+      "end": 14.491,
+      "keyframes": [
+        {
+          "t": 13.951,
+          "x": 0.33,
+          "y": 0.47
+        }
+      ],
+      "size": 0.24,
+      "color": "red"
+    }
+  ],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 1.96,
+      "end": 2.7,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 15.911,
+      "end": 16.651,
+      "scale": 1.15,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 24.351,
+      "end": 26.521,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.4
+    }
+  ],
+  "ending": {
+    "start": 26.641,
+    "text": "*BRO MADE IT ALL UP*",
+    "emoji": "😭",
+    "color": "#FF3B3B",
+    "style": "skull",
+    "freeze": true,
+    "src": "emoji/1f62d.png"
+  },
+  "tints": [
+    {
+      "start": 3.64,
+      "end": 4.551,
+      "color": "cyan",
+      "strength": 0.35
+    },
+    {
+      "start": 15.911,
+      "end": 16.651,
+      "color": "green",
+      "strength": 0.18
+    }
+  ],
+  "sfx": [
+    {
+      "time": 1.96,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 3.64,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.479,
+      "dur": 0.911
+    },
+    {
+      "time": 15.911,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 23.011,
+      "file": "sounds/sfx/riser_reverse-tone_01.wav",
+      "volume": 0.35,
+      "dur": 0.9
+    },
+    {
+      "time": 23.911,
+      "file": "sounds/sfx/impact_drone-hit_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 26.641,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.75
+    }
+  ],
+  "music": {
+    "file": "background-music/06_flex_cool-chill_94bpm.mp3",
+    "loop": true,
+    "start": 1.089,
+    "volume": 0.684,
+    "duck": 0.5,
+    "name": "Cool chill flex"
+  },
+  "sceneCuts": [
+    12.0,
+    17.6,
+    19.733,
+    21.967,
+    26.567
+  ]
+}
