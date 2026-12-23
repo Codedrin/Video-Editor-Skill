@@ -69,7 +69,7 @@
     },
     {
       "start": 0.54,
-      "end": 1.96,
+      "end": 1.94,
       "y": 0.62,
       "style": "normal",
       "lines": [
@@ -77,13 +77,13 @@
           {
             "text": "GOES",
             "start": 0.54,
-            "end": 1.96,
+            "end": 1.94,
             "color": "white"
           },
           {
             "text": "FOR",
             "start": 0.865,
-            "end": 1.96,
+            "end": 1.94,
             "color": "white"
           }
         ],
@@ -91,13 +91,13 @@
           {
             "text": "AROUND",
             "start": 1.19,
-            "end": 1.96,
+            "end": 1.94,
             "color": "white"
           },
           {
             "text": "LIKE",
             "start": 1.515,
-            "end": 1.96,
+            "end": 1.94,
             "color": "white"
           }
         ]
@@ -329,7 +329,7 @@
     },
     {
       "start": 9.081,
-      "end": 11.181,
+      "end": 10.801,
       "y": 0.62,
       "style": "normal",
       "lines": [
@@ -337,33 +337,33 @@
           {
             "text": "IT'S",
             "start": 9.081,
-            "end": 11.181,
+            "end": 10.801,
             "color": "white"
           },
           {
             "text": "NEVER",
-            "start": 9.445,
-            "end": 11.181,
+            "start": 9.405,
+            "end": 10.801,
             "color": "red"
           },
           {
             "text": "SEEN",
-            "start": 9.809,
-            "end": 11.181,
+            "start": 9.729,
+            "end": 10.801,
             "color": "white"
           }
         ],
         [
           {
             "text": "ANYWHERE",
-            "start": 10.173,
-            "end": 11.181,
+            "start": 10.053,
+            "end": 10.801,
             "color": "white"
           },
           {
             "text": "ELSE",
-            "start": 10.537,
-            "end": 11.181,
+            "start": 10.377,
+            "end": 10.801,
             "color": "white"
           }
         ]
@@ -482,7 +482,7 @@
     },
     {
       "start": 14.491,
-      "end": 15.911,
+      "end": 15.891,
       "y": 0.62,
       "style": "normal",
       "lines": [
@@ -490,13 +490,13 @@
           {
             "text": "GOES",
             "start": 14.491,
-            "end": 15.911,
+            "end": 15.891,
             "color": "white"
           },
           {
             "text": "FOR",
             "start": 14.816,
-            "end": 15.911,
+            "end": 15.891,
             "color": "white"
           }
         ],
@@ -504,13 +504,13 @@
           {
             "text": "AROUND",
             "start": 15.141,
-            "end": 15.911,
+            "end": 15.891,
             "color": "white"
           },
           {
             "text": "LIKE",
             "start": 15.466,
-            "end": 15.911,
+            "end": 15.891,
             "color": "white"
           }
         ]
@@ -709,7 +709,7 @@
     },
     {
       "start": 21.951,
-      "end": 22.851,
+      "end": 22.871,
       "y": 0.62,
       "style": "normal",
       "lines": [
@@ -717,13 +717,13 @@
           {
             "text": "THIS",
             "start": 21.951,
-            "end": 22.851,
+            "end": 22.871,
             "color": "white"
           },
           {
             "text": "ONE",
             "start": 22.131,
-            "end": 22.851,
+            "end": 22.871,
             "color": "white"
           }
         ],
@@ -731,20 +731,20 @@
           {
             "text": "RIGHT",
             "start": 22.311,
-            "end": 22.851,
+            "end": 22.871,
             "color": "white"
           },
           {
             "text": "HERE",
             "start": 22.491,
-            "end": 22.851,
+            "end": 22.871,
             "color": "white"
           }
         ]
       ]
     },
     {
-      "start": 22.851,
+      "start": 22.871,
       "end": 23.911,
       "y": 0.62,
       "style": "normal",
@@ -752,13 +752,13 @@
         [
           {
             "text": "THE",
-            "start": 22.851,
+            "start": 22.871,
             "end": 23.911,
             "color": "white"
           },
           {
             "text": "SYMBOL",
-            "start": 23.066,
+            "start": 23.081,
             "end": 23.911,
             "color": "magenta"
           }
@@ -766,13 +766,13 @@
         [
           {
             "text": "OF",
-            "start": 23.281,
+            "start": 23.291,
             "end": 23.911,
             "color": "white"
           },
           {
             "text": "LIFE",
-            "start": 23.496,
+            "start": 23.501,
             "end": 23.911,
             "color": "magenta"
           }
@@ -933,6 +933,12 @@
       "zoom": false
     },
     {
+      "time": 10.801,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
       "time": 12.001,
       "type": "white",
       "duration": 0.07,
@@ -975,7 +981,19 @@
       "zoom": false
     },
     {
+      "time": 20.431,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
       "time": 21.931,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 22.871,
       "type": "white",
       "duration": 0.07,
       "zoom": false
@@ -1001,11 +1019,11 @@
       "keyframes": [
         {
           "t": 0.0,
-          "x": 0.33,
-          "y": 0.47
+          "x": 0.5,
+          "y": 0.52
         }
       ],
-      "size": 0.24,
+      "size": 0.22,
       "color": "red"
     },
     {
@@ -1014,11 +1032,37 @@
       "keyframes": [
         {
           "t": 13.951,
-          "x": 0.33,
-          "y": 0.47
+          "x": 0.5,
+          "y": 0.52
         }
       ],
-      "size": 0.24,
+      "size": 0.22,
+      "color": "red"
+    },
+    {
+      "start": 4.601,
+      "end": 6.381,
+      "keyframes": [
+        {
+          "t": 4.551,
+          "x": 0.48,
+          "y": 0.5
+        }
+      ],
+      "size": 0.22,
+      "color": "red"
+    },
+    {
+      "start": 21.981,
+      "end": 22.871,
+      "keyframes": [
+        {
+          "t": 21.931,
+          "x": 0.42,
+          "y": 0.45
+        }
+      ],
+      "size": 0.22,
       "color": "red"
     }
   ],
@@ -1107,18 +1151,26 @@
     }
   ],
   "music": {
-    "file": "background-music/06_flex_cool-chill_94bpm.mp3",
+    "file": "background-music/07_sigma_calm-cold_100bpm.mp3",
     "loop": true,
-    "start": 1.089,
-    "volume": 0.684,
-    "duck": 0.5,
-    "name": "Cool chill flex"
+    "start": 0.0,
+    "volume": 1.0,
+    "duck": 0.55,
+    "name": "Sigma aura moment (calm)"
   },
   "sceneCuts": [
+    1.933,
+    3.633,
+    6.4,
+    7.2,
+    9.067,
+    10.8,
     12.0,
+    15.9,
     17.6,
     19.733,
-    21.967,
+    20.467,
+    22.9,
     26.567
   ]
 }

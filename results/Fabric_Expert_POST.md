@@ -41,7 +41,7 @@ Would you pay $500 for this patch? 😭 yes or no 👇
 - Huwag galawin ang video sa loob ng 24–48 oras pagka-post.
 
 ## Edit breakdown
-**Layout:** full 9:16, at nakasunod ang crop sa mukha ni Speed. May pan mula sa kamay na tumuturo sa patch papunta sa mukha.
+**Layout:** full 9:16. **Ang tela ang bida:** tuwing pinag-uusapan ang pattern o patch, nakatutok ang crop sa tela at sa guwantes na tumuturo, at may pulang bilog sa tinuturo. Sa mukha lang tumatalon ang crop sa mga reaction ("$500", "really rare", "but in Japan", "MEANS…", at sa smirk sa dulo).
 
 | Oras | Nangyayari |
 |---|---|
@@ -49,12 +49,12 @@ Would you pay $500 for this patch? 😭 yes or no 👇
 | 3.6–4.6 | Rewind: *1 MINUTE EARLIER* (isang reverse whoosh na eksaktong haba) |
 | 4.6–12.0 | "DO YOU SEE THIS PATTERN RIGHT HERE?", "THIS IS REALLY RARE", "THIS IS THE **TAKINA** PATTERN" 🧐 (yellow flash), "IT'S NEVER SEEN ANYWHERE ELSE BUT IN JAPAN" 🏯 |
 | 12.0–14.0 | "THIS IS LIKE THE MOST **FLEXIBLE** ONE" (yellow flash) |
-| 14.0–17.6 | "THIS PATCH GOES FOR AROUND LIKE **$500**" 💰 (green flash, kasabay ng music drop) |
+| 14.0–17.6 | "THIS PATCH GOES FOR AROUND LIKE **$500**" 💰 (green flash) |
 | 17.6–19.7 | "THE **TEXAS** STAPLE" 🤠, "RIGHT HERE… WOW" |
 | 19.7–26.5 | "DON'T CHAT. DID Y'ALL KNOW THE SYMBOL OF LIFE?" → "THE SYMBOL OF LIFE… **MEANS…**" (B&W pause) → "THE SYMBOL OF LIFE, IF YOU KNOW WHAT I MEAN" |
 | 26.5–29.3 | Cut sa smirk ni Speed sa camera, tapos skull ending na *BRO MADE IT ALL UP* 😭 |
 
-**Music:** "Cool chill flex" (`background-music/06_flex_cool-chill_94bpm.mp3`). Hindi pa ito nagagamit sa ibang video. Chill na background habang nag-e-"explain" si Speed, at ang drop ay tumatama sa "$500" ng kuwento. Mahina ito habang nagsasalita si Speed (duck 0.5).
+**Music:** "Sigma aura moment (calm)" (`background-music/07_sigma_calm-cold_100bpm.mp3`). Hindi pa ito nagagamit sa ibang video, at pinalitan nito ang 06 ayon sa user. Chill at deadpan ang vibe, bagay sa kumpiyansang "expert" na puro imbento. Tuloy-tuloy ito (loop) at mahina habang nagsasalita si Speed (duck 0.55).
 
 **SFX (sa reveal at aksyon lang):**
 - reverse whoosh sa rewind;

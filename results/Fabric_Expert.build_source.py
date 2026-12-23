@@ -8,20 +8,26 @@ OUT = "raw-videos/Fabric_Expert_cut.mp4"
 CW = 202
 # (start, end, x_start, x_end, speed, mode, zoom, y_center)  mode: n=normal, rev=rewind, m=normal pero walang tunog
 SEG = [
-    (51.66, 52.2, 0.36, 0.36, 1, "n", 1.0, 0.5),     # 0 HOOK: "this patch" (ipakita ang patch / kamay)
-    (52.2, 55.3, 0.84, 0.74, 1, "n", 1.0, 0.5),      # 1 HOOK: goes for around like five hundred dollars on the market
-    (5.2, 55.3, 0.72, 0.72, 55, "rev", 1.0, 0.5),    # 2 rewind (~0.9 s)
-    (5.22, 7.05, 0.40, 0.84, 1, "n", 1.0, 0.5),      # 3 do you see this pattern right here? (kamay -> mukha)
-    (8.5, 9.3, 0.72, 0.72, 1, "n", 1.0, 0.5),        # 4 this is really rare
-    (9.72, 11.6, 0.66, 0.68, 1, "n", 1.0, 0.5),      # 5 this is the takina pattern
-    (17.86, 20.8, 0.72, 0.70, 1, "n", 1.15, 0.45),   # 6 it's never seen anywhere else but in Japan
-    (34.7, 36.65, 0.76, 0.80, 1, "n", 1.0, 0.5),    # 7 this is like the most flexible one
-    (51.66, 52.2, 0.36, 0.36, 1, "n", 1.0, 0.5),     # 8 "this patch" (patch)
-    (52.2, 55.3, 0.84, 0.74, 1, "n", 1.0, 0.5),      # 9 goes for around like $500 on the market
-    (62.36, 64.5, 0.55, 0.80, 1, "n", 1.0, 0.5),     # 10 the Texas staple right here. Wow.
-    (79.1, 81.3, 0.70, 0.84, 1, "n", 1.0, 0.5),      # 11 don't chat. did y'all know the symbol of life, right?
-    (81.86, 86.45, 0.64, 0.80, 1, "n", 1.0, 0.5),  # 12 this one right here the symbol of life MEANS the symbol of life if you know what I mean
-    (8.6, 8.9, 0.72, 0.72, 1, "m", 1.15, 0.45),      # 13 smirk sa camera (naka-mute) -> freeze ending
+    # F = nakatutok sa TELA (kamay na tumuturo), M = mukha (reaction lang)
+    (51.66, 52.2, 0.28, 0.28, 1, "n", 1.2, 0.68),    # 0 F HOOK: "this patch"
+    (52.2, 53.6, 0.22, 0.26, 1, "n", 1.2, 0.72),     # 1 F goes for around like
+    (53.6, 55.3, 0.72, 0.70, 1, "n", 1.0, 0.5),      # 2 M $500 on the market
+    (5.2, 55.3, 0.40, 0.40, 55, "rev", 1.0, 0.5),    # 3 rewind (~0.9 s)
+    (5.22, 7.05, 0.25, 0.33, 1, "n", 1.15, 0.6),     # 4 F do you see this pattern right here?
+    (8.5, 9.3, 0.72, 0.72, 1, "n", 1.0, 0.5),        # 5 M this is really rare
+    (9.72, 11.6, 0.36, 0.40, 1, "n", 1.15, 0.65),    # 6 F this is the takina pattern
+    (17.86, 19.6, 0.28, 0.28, 1, "n", 1.1, 0.65),    # 7 F it's never seen anywhere else
+    (19.6, 20.8, 0.70, 0.70, 1, "n", 1.0, 0.5),      # 8 M but in Japan
+    (34.7, 36.65, 0.26, 0.30, 1, "n", 1.1, 0.65),    # 9 F this is like the most flexible one
+    (51.66, 52.2, 0.28, 0.28, 1, "n", 1.2, 0.68),    # 10 F "this patch"
+    (52.2, 53.6, 0.22, 0.26, 1, "n", 1.2, 0.72),     # 11 F goes for around like
+    (53.6, 55.3, 0.72, 0.70, 1, "n", 1.0, 0.5),      # 12 M $500 on the market
+    (62.36, 64.5, 0.16, 0.20, 1, "n", 1.25, 0.85),     # 13 F the Texas staple right here. Wow.
+    (79.1, 79.8, 0.62, 0.62, 1, "n", 1.0, 0.5),      # 14 M don't chat
+    (79.8, 81.3, 0.26, 0.26, 1, "n", 1.2, 0.75),     # 15 F did y'all know the symbol of life?
+    (81.86, 82.8, 0.28, 0.28, 1, "n", 1.15, 0.7),    # 16 F this one right here
+    (82.8, 86.45, 0.64, 0.80, 1, "n", 1.0, 0.5),     # 17 M the symbol of life MEANS the symbol of life if you know what I mean
+    (8.6, 8.9, 0.72, 0.72, 1, "m", 1.15, 0.45),      # 18 smirk sa camera (naka-mute) -> freeze ending
 ]
 A = "aresample=48000,aformat=channel_layouts=stereo"
 fc, cat, t, offs = [], "", 0.0, []
