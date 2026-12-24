@@ -48,3 +48,6 @@ Nakabangga sa kotse ang isang 12 taong gulang na naka-bike. Gusto ng driver ang 
 
 ## 15. Bro_Became_A_Fabric_Expert · comedy
 Na-edit na: `results/Fabric_Expert.mp4` (style ng ref "Bro leaked his secret game": captions na may kulay, color/B&W flash, skull ending 😭).
+
+## 16. Custom_Sashiko_Ronaldo_Jersey · wholesome
+Na-edit na: `results/Ronaldo_Jersey.mp4` (music: "Blue" ni yung kai, chorus; photo ending na *ONE OF ONE* 💙).

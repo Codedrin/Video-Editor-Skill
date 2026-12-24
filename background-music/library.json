@@ -344,6 +344,35 @@
       ],
       "loop": false,
       "source": "user upload (ultra slowed). COPYRIGHTED: posibleng ma-Content ID claim"
+    },
+    {
+      "file": "background-music/12_soft_blue-yung-kai.mp3",
+      "name": "Blue — yung kai",
+      "title_known": true,
+      "lyrics": "English. Chorus 47.24–75.5 s: 'I'd imagine we fell in love… the ocean's colors on your face… so let me fly with you, will you be forever with me?'",
+      "language": "en",
+      "duration": 214.37,
+      "bpm": null,
+      "drop": 47.24,
+      "lufs": -10.9,
+      "mood": [
+        "soft",
+        "love",
+        "aesthetic",
+        "wholesome",
+        "chorus"
+      ],
+      "best_for": [
+        "wholesome / regalo / sweet moments",
+        "aesthetic na edit",
+        "group photo ending (itapat ang 'forever with me' sa dulo)"
+      ],
+      "avoid_for": [
+        "away",
+        "chaos/kalokohan"
+      ],
+      "loop": false,
+      "source": "user upload. COPYRIGHTED: posibleng ma-Content ID claim"
     }
   ]
 }
