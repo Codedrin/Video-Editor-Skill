@@ -51,3 +51,6 @@ Na-edit na: `results/Fabric_Expert.mp4` (style ng ref "Bro leaked his secret gam
 
 ## 16. Custom_Sashiko_Ronaldo_Jersey · wholesome
 Na-edit na: `results/Ronaldo_Jersey.mp4` (music: "Blue" ni yung kai, chorus; photo ending na *ONE OF ONE* 💙).
+
+## 14b. Jamal_vs_Professional_Soba_Eater (9:16 na footage mula sa user)
+Na-edit na: `results/Jamal_Soba.mp4` (source: `raw-videos/Jamal_Soba_src.mp4`, mas malinaw kaysa sa clip #14).

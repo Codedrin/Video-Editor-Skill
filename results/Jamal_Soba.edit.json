@@ -1,0 +1,847 @@
+{
+  "name": "Jamal_Soba",
+  "video": "work/Jamal_Soba/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 29.13,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 2.42,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*JAMAL",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "VS",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "WORLD",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "CHAMPION*",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.0,
+      "emoji": "🍜",
+      "emojiAt": 0.35,
+      "typeDuration": 0.3,
+      "emojiSrc": "emoji/1f35c.png"
+    },
+    {
+      "start": 0.02,
+      "end": 1.92,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "3,",
+            "start": 0.02,
+            "end": 1.92,
+            "color": "white"
+          },
+          {
+            "text": "2,",
+            "start": 0.547,
+            "end": 1.92,
+            "color": "white"
+          },
+          {
+            "text": "1...",
+            "start": 1.073,
+            "end": 1.92,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.94,
+      "end": 2.42,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "FINISH!",
+            "start": 1.94,
+            "end": 2.42,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.35
+    },
+    {
+      "start": 2.45,
+      "end": 3.371,
+      "y": 0.5,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*30",
+            "start": 2.45,
+            "end": 3.371,
+            "color": "white"
+          },
+          {
+            "text": "SECONDS",
+            "start": 2.45,
+            "end": 3.371,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER*",
+            "start": 2.45,
+            "end": 3.371,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 3.371,
+      "end": 4.431,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WANKO",
+            "start": 3.371,
+            "end": 4.431,
+            "color": "yellow"
+          },
+          {
+            "text": "SOBA",
+            "start": 3.671,
+            "end": 4.431,
+            "color": "yellow"
+          }
+        ],
+        [
+          {
+            "text": "CHALLENGE",
+            "start": 3.971,
+            "end": 4.431,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.431,
+      "end": 5.231,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHO",
+            "start": 4.431,
+            "end": 5.231,
+            "color": "white"
+          },
+          {
+            "text": "CAN",
+            "start": 4.566,
+            "end": 5.231,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "EAT",
+            "start": 4.701,
+            "end": 5.231,
+            "color": "white"
+          },
+          {
+            "text": "MORE?",
+            "start": 4.836,
+            "end": 5.231,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.231,
+      "end": 6.521,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "JAMAL",
+            "start": 5.231,
+            "end": 6.521,
+            "color": "cyan"
+          },
+          {
+            "text": "OR",
+            "start": 5.459,
+            "end": 6.521,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 5.687,
+            "end": 6.521,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "WORLD",
+            "start": 5.915,
+            "end": 6.521,
+            "color": "white"
+          },
+          {
+            "text": "CHAMPION?",
+            "start": 6.143,
+            "end": 6.521,
+            "color": "red"
+          }
+        ]
+      ],
+      "emoji": "🏆",
+      "emojiAt": 6.071,
+      "emojiSrc": "emoji/1f3c6.png"
+    },
+    {
+      "start": 6.661,
+      "end": 7.621,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 6.661,
+            "end": 7.621,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GO!",
+            "start": 6.891,
+            "end": 7.621,
+            "color": "green"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 7.641,
+      "end": 9.521,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "COME",
+            "start": 7.641,
+            "end": 9.521,
+            "color": "white"
+          },
+          {
+            "text": "ON",
+            "start": 7.901,
+            "end": 9.521,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JAMAL",
+            "start": 8.161,
+            "end": 9.521,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.621,
+      "end": 11.221,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "COME",
+            "start": 9.621,
+            "end": 11.221,
+            "color": "white"
+          },
+          {
+            "text": "ON",
+            "start": 9.881,
+            "end": 11.221,
+            "color": "white"
+          },
+          {
+            "text": "BRO",
+            "start": 10.141,
+            "end": 11.221,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "YOU'RE",
+            "start": 10.401,
+            "end": 11.221,
+            "color": "white"
+          },
+          {
+            "text": "LOSING!",
+            "start": 10.661,
+            "end": 11.221,
+            "color": "red"
+          }
+        ]
+      ],
+      "emoji": "😭",
+      "emojiAt": 10.721,
+      "emojiSrc": "emoji/1f62d.png"
+    },
+    {
+      "start": 11.361,
+      "end": 12.201,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "COME",
+            "start": 11.361,
+            "end": 12.201,
+            "color": "white"
+          },
+          {
+            "text": "ON",
+            "start": 11.548,
+            "end": 12.201,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JAMAL",
+            "start": 11.734,
+            "end": 12.201,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.201,
+      "end": 13.921,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE'S",
+            "start": 12.201,
+            "end": 13.921,
+            "color": "white"
+          },
+          {
+            "text": "KILLING",
+            "start": 12.418,
+            "end": 13.921,
+            "color": "white"
+          },
+          {
+            "text": "BRO",
+            "start": 12.635,
+            "end": 13.921,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HE'S",
+            "start": 12.852,
+            "end": 13.921,
+            "color": "white"
+          },
+          {
+            "text": "WINNING",
+            "start": 13.07,
+            "end": 13.921,
+            "color": "red"
+          },
+          {
+            "text": "RIGHT",
+            "start": 13.287,
+            "end": 13.921,
+            "color": "white"
+          },
+          {
+            "text": "NOW!",
+            "start": 13.504,
+            "end": 13.921,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.141,
+      "end": 15.221,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "AGAIN",
+            "start": 14.141,
+            "end": 15.221,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JAMAL!",
+            "start": 14.531,
+            "end": 15.221,
+            "color": "cyan"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 15.241,
+      "end": 17.141,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "3,",
+            "start": 15.241,
+            "end": 17.141,
+            "color": "white"
+          },
+          {
+            "text": "2,",
+            "start": 15.768,
+            "end": 17.141,
+            "color": "white"
+          },
+          {
+            "text": "1...",
+            "start": 16.294,
+            "end": 17.141,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.161,
+      "end": 17.671,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "FINISH!",
+            "start": 17.161,
+            "end": 17.671,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.35
+    },
+    {
+      "start": 17.701,
+      "end": 19.271,
+      "y": 0.15,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*WORLD",
+            "start": 17.701,
+            "end": 19.271,
+            "color": "red"
+          },
+          {
+            "text": "CHAMPION*",
+            "start": 17.701,
+            "end": 19.271,
+            "color": "red"
+          }
+        ]
+      ],
+      "emoji": "🏆",
+      "emojiAt": 17.951,
+      "typeDuration": 0.25,
+      "emojiSrc": "emoji/1f3c6.png"
+    },
+    {
+      "start": 18.351,
+      "end": 19.771,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THAT'S",
+            "start": 18.351,
+            "end": 19.771,
+            "color": "white"
+          },
+          {
+            "text": "50...",
+            "start": 18.961,
+            "end": 19.771,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.771,
+      "end": 20.871,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "51",
+            "start": 19.771,
+            "end": 20.871,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.6
+    },
+    {
+      "start": 20.901,
+      "end": 23.371,
+      "y": 0.15,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*JAMAL*",
+            "start": 20.901,
+            "end": 23.371,
+            "color": "cyan"
+          }
+        ]
+      ],
+      "emoji": "🍜",
+      "emojiAt": 21.101,
+      "typeDuration": 0.2,
+      "emojiSrc": "emoji/1f35c.png"
+    },
+    {
+      "start": 20.951,
+      "end": 23.411,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "AND",
+            "start": 20.951,
+            "end": 23.411,
+            "color": "white"
+          },
+          {
+            "text": "THIS...",
+            "start": 21.431,
+            "end": 23.411,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HE",
+            "start": 21.911,
+            "end": 23.411,
+            "color": "white"
+          },
+          {
+            "text": "HAS",
+            "start": 22.391,
+            "end": 23.411,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.411,
+      "end": 24.971,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "45",
+            "start": 23.411,
+            "end": 24.971,
+            "color": "cyan"
+          }
+        ]
+      ],
+      "size": 1.6,
+      "emoji": "💀",
+      "emojiAt": 23.971,
+      "emojiSrc": "emoji/1f480.png"
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 1.94,
+      "type": "red",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 2.45,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 3.371,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 6.521,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 7.621,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 11.221,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 13.921,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 15.221,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 17.161,
+      "type": "white",
+      "duration": 0.25,
+      "zoom": true
+    },
+    {
+      "time": 17.671,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 19.771,
+      "type": "red",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 20.871,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 23.411,
+      "type": "bw",
+      "duration": 0.45,
+      "zoom": false
+    },
+    {
+      "time": 24.971,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 1.94,
+      "end": 2.45,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 17.161,
+      "end": 17.671,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 19.771,
+      "end": 20.871,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 23.411,
+      "end": 24.971,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 25.521,
+    "text": "*JAMAL FINALLY MET HIS MATCH*",
+    "emoji": "💀",
+    "color": "#FF5A1F",
+    "style": "skull",
+    "freeze": true,
+    "src": "emoji/1f480.png"
+  },
+  "tints": [
+    {
+      "start": 2.45,
+      "end": 3.371,
+      "color": "cyan",
+      "strength": 0.35
+    },
+    {
+      "start": 9.621,
+      "end": 11.221,
+      "color": "red",
+      "strength": 0.12
+    },
+    {
+      "start": 19.771,
+      "end": 20.871,
+      "color": "red",
+      "strength": 0.15
+    }
+  ],
+  "sfx": [
+    {
+      "time": 1.94,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 2.45,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.469,
+      "dur": 0.921
+    },
+    {
+      "time": 19.771,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 23.411,
+      "file": "sounds/sfx/impact_drone-hit_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 25.521,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.75
+    }
+  ],
+  "music": {
+    "file": "results/Jamal_Soba_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 5.661,
+    "volume": 0.741,
+    "duck": 0.45,
+    "name": "Tension → beat switch"
+  },
+  "sceneCuts": [
+    7.333,
+    11.3,
+    12.0,
+    13.9,
+    15.3,
+    17.767,
+    25.067,
+    26.667
+  ]
+}
