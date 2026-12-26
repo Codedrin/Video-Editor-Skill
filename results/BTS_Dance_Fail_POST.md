@@ -38,7 +38,7 @@ Should BTS make Speed the 8th member? 💜 yes or no 👇
 - Huwag galawin ang video sa loob ng 24–48 oras pagka-post.
 
 ## ⚠️ Copyright check
-May copyright ang dalawang background music ("Cool chill flex" at "Hype funk (chaos)"). Pagka-upload, tingnan ang **Studio → Content → Restrictions**.
+May copyright ang background music na "TIKI TIKI" ni QMIIR. Pagka-upload, tingnan ang **Studio → Content → Restrictions**.
 
 ## Edit breakdown
 | Oras | Nangyayari |
@@ -49,14 +49,15 @@ May copyright ang dalawang background music ("Cool chill flex" at "Hype funk (ch
 | 7.7–12.3 | "WAIT… I THINK I **MESSED UP**", "I MESSED UP" 😭 (red tint) |
 | 12.3–15.1 | "YOU GOTTA DO IT RIGHT BESIDE ME", "OR JUST DO A **SPIN**" |
 | 15.1–18.3 | "WE GOTTA **FOLLOW YOU**", "FOLLOW **ME?**", "YOUR KOREAN IS OUR KOREAN" |
-| 18.3–24.6 | *TAKE 2* 🎤: "3, 2, **1!**" = **pasok ng funk**, "**SWIM!**" (green flash) |
-| 24.6–31.2 | *BACKSTAGE* (drop ng funk sa cut):  "WE GO LIKE BANG BANGTAN… LET'S GO! **BANG BANGTAN!**" 💜 |
+| 18.3–24.6 | *TAKE 2* 🎤: "3, 2, **1!**" = **drop ng TIKI TIKI**, "**SWIM!**" (green flash) |
+| 24.6–31.2 | *BACKSTAGE*:  "WE GO LIKE BANG BANGTAN… LET'S GO! **BANG BANGTAN!**" 💜 |
 | 31.2–35.5 | Selfie kasama ang BTS, tapos freeze: *BTS HAS 8 MEMBERS NOW* 💜 |
 
-**Music (v2, walang loop):** naka-arrange sa `results/BTS_Dance_Fail_music.m4a`.
-- **Hook at practice:** "Cool chill flex" (`background-music/06_flex_cool-chill_94bpm.mp3`), hindi pa nagagamit. Tuloy-tuloy itong tumutugtog, at kusang umaakyat ang kanta papunta sa take 2.
-- **Mula sa "ONE!":** "Hype funk (chaos)" (`background-music/03_hype_funk-chaos_97bpm.mp3`, huling nagamit sa Bridge_Jump), mula umpisa. Malakas ang pasok sa "ONE!", humihina sandali, tapos ang **drop nito ay tumatama sa cut papuntang backstage**. Fade-out sa ending.
-- Pinalitan nito ang v1 ("After being insulted"), na inulit ang iisang bar ng drop nang anim na beses.
+**Music (v3, pinili ng user):** "TIKI TIKI" ni QMIIR (`background-music/21_funk_tiki-tiki-qmiir.mp3`, buong kanta). Naka-arrange ito sa `results/BTS_Dance_Fail_music.m4a`, at walang inuulit na bahagi:
+- **Hook:** malakas na funk part ng kanta (28.0 s).
+- **Practice / pagkakamali:** ang tahimik na breakdown ng kanta (44.0 s), tapos ang intro, nilakasan nang 6 dB para marinig sa ilalim ng boses.
+- **Drop (10.5 s ng kanta) = "3, 2, ONE!"**, tuloy-tuloy hanggang ending, may fade-out.
+- Mga naunang bersyon: v1 "After being insulted" (inulit ang iisang bar), v2 "Cool chill flex" + "Hype funk".
 
 **SFX:**
 - reverse whoosh sa rewind;
