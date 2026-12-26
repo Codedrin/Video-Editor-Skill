@@ -72,6 +72,7 @@ export type Ending = {
   color: ColorName;
   style?: "emoji" | "skull" | "photo"; // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2); photo = malinaw na freeze na may puting polaroid frame
   freeze?: boolean; // i-freeze ang video sa simula ng ending
+  y?: number; // emoji style: taas ng emoji (default 0.53); ang text ay 0.08 sa ilalim nito
 };
 
 // Buong-frame na kulay (hal. pula sa *FAILED*, berde sa *PERFECT*)

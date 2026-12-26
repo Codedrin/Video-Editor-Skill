@@ -333,11 +333,11 @@ const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | n
       {e.src ? (
         <Img
           src={staticFile(e.src)}
-          style={{ position: "absolute", width: size, height: size, left: width / 2 - size / 2, top: 0.53 * height - size / 2, transform: `scale(${s * bob})`, filter: "drop-shadow(0 0 22px rgba(255,255,255,0.45)) drop-shadow(0 8px 14px rgba(0,0,0,0.6))" }}
+          style={{ position: "absolute", width: size, height: size, left: width / 2 - size / 2, top: (e.y ?? 0.53) * height - size / 2, transform: `scale(${s * bob})`, filter: "drop-shadow(0 0 22px rgba(255,255,255,0.45)) drop-shadow(0 8px 14px rgba(0,0,0,0.6))" }}
         />
       ) : null}
       {e.text ? (
-        <div style={{ position: "absolute", top: 0.61 * height, left: 0, right: 0, textAlign: "center", transform: "translateY(-50%)", fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: Math.min(px, (0.9 * width) / (e.text.length * 0.78)), letterSpacing: "0.03em", color, textShadow: textGlow(color, px, true), whiteSpace: "nowrap" }}>
+        <div style={{ position: "absolute", top: ((e.y ?? 0.53) + 0.08) * height, left: 0, right: 0, textAlign: "center", transform: "translateY(-50%)", fontFamily: FONT, fontWeight: 900, fontStyle: "italic", fontSize: Math.min(px, (0.9 * width) / (e.text.length * 0.78)), letterSpacing: "0.03em", color, textShadow: textGlow(color, px, true), whiteSpace: "nowrap" }}>
           {e.text.slice(0, shown)}
         </div>
       ) : null}

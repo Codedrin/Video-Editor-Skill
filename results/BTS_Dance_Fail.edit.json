@@ -1,0 +1,1009 @@
+{
+  "name": "BTS_Dance_Fail",
+  "video": "work/BTS_Dance_Fail/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 35.533,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 2.42,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*SPEED",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "JOINED",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "BTS",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "DANCE",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          },
+          {
+            "text": "PRACTICE*",
+            "start": 0.05,
+            "end": 2.42,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 0.95,
+      "emoji": "😭",
+      "emojiAt": 0.4,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/1f62d.png"
+    },
+    {
+      "start": 0.1,
+      "end": 0.65,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 0.1,
+            "end": 0.65,
+            "color": "white"
+          },
+          {
+            "text": "MESSED",
+            "start": 0.183,
+            "end": 0.65,
+            "color": "white"
+          },
+          {
+            "text": "UP",
+            "start": 0.267,
+            "end": 0.65,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 0.68,
+      "end": 1.08,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 0.68,
+            "end": 1.08,
+            "color": "white"
+          },
+          {
+            "text": "MESSED",
+            "start": 0.753,
+            "end": 1.08,
+            "color": "white"
+          },
+          {
+            "text": "UP",
+            "start": 0.827,
+            "end": 1.08,
+            "color": "white"
+          }
+        ]
+      ],
+      "size": 1.12
+    },
+    {
+      "start": 1.1,
+      "end": 1.85,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 1.1,
+            "end": 1.85,
+            "color": "white"
+          },
+          {
+            "text": "MESSED",
+            "start": 1.183,
+            "end": 1.85,
+            "color": "white"
+          },
+          {
+            "text": "UP",
+            "start": 1.267,
+            "end": 1.85,
+            "color": "white"
+          }
+        ]
+      ],
+      "size": 1.25
+    },
+    {
+      "start": 1.88,
+      "end": 2.45,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 1.88,
+            "end": 2.45,
+            "color": "white"
+          },
+          {
+            "text": "MESSED",
+            "start": 1.953,
+            "end": 2.45,
+            "color": "red"
+          },
+          {
+            "text": "UP",
+            "start": 2.027,
+            "end": 2.45,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.4,
+      "emoji": "😭",
+      "emojiAt": 2.0,
+      "emojiSrc": "emoji/1f62d.png"
+    },
+    {
+      "start": 2.45,
+      "end": 3.35,
+      "y": 0.5,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*MOMENTS",
+            "start": 2.45,
+            "end": 3.35,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER*",
+            "start": 2.45,
+            "end": 3.35,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 3.38,
+      "end": 7.67,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*DANCE",
+            "start": 3.38,
+            "end": 7.67,
+            "color": "#B266FF"
+          },
+          {
+            "text": "PRACTICE",
+            "start": 3.38,
+            "end": 7.67,
+            "color": "#B266FF"
+          },
+          {
+            "text": "WITH",
+            "start": 3.38,
+            "end": 7.67,
+            "color": "#B266FF"
+          },
+          {
+            "text": "BTS*",
+            "start": 3.38,
+            "end": 7.67,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "emoji": "💜",
+      "emojiAt": 3.68,
+      "typeDuration": 0.3,
+      "emojiSrc": "emoji/1f49c.png"
+    },
+    {
+      "start": 4.87,
+      "end": 7.7,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "3,",
+            "start": 4.87,
+            "end": 7.7,
+            "color": "white"
+          },
+          {
+            "text": "2,",
+            "start": 5.497,
+            "end": 7.7,
+            "color": "white"
+          },
+          {
+            "text": "1...",
+            "start": 6.123,
+            "end": 7.7,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.76,
+      "end": 9.6,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAIT...",
+            "start": 7.76,
+            "end": 9.6,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.62,
+      "end": 10.96,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 9.62,
+            "end": 10.96,
+            "color": "white"
+          },
+          {
+            "text": "THINK",
+            "start": 9.796,
+            "end": 10.96,
+            "color": "white"
+          },
+          {
+            "text": "I",
+            "start": 9.972,
+            "end": 10.96,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MESSED",
+            "start": 10.148,
+            "end": 10.96,
+            "color": "red"
+          },
+          {
+            "text": "UP",
+            "start": 10.324,
+            "end": 10.96,
+            "color": "red"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.98,
+      "end": 12.3,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 10.98,
+            "end": 12.3,
+            "color": "white"
+          },
+          {
+            "text": "MESSED",
+            "start": 11.187,
+            "end": 12.3,
+            "color": "red"
+          }
+        ],
+        [
+          {
+            "text": "UP",
+            "start": 11.393,
+            "end": 12.3,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.15,
+      "emoji": "😭",
+      "emojiAt": 11.4,
+      "emojiSrc": "emoji/1f62d.png"
+    },
+    {
+      "start": 12.38,
+      "end": 14.4,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YOU",
+            "start": 12.38,
+            "end": 14.4,
+            "color": "white"
+          },
+          {
+            "text": "GOTTA",
+            "start": 12.597,
+            "end": 14.4,
+            "color": "white"
+          },
+          {
+            "text": "DO",
+            "start": 12.814,
+            "end": 14.4,
+            "color": "white"
+          },
+          {
+            "text": "IT",
+            "start": 13.031,
+            "end": 14.4,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "RIGHT",
+            "start": 13.249,
+            "end": 14.4,
+            "color": "white"
+          },
+          {
+            "text": "BESIDE",
+            "start": 13.466,
+            "end": 14.4,
+            "color": "white"
+          },
+          {
+            "text": "ME",
+            "start": 13.683,
+            "end": 14.4,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.42,
+      "end": 15.1,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OR",
+            "start": 14.42,
+            "end": 15.1,
+            "color": "white"
+          },
+          {
+            "text": "JUST",
+            "start": 14.536,
+            "end": 15.1,
+            "color": "white"
+          },
+          {
+            "text": "DO",
+            "start": 14.652,
+            "end": 15.1,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "A",
+            "start": 14.768,
+            "end": 15.1,
+            "color": "white"
+          },
+          {
+            "text": "SPIN",
+            "start": 14.884,
+            "end": 15.1,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.15,
+      "end": 16.43,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WE",
+            "start": 15.15,
+            "end": 16.43,
+            "color": "white"
+          },
+          {
+            "text": "GOTTA",
+            "start": 15.425,
+            "end": 16.43,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "FOLLOW",
+            "start": 15.7,
+            "end": 16.43,
+            "color": "#B266FF"
+          },
+          {
+            "text": "YOU",
+            "start": 15.975,
+            "end": 16.43,
+            "color": "#B266FF"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.45,
+      "end": 17.2,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "FOLLOW",
+            "start": 16.45,
+            "end": 17.2,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ME?",
+            "start": 16.65,
+            "end": 17.2,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 17.21,
+      "end": 18.25,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YOUR",
+            "start": 17.21,
+            "end": 18.25,
+            "color": "white"
+          },
+          {
+            "text": "KOREAN",
+            "start": 17.388,
+            "end": 18.25,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 17.566,
+            "end": 18.25,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "OUR",
+            "start": 17.744,
+            "end": 18.25,
+            "color": "white"
+          },
+          {
+            "text": "KOREAN",
+            "start": 17.922,
+            "end": 18.25,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.28,
+      "end": 24.52,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*TAKE",
+            "start": 18.28,
+            "end": 24.52,
+            "color": "yellow"
+          },
+          {
+            "text": "2*",
+            "start": 18.28,
+            "end": 24.52,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "emoji": "🎤",
+      "emojiAt": 18.43,
+      "typeDuration": 0.15,
+      "emojiSrc": "emoji/1f3a4.png"
+    },
+    {
+      "start": 18.3,
+      "end": 18.45,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 18.3,
+            "end": 18.45,
+            "color": "white"
+          },
+          {
+            "text": "GO!",
+            "start": 18.35,
+            "end": 18.45,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.47,
+      "end": 23.15,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "3,",
+            "start": 18.47,
+            "end": 23.15,
+            "color": "white"
+          },
+          {
+            "text": "2,",
+            "start": 18.91,
+            "end": 23.15,
+            "color": "white"
+          },
+          {
+            "text": "1!",
+            "start": 19.35,
+            "end": 23.15,
+            "color": "green"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.19,
+      "end": 24.55,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SWIM!",
+            "start": 23.19,
+            "end": 24.55,
+            "color": "green"
+          }
+        ]
+      ],
+      "size": 1.4
+    },
+    {
+      "start": 24.58,
+      "end": 27.05,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*BACKSTAGE*",
+            "start": 24.58,
+            "end": 27.05,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 24.55,
+      "end": 26.33,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 24.55,
+            "end": 26.33,
+            "color": "white"
+          },
+          {
+            "text": "SAID",
+            "start": 24.95,
+            "end": 26.33,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BANGTAN",
+            "start": 25.35,
+            "end": 26.33,
+            "color": "#B266FF"
+          },
+          {
+            "text": "BANGTAN",
+            "start": 25.75,
+            "end": 26.33,
+            "color": "#B266FF"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.33,
+      "end": 28.85,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WE",
+            "start": 26.33,
+            "end": 28.85,
+            "color": "white"
+          },
+          {
+            "text": "GO",
+            "start": 26.634,
+            "end": 28.85,
+            "color": "white"
+          },
+          {
+            "text": "LIKE",
+            "start": 26.938,
+            "end": 28.85,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BANG",
+            "start": 27.242,
+            "end": 28.85,
+            "color": "#B266FF"
+          },
+          {
+            "text": "BANGTAN",
+            "start": 27.546,
+            "end": 28.85,
+            "color": "#B266FF"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 28.91,
+      "end": 30.37,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 28.91,
+            "end": 30.37,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GO!",
+            "start": 29.28,
+            "end": 30.37,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.39,
+      "end": 31.15,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BANG",
+            "start": 30.39,
+            "end": 31.15,
+            "color": "#B266FF"
+          }
+        ],
+        [
+          {
+            "text": "BANGTAN!",
+            "start": 30.62,
+            "end": 31.15,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "size": 1.4,
+      "emoji": "💜",
+      "emojiAt": 30.75,
+      "emojiSrc": "emoji/1f49c.png"
+    },
+    {
+      "start": 31.27,
+      "end": 32.6,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SAY",
+            "start": 31.27,
+            "end": 32.6,
+            "color": "white"
+          },
+          {
+            "text": "WHAT'S",
+            "start": 31.63,
+            "end": 32.6,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "UP",
+            "start": 31.99,
+            "end": 32.6,
+            "color": "white"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 1.88,
+      "type": "red",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 2.45,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 3.35,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 7.7,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 10.98,
+      "type": "red",
+      "duration": 0.15,
+      "zoom": false
+    },
+    {
+      "time": 12.3,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 15.1,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 18.25,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 19.79,
+      "type": "white",
+      "duration": 0.3,
+      "zoom": true
+    },
+    {
+      "time": 23.19,
+      "type": "green",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 24.55,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 30.39,
+      "type": "magenta",
+      "duration": 0.25,
+      "zoom": true
+    },
+    {
+      "time": 31.15,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 1.88,
+      "end": 2.45,
+      "scale": 1.15,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 10.98,
+      "end": 12.3,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 16.45,
+      "end": 17.2,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.35
+    },
+    {
+      "start": 30.39,
+      "end": 31.15,
+      "scale": 1.1,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 32.6,
+    "text": "*BTS HAS 8 MEMBERS NOW*",
+    "emoji": "💜",
+    "color": "#B266FF",
+    "style": "emoji",
+    "freeze": true,
+    "y": 0.2,
+    "src": "emoji/1f49c.png"
+  },
+  "tints": [
+    {
+      "start": 2.45,
+      "end": 3.35,
+      "color": "cyan",
+      "strength": 0.35
+    },
+    {
+      "start": 10.98,
+      "end": 12.3,
+      "color": "red",
+      "strength": 0.12
+    }
+  ],
+  "sfx": [
+    {
+      "time": 2.45,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.49,
+      "dur": 0.9
+    },
+    {
+      "time": 32.65,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.6
+    }
+  ],
+  "music": {
+    "file": "results/BTS_Dance_Fail_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 0.871,
+    "duck": 0.5,
+    "name": "After being insulted (comeback drop)"
+  },
+  "sceneCuts": [
+    12.433
+  ]
+}
