@@ -26,6 +26,10 @@ const serveUrl = await bundle({
   entryPoint: path.join(here, "src/index.ts"),
   publicDir: path.join(here, "public"),
 });
+// burahin ang bundle (~1 GB na kopya ng public/) paglabas, kahit pumalya ang render
+process.on("exit", () => {
+  if (serveUrl.startsWith(os.tmpdir())) fs.rmSync(serveUrl, { recursive: true, force: true });
+});
 
 const inputProps = { plan };
 const composition = await selectComposition({ serveUrl, id: "Main", inputProps, browserExecutable });

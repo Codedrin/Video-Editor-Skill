@@ -3,6 +3,7 @@
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -17,6 +18,10 @@ const shell = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-she
 const browserExecutable = process.env.REMOTION_BROWSER ?? (fs.existsSync(shell) ? shell : null);
 
 const serveUrl = await bundle({ entryPoint: path.join(here, "src/index.ts"), publicDir: path.join(here, "public") });
+// burahin ang bundle (~1 GB na kopya ng public/) paglabas, kahit pumalya ang render
+process.on("exit", () => {
+  if (serveUrl.startsWith(os.tmpdir())) fs.rmSync(serveUrl, { recursive: true, force: true });
+});
 const inputProps = { plan };
 const composition = await selectComposition({ serveUrl, id: "Main", inputProps, browserExecutable });
 fs.mkdirSync(outDir, { recursive: true });

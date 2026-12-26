@@ -38,7 +38,7 @@ Should BTS make Speed the 8th member? 💜 yes or no 👇
 - Huwag galawin ang video sa loob ng 24–48 oras pagka-post.
 
 ## ⚠️ Copyright check
-May copyright ang background music na "After being insulted (comeback drop)". Pagka-upload, tingnan ang **Studio → Content → Restrictions**.
+May copyright ang dalawang background music ("Cool chill flex" at "Hype funk (chaos)"). Pagka-upload, tingnan ang **Studio → Content → Restrictions**.
 
 ## Edit breakdown
 | Oras | Nangyayari |
@@ -49,14 +49,14 @@ May copyright ang background music na "After being insulted (comeback drop)". Pa
 | 7.7–12.3 | "WAIT… I THINK I **MESSED UP**", "I MESSED UP" 😭 (red tint) |
 | 12.3–15.1 | "YOU GOTTA DO IT RIGHT BESIDE ME", "OR JUST DO A **SPIN**" |
 | 15.1–18.3 | "WE GOTTA **FOLLOW YOU**", "FOLLOW **ME?**", "YOUR KOREAN IS OUR KOREAN" |
-| 18.3–24.6 | *TAKE 2* 🎤: "3, 2, **1!**" = **drop ng music**, "**SWIM!**" (green flash) |
-| 24.6–31.2 | *BACKSTAGE*: "WE GO LIKE BANG BANGTAN… LET'S GO! **BANG BANGTAN!**" 💜 |
+| 18.3–24.6 | *TAKE 2* 🎤: "3, 2, **1!**" = **pasok ng funk**, "**SWIM!**" (green flash) |
+| 24.6–31.2 | *BACKSTAGE* (drop ng funk sa cut):  "WE GO LIKE BANG BANGTAN… LET'S GO! **BANG BANGTAN!**" 💜 |
 | 31.2–35.5 | Selfie kasama ang BTS, tapos freeze: *BTS HAS 8 MEMBERS NOW* 💜 |
 
-**Music:** "After being insulted (comeback drop)" (`background-music/09_comeback_quiet-to-drop_100bpm.mp3`). Hindi pa ito nagagamit sa ibang video. Naka-arrange ito sa `results/BTS_Dance_Fail_music.m4a`:
-- tahimik habang nagkakamali si Speed;
-- build bago ang take 2;
-- **drop sa "ONE!"** kapag sabay-sabay na silang sumayaw.
+**Music (v2, walang loop):** naka-arrange sa `results/BTS_Dance_Fail_music.m4a`.
+- **Hook at practice:** "Cool chill flex" (`background-music/06_flex_cool-chill_94bpm.mp3`), hindi pa nagagamit. Tuloy-tuloy itong tumutugtog, at kusang umaakyat ang kanta papunta sa take 2.
+- **Mula sa "ONE!":** "Hype funk (chaos)" (`background-music/03_hype_funk-chaos_97bpm.mp3`, huling nagamit sa Bridge_Jump), mula umpisa. Malakas ang pasok sa "ONE!", humihina sandali, tapos ang **drop nito ay tumatama sa cut papuntang backstage**. Fade-out sa ending.
+- Pinalitan nito ang v1 ("After being insulted"), na inulit ang iisang bar ng drop nang anim na beses.
 
 **SFX:**
 - reverse whoosh sa rewind;

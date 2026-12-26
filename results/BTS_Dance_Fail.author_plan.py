@@ -1,7 +1,7 @@
 """BTS_Dance_Fail: nagkamali si Speed sa BTS dance practice, tinuruan siya, nakuha rin, tapos "BANG BANGTAN!" chant.
 Hook: "I messed up" x4 -> rewind -> practice -> "wait, I think I messed up" -> "just do it like a spin" ->
 "we gotta follow you" -> "3, 2, 1… SWIM!" (drop) -> backstage "BANG BANGTAN!" -> selfie -> ending.
-Music: "After being insulted (comeback drop)" (09), hindi pa nagagamit. Tahimik habang nagkakamali, drop sa "ONE!"."""
+Music: "Cool chill flex" (06) habang nagpa-practice, tapos "Hype funk (chaos)" (03) mula sa "ONE!". Walang loop."""
 import json
 import subprocess
 import sys
@@ -135,42 +135,35 @@ sfx = [
 p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v, **({"seek": round(sk, 3)} if sk else {}),
                     **({"dur": round(d, 3)} if d else {})} for t, f, v, sk, d in sfx), key=lambda x: x["time"])
 
-# ---------- MUSIC: "After being insulted (comeback drop)" (09). Bar = 2.4 s (100 bpm), drop sa 7.3.
-# hook: tahimik na bar -> (wala sa rewind) -> tahimik [0.1-4.9] loops -> build [4.9-7.3] -> drop sa "ONE!" -> drop loop
+# ---------- MUSIC (v2, walang loop): "Cool chill flex" (06) sa hook at practice, tuloy-tuloy, ang sariling akyat ng kanta
+# tumatapat sa take 2. Sa "ONE!": "Hype funk (chaos)" (03) mula umpisa; ang drop nito (4.78) tumatama sa cut papuntang backstage.
 lib = {s["file"]: s for s in P._library()}
-song = lib["background-music/09_comeback_quiet-to-drop_100bpm.mp3"]
-BAR, DROP = 2.4, 7.3
+chill = lib["background-music/06_flex_cool-chill_94bpm.mp3"]
+funk = lib["background-music/03_hype_funk-chaos_97bpm.mp3"]
 total = p["duration"]
+TARGET = -16.0
+g1, g2 = 10 ** ((TARGET - chill["lufs"]) / 20), 10 ** ((TARGET + 4 - funk["lufs"]) / 20)   # +4 dB: mas malakas ang bagsak sa "ONE!"
 hook = SEGS[1]["out"] - 0.15
 g_start = SEGS[2]["out"]
-quiet = DROP_T - BAR - g_start            # haba ng tahimik bago ang build
-loops = int(quiet // 4.8)
-first = quiet - loops * 4.8
-pieces = [(2.5, 2.5 + hook), ("sil", g_start - hook)]
-if first > 0.05:
-    pieces.append((4.9 - first, 4.9))
-pieces += [(0.1, 4.9)] * loops + [(4.9, DROP)]
-left = total - DROP_T
-while left > 3.5 + 0.01:
-    pieces.append((DROP, DROP + BAR)); left -= BAR
-pieces.append((DROP, DROP + min(left, 3.5)))
-src = str(ROOT / song["file"])
-fc, cat = [], ""
-for k, pc in enumerate(pieces):
-    if pc[0] == "sil":
-        fc.append(f"anullsrc=r=44100:cl=stereo,atrim=0:{pc[1]:.3f}[p{k}]")
-    else:
-        a, b = pc
-        fx = ",afade=t=in:d=0.2" if k in (0, 2) else ""
-        fx += f",afade=t=out:st={b - a - 0.25:.3f}:d=0.25" if k == 0 else ""
-        fc.append(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,aformat=sample_rates=44100:channel_layouts=stereo{fx}[p{k}]")
-    cat += f"[p{k}]"
-fc.append(f"{cat}concat=n={len(pieces)}:v=0:a=1[m]")
+story = DROP_T - g_start
+c_end = chill["duration"]
+fend = total - DROP_T
+fc = [
+    f"[0:a]atrim=0:{hook:.3f},asetpts=PTS-STARTPTS,volume={g1:.3f},afade=t=out:st={hook - 0.25:.3f}:d=0.25,"
+    f"aformat=sample_rates=44100:channel_layouts=stereo[h]",
+    f"anullsrc=r=44100:cl=stereo,atrim=0:{g_start - hook:.3f}[s]",
+    f"[0:a]atrim={c_end - story:.3f}:{c_end:.3f},asetpts=PTS-STARTPTS,volume={g1:.3f},afade=t=in:d=0.3,"
+    f"aformat=sample_rates=44100:channel_layouts=stereo[c]",
+    f"[1:a]atrim=0:{fend:.3f},asetpts=PTS-STARTPTS,volume={g2:.3f},afade=t=out:st={fend - 1.2:.3f}:d=1.2,"
+    f"aformat=sample_rates=44100:channel_layouts=stereo[f]",
+    "[h][s][c][f]concat=n=4:v=0:a=1[m]",
+]
 mus = ROOT / "results/BTS_Dance_Fail_music.m4a"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc), "-map", "[m]", "-vn",
-                "-c:a", "aac", "-b:a", "256k", str(mus)], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / chill["file"]), "-i", str(ROOT / funk["file"]),
+                "-filter_complex", ";".join(fc), "-map", "[m]", "-vn", "-c:a", "aac", "-b:a", "256k", str(mus)], check=True)
 p["music"] = {"file": "results/BTS_Dance_Fail_music.m4a", "loop": False, "start": 0.0, "delay": 0.0,
-              "volume": round(min(10 ** ((-16.0 - song["lufs"]) / 20), 1.0), 3), "duck": 0.5, "name": song["name"]}
+              "volume": 1.0, "duck": 0.5, "name": f'{chill["name"]} -> {funk["name"]}'}
+pieces = ["chill 0-%.2f" % hook, "chill %.2f-%.2f" % (c_end - story, c_end), "funk 0-%.2f (drop sa %.2f)" % (fend, DROP_T + 4.78)]
 
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))
