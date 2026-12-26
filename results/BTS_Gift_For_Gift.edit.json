@@ -1,0 +1,821 @@
+{
+  "name": "BTS_Gift_For_Gift",
+  "video": "work/BTS_Gift_For_Gift/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 27.867,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 3.62,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*SPEED",
+            "start": 0.05,
+            "end": 3.62,
+            "color": "yellow"
+          },
+          {
+            "text": "GAVE",
+            "start": 0.05,
+            "end": 3.62,
+            "color": "yellow"
+          },
+          {
+            "text": "BTS",
+            "start": 0.05,
+            "end": 3.62,
+            "color": "yellow"
+          },
+          {
+            "text": "GIFTS*",
+            "start": 0.05,
+            "end": 3.62,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "emoji": "🎁",
+      "emojiAt": 0.35,
+      "typeDuration": 0.3,
+      "emojiSrc": "emoji/1f381.png"
+    },
+    {
+      "start": 0.77,
+      "end": 1.55,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GIFT",
+            "start": 0.77,
+            "end": 1.55,
+            "color": "#B266FF"
+          },
+          {
+            "text": "FOR",
+            "start": 1.017,
+            "end": 1.55,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GIFT",
+            "start": 1.263,
+            "end": 1.55,
+            "color": "#B266FF"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.57,
+      "end": 3.03,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GIFT",
+            "start": 1.57,
+            "end": 3.03,
+            "color": "#B266FF"
+          },
+          {
+            "text": "FOR",
+            "start": 1.823,
+            "end": 3.03,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GIFT!",
+            "start": 2.077,
+            "end": 3.03,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 3.05,
+      "end": 3.65,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 3.05,
+            "end": 3.65,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "RICH!",
+            "start": 3.32,
+            "end": 3.65,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.35,
+      "emoji": "🤑",
+      "emojiAt": 3.45,
+      "emojiSrc": "emoji/1f911.png"
+    },
+    {
+      "start": 3.65,
+      "end": 4.55,
+      "y": 0.5,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*MOMENTS",
+            "start": 3.65,
+            "end": 4.55,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER*",
+            "start": 3.65,
+            "end": 4.55,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 4.58,
+      "end": 9.62,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*MEETING",
+            "start": 4.58,
+            "end": 9.62,
+            "color": "#B266FF"
+          },
+          {
+            "text": "BTS*",
+            "start": 4.58,
+            "end": 9.62,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "emoji": "💜",
+      "emojiAt": 4.83,
+      "typeDuration": 0.25,
+      "emojiSrc": "emoji/1f49c.png"
+    },
+    {
+      "start": 4.65,
+      "end": 6.65,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SPEED!",
+            "start": 4.65,
+            "end": 6.65,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "size": 1.3
+    },
+    {
+      "start": 6.83,
+      "end": 8.5,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHAT'S",
+            "start": 6.83,
+            "end": 8.5,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "UP?",
+            "start": 7.08,
+            "end": 8.5,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.53,
+      "end": 9.65,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THANKS",
+            "start": 8.53,
+            "end": 9.65,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 8.803,
+            "end": 9.65,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "COMING!",
+            "start": 9.077,
+            "end": 9.65,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.75,
+      "end": 13.0,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 9.75,
+            "end": 13.0,
+            "color": "white"
+          },
+          {
+            "text": "SAW",
+            "start": 10.075,
+            "end": 13.0,
+            "color": "white"
+          },
+          {
+            "text": "YOU",
+            "start": 10.4,
+            "end": 13.0,
+            "color": "white"
+          },
+          {
+            "text": "DOING",
+            "start": 10.725,
+            "end": 13.0,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 11.05,
+            "end": 13.0,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "SUPER",
+            "start": 11.375,
+            "end": 13.0,
+            "color": "yellow"
+          },
+          {
+            "text": "IDOL",
+            "start": 11.7,
+            "end": 13.0,
+            "color": "yellow"
+          },
+          {
+            "text": "CHALLENGE",
+            "start": 12.025,
+            "end": 13.0,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "😭",
+      "emojiAt": 12.35,
+      "emojiSrc": "emoji/1f62d.png"
+    },
+    {
+      "start": 13.56,
+      "end": 15.1,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "Y'ALL",
+            "start": 13.56,
+            "end": 15.1,
+            "color": "white"
+          },
+          {
+            "text": "LIKE",
+            "start": 13.81,
+            "end": 15.1,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THE",
+            "start": 14.06,
+            "end": 15.1,
+            "color": "white"
+          },
+          {
+            "text": "FIT?",
+            "start": 14.31,
+            "end": 15.1,
+            "color": "cyan"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.22,
+      "end": 16.2,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WE",
+            "start": 15.22,
+            "end": 16.2,
+            "color": "white"
+          },
+          {
+            "text": "IN",
+            "start": 15.38,
+            "end": 16.2,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 15.54,
+            "end": 16.2,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "SAME",
+            "start": 15.7,
+            "end": 16.2,
+            "color": "white"
+          },
+          {
+            "text": "VIBE",
+            "start": 15.86,
+            "end": 16.2,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.2,
+      "end": 16.7,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SAME",
+            "start": 16.2,
+            "end": 16.7,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MOOD",
+            "start": 16.43,
+            "end": 16.7,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.72,
+      "end": 18.45,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 16.72,
+            "end": 18.45,
+            "color": "white"
+          },
+          {
+            "text": "WANNA",
+            "start": 16.931,
+            "end": 18.45,
+            "color": "white"
+          },
+          {
+            "text": "GIVE",
+            "start": 17.143,
+            "end": 18.45,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "Y'ALL",
+            "start": 17.354,
+            "end": 18.45,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 17.566,
+            "end": 18.45,
+            "color": "white"
+          },
+          {
+            "text": "GIFT",
+            "start": 17.777,
+            "end": 18.45,
+            "color": "#B266FF"
+          },
+          {
+            "text": "TOO",
+            "start": 17.989,
+            "end": 18.45,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🎁",
+      "emojiAt": 18.1,
+      "emojiSrc": "emoji/1f381.png"
+    },
+    {
+      "start": 19.22,
+      "end": 20.0,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GIFT",
+            "start": 19.22,
+            "end": 20.0,
+            "color": "#B266FF"
+          },
+          {
+            "text": "FOR",
+            "start": 19.467,
+            "end": 20.0,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GIFT",
+            "start": 19.713,
+            "end": 20.0,
+            "color": "#B266FF"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.02,
+      "end": 21.48,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "GIFT",
+            "start": 20.02,
+            "end": 21.48,
+            "color": "#B266FF"
+          },
+          {
+            "text": "FOR",
+            "start": 20.273,
+            "end": 21.48,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GIFT!",
+            "start": 20.527,
+            "end": 21.48,
+            "color": "#B266FF"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 21.5,
+      "end": 22.1,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 21.5,
+            "end": 22.1,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "RICH!",
+            "start": 21.77,
+            "end": 22.1,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.35,
+      "emoji": "🤑",
+      "emojiAt": 21.9,
+      "emojiSrc": "emoji/1f911.png"
+    },
+    {
+      "start": 22.13,
+      "end": 23.57,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THANKS",
+            "start": 22.13,
+            "end": 23.57,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 22.32,
+            "end": 23.57,
+            "color": "white"
+          },
+          {
+            "text": "COMING",
+            "start": 22.51,
+            "end": 23.57,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "LIKE",
+            "start": 22.7,
+            "end": 23.57,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 22.89,
+            "end": 23.57,
+            "color": "white"
+          },
+          {
+            "text": "REAL",
+            "start": 23.08,
+            "end": 23.57,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.59,
+      "end": 24.45,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OF",
+            "start": 23.59,
+            "end": 24.45,
+            "color": "white"
+          },
+          {
+            "text": "COURSE",
+            "start": 23.87,
+            "end": 24.45,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BRO",
+            "start": 24.15,
+            "end": 24.45,
+            "color": "white"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 3.65,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 4.55,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 6.65,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 9.65,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 11.75,
+      "type": "yellow",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 13.0,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 15.1,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 16.7,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 18.45,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 19.22,
+      "type": "white",
+      "duration": 0.25,
+      "zoom": true
+    },
+    {
+      "time": 21.5,
+      "type": "yellow",
+      "duration": 0.2,
+      "zoom": true
+    },
+    {
+      "time": 22.1,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 24.45,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 3.05,
+      "end": 3.65,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 11.75,
+      "end": 13.0,
+      "scale": 1.1,
+      "x": 0.5,
+      "y": 0.4
+    },
+    {
+      "start": 21.5,
+      "end": 22.1,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 24.95,
+    "text": "*SPEED × BTS*",
+    "emoji": "💜",
+    "color": "#B266FF",
+    "style": "photo",
+    "freeze": true,
+    "src": "emoji/1f49c.png"
+  },
+  "tints": [
+    {
+      "start": 3.65,
+      "end": 4.55,
+      "color": "cyan",
+      "strength": 0.35
+    }
+  ],
+  "sfx": [
+    {
+      "time": 3.65,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.49,
+      "dur": 0.9
+    },
+    {
+      "time": 24.95,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.6
+    }
+  ],
+  "music": {
+    "file": "results/BTS_Gift_For_Gift_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.5,
+    "name": "Can You Feel My Heart — Bring Me The Horizon (Giga Chad)"
+  },
+  "sceneCuts": [
+    3.733,
+    13.1,
+    16.867,
+    18.667,
+    22.533,
+    24.767
+  ]
+}
