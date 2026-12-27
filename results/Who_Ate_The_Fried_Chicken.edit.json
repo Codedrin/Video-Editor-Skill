@@ -1,0 +1,1381 @@
+{
+  "name": "Who_Ate_The_Fried_Chicken",
+  "video": "work/Who_Ate_The_Fried_Chicken/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 33.405,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 1.97,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*WHO",
+            "start": 0.05,
+            "end": 1.97,
+            "color": "yellow"
+          },
+          {
+            "text": "ATE",
+            "start": 0.05,
+            "end": 1.97,
+            "color": "yellow"
+          },
+          {
+            "text": "THE",
+            "start": 0.05,
+            "end": 1.97,
+            "color": "yellow"
+          },
+          {
+            "text": "FRIED",
+            "start": 0.05,
+            "end": 1.97,
+            "color": "yellow"
+          },
+          {
+            "text": "CHICKEN?*",
+            "start": 0.05,
+            "end": 1.97,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "emoji": "🍗",
+      "emojiAt": 0.4,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/1f357.png"
+    },
+    {
+      "start": 0.0,
+      "end": 1.15,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "JAMAL,",
+            "start": 0.0,
+            "end": 1.15,
+            "color": "#FF8A00"
+          },
+          {
+            "text": "WHERE'S",
+            "start": 0.18,
+            "end": 1.15,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IT",
+            "start": 0.36,
+            "end": 1.15,
+            "color": "white"
+          },
+          {
+            "text": "AT?",
+            "start": 0.54,
+            "end": 1.15,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.18,
+      "end": 2.0,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YOU",
+            "start": 1.18,
+            "end": 2.0,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ATE",
+            "start": 1.42,
+            "end": 2.0,
+            "color": "yellow"
+          },
+          {
+            "text": "IT.",
+            "start": 1.66,
+            "end": 2.0,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 2.0,
+      "end": 2.9,
+      "y": 0.5,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "2",
+            "start": 2.0,
+            "end": 2.9,
+            "color": "white"
+          },
+          {
+            "text": "MINUTES",
+            "start": 2.0,
+            "end": 2.9,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER...",
+            "start": 2.0,
+            "end": 2.9,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.45
+    },
+    {
+      "start": 3.08,
+      "end": 4.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "BRO,",
+            "start": 3.08,
+            "end": 4.95,
+            "color": "white"
+          },
+          {
+            "text": "WHO",
+            "start": 3.367,
+            "end": 4.95,
+            "color": "white"
+          },
+          {
+            "text": "ATE",
+            "start": 3.653,
+            "end": 4.95,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 3.94,
+            "end": 4.95,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "FRIED",
+            "start": 4.227,
+            "end": 4.95,
+            "color": "yellow"
+          },
+          {
+            "text": "CHICKEN?",
+            "start": 4.513,
+            "end": 4.95,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.44,
+      "end": 6.55,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 5.44,
+            "end": 6.55,
+            "color": "white"
+          },
+          {
+            "text": "GET",
+            "start": 5.583,
+            "end": 6.55,
+            "color": "white"
+          },
+          {
+            "text": "TO",
+            "start": 5.726,
+            "end": 6.55,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 5.869,
+            "end": 6.55,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BOTTOM",
+            "start": 6.011,
+            "end": 6.55,
+            "color": "white"
+          },
+          {
+            "text": "OF",
+            "start": 6.154,
+            "end": 6.55,
+            "color": "white"
+          },
+          {
+            "text": "THIS",
+            "start": 6.297,
+            "end": 6.55,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.71,
+      "end": 7.85,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "JAMAL",
+            "start": 6.71,
+            "end": 7.85,
+            "color": "#FF8A00"
+          }
+        ],
+        [
+          {
+            "text": "HAS",
+            "start": 6.937,
+            "end": 7.85,
+            "color": "white"
+          },
+          {
+            "text": "IT?",
+            "start": 7.163,
+            "end": 7.85,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.89,
+      "end": 8.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "JAMAL,",
+            "start": 7.89,
+            "end": 8.95,
+            "color": "#FF8A00"
+          },
+          {
+            "text": "HE'S",
+            "start": 8.13,
+            "end": 8.95,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "EATING",
+            "start": 8.37,
+            "end": 8.95,
+            "color": "white"
+          },
+          {
+            "text": "IT",
+            "start": 8.61,
+            "end": 8.95,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.09,
+      "end": 10.55,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE",
+            "start": 9.09,
+            "end": 10.55,
+            "color": "white"
+          },
+          {
+            "text": "STUFFED",
+            "start": 9.287,
+            "end": 10.55,
+            "color": "white"
+          },
+          {
+            "text": "IT",
+            "start": 9.483,
+            "end": 10.55,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IN",
+            "start": 9.68,
+            "end": 10.55,
+            "color": "white"
+          },
+          {
+            "text": "HIS",
+            "start": 9.877,
+            "end": 10.55,
+            "color": "white"
+          },
+          {
+            "text": "MOUTH",
+            "start": 10.073,
+            "end": 10.55,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.57,
+      "end": 11.25,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YO,",
+            "start": 10.57,
+            "end": 11.25,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "JAMAL!",
+            "start": 10.87,
+            "end": 11.25,
+            "color": "#FF8A00"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 11.45,
+      "end": 11.89,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "REALLY?",
+            "start": 11.45,
+            "end": 11.89,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.89,
+      "end": 12.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "REALLY?!",
+            "start": 11.89,
+            "end": 12.95,
+            "color": "white"
+          }
+        ]
+      ],
+      "size": 1.3
+    },
+    {
+      "start": 12.95,
+      "end": 14.1,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "JAMAL,",
+            "start": 12.95,
+            "end": 14.1,
+            "color": "#FF8A00"
+          },
+          {
+            "text": "WHERE'S",
+            "start": 13.13,
+            "end": 14.1,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IT",
+            "start": 13.31,
+            "end": 14.1,
+            "color": "white"
+          },
+          {
+            "text": "AT?",
+            "start": 13.49,
+            "end": 14.1,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.13,
+      "end": 14.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YOU",
+            "start": 14.13,
+            "end": 14.95,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ATE",
+            "start": 14.37,
+            "end": 14.95,
+            "color": "yellow"
+          },
+          {
+            "text": "IT.",
+            "start": 14.61,
+            "end": 14.95,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 15.27,
+      "end": 17.85,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "YOU",
+            "start": 15.27,
+            "end": 17.85,
+            "color": "white"
+          },
+          {
+            "text": "ATE",
+            "start": 15.59,
+            "end": 17.85,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 15.91,
+            "end": 17.85,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "FRIED",
+            "start": 16.23,
+            "end": 17.85,
+            "color": "yellow"
+          },
+          {
+            "text": "CHICKEN",
+            "start": 16.55,
+            "end": 17.85,
+            "color": "yellow"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.87,
+      "end": 18.45,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WOW.",
+            "start": 17.87,
+            "end": 18.45,
+            "color": "white"
+          }
+        ]
+      ],
+      "size": 1.3
+    },
+    {
+      "start": 18.51,
+      "end": 21.55,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 18.51,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "WAS",
+            "start": 18.82,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "LOOKING",
+            "start": 19.13,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "FORWARD",
+            "start": 19.44,
+            "end": 21.55,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "TO",
+            "start": 19.75,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "THAT",
+            "start": 20.06,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "FRIED",
+            "start": 20.37,
+            "end": 21.55,
+            "color": "white"
+          },
+          {
+            "text": "CHICKEN",
+            "start": 20.68,
+            "end": 21.55,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.63,
+      "end": 22.4,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 21.63,
+            "end": 22.4,
+            "color": "white"
+          },
+          {
+            "text": "NEED",
+            "start": 21.77,
+            "end": 22.4,
+            "color": "white"
+          },
+          {
+            "text": "SOME",
+            "start": 21.91,
+            "end": 22.4,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "PROTEIN,",
+            "start": 22.05,
+            "end": 22.4,
+            "color": "cyan"
+          },
+          {
+            "text": "BRO",
+            "start": 22.19,
+            "end": 22.4,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.75,
+      "end": 24.15,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "NO,",
+            "start": 22.75,
+            "end": 24.15,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "I",
+            "start": 22.957,
+            "end": 24.15,
+            "color": "white"
+          },
+          {
+            "text": "DIDN'T.",
+            "start": 23.163,
+            "end": 24.15,
+            "color": "red"
+          }
+        ]
+      ],
+      "size": 1.2,
+      "emoji": "🤥",
+      "emojiAt": 23.25,
+      "emojiSrc": "emoji/1f925.png"
+    },
+    {
+      "start": 24.17,
+      "end": 25.25,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I",
+            "start": 24.17,
+            "end": 25.25,
+            "color": "white"
+          },
+          {
+            "text": "NEED",
+            "start": 24.42,
+            "end": 25.25,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "PROTEIN",
+            "start": 24.67,
+            "end": 25.25,
+            "color": "cyan"
+          },
+          {
+            "text": "TOO",
+            "start": 24.92,
+            "end": 25.25,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.38,
+      "end": 28.25,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE",
+            "start": 25.38,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "SAID",
+            "start": 25.644,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "IT'D",
+            "start": 25.909,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "BE",
+            "start": 26.173,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "HARD",
+            "start": 26.438,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "TO",
+            "start": 26.702,
+            "end": 28.25,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "FINISH",
+            "start": 26.967,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "HIS",
+            "start": 27.231,
+            "end": 28.25,
+            "color": "white"
+          },
+          {
+            "text": "TRAINING",
+            "start": 27.496,
+            "end": 28.25,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 28.28,
+      "end": 30.15,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE",
+            "start": 28.28,
+            "end": 30.15,
+            "color": "white"
+          },
+          {
+            "text": "ATE",
+            "start": 28.71,
+            "end": 30.15,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THE",
+            "start": 29.14,
+            "end": 30.15,
+            "color": "white"
+          },
+          {
+            "text": "CHICKEN",
+            "start": 29.57,
+            "end": 30.15,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "emoji": "🍗",
+      "emojiAt": 29.75,
+      "emojiSrc": "emoji/1f357.png"
+    },
+    {
+      "start": 2.95,
+      "end": 4.92,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "CASE",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          },
+          {
+            "text": "#001",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THE",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          },
+          {
+            "text": "MISSING",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          },
+          {
+            "text": "FRIED",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          },
+          {
+            "text": "CHICKEN",
+            "start": 2.95,
+            "end": 4.92,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 1.2
+    },
+    {
+      "start": 5.0,
+      "end": 6.52,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "DETECTIVE",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          },
+          {
+            "text": "SPEED",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IS",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          },
+          {
+            "text": "ON",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          },
+          {
+            "text": "CASE",
+            "start": 5.0,
+            "end": 6.52,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 1.125
+    },
+    {
+      "start": 6.85,
+      "end": 8.92,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "NEW",
+            "start": 6.85,
+            "end": 8.92,
+            "color": "white"
+          },
+          {
+            "text": "LEAD:",
+            "start": 6.85,
+            "end": 8.92,
+            "color": "white"
+          },
+          {
+            "text": "JAMAL",
+            "start": 6.85,
+            "end": 8.92,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.585
+    },
+    {
+      "start": 9.0,
+      "end": 12.92,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "LOCATION:",
+            "start": 9.0,
+            "end": 12.92,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 9.0,
+            "end": 12.92,
+            "color": "white"
+          },
+          {
+            "text": "CAR",
+            "start": 9.0,
+            "end": 12.92,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.6749999999999999
+    },
+    {
+      "start": 15.15,
+      "end": 18.42,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "EVIDENCE:",
+            "start": 15.15,
+            "end": 18.42,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HIS",
+            "start": 15.15,
+            "end": 18.42,
+            "color": "white"
+          },
+          {
+            "text": "MOUTH",
+            "start": 15.15,
+            "end": 18.42,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 15.15,
+            "end": 18.42,
+            "color": "white"
+          },
+          {
+            "text": "FULL",
+            "start": 15.15,
+            "end": 18.42,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 1.035
+    },
+    {
+      "start": 23.0,
+      "end": 25.22,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "SUSPECT",
+            "start": 23.0,
+            "end": 25.22,
+            "color": "white"
+          },
+          {
+            "text": "DENIES",
+            "start": 23.0,
+            "end": 25.22,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "EVERYTHING",
+            "start": 23.0,
+            "end": 25.22,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 1.035
+    },
+    {
+      "start": 25.35,
+      "end": 30.12,
+      "y": 0.15,
+      "style": "typewriter",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "CASE",
+            "start": 25.35,
+            "end": 30.12,
+            "color": "white"
+          },
+          {
+            "text": "REPORTED",
+            "start": 25.35,
+            "end": 30.12,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "TO",
+            "start": 25.35,
+            "end": 30.12,
+            "color": "white"
+          },
+          {
+            "text": "SENSEI",
+            "start": 25.35,
+            "end": 30.12,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.8999999999999999
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 2.0,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 2.9,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 4.95,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 6.55,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 8.95,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 11.25,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 12.95,
+      "type": "white",
+      "duration": 0.3,
+      "zoom": true
+    },
+    {
+      "time": 14.95,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 18.45,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 22.4,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 25.25,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 30.15,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [
+    {
+      "start": 13.1,
+      "end": 14.95,
+      "text": "SUSPECT: JAMAL",
+      "x": 0.5,
+      "y": 0.2,
+      "color": "#FF8A00"
+    }
+  ],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 11.89,
+      "end": 12.95,
+      "scale": 1.12,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 22.75,
+      "end": 24.15,
+      "scale": 1.1,
+      "x": 0.5,
+      "y": 0.4
+    }
+  ],
+  "ending": {
+    "start": 30.4,
+    "text": "CASE CLOSED",
+    "emoji": "",
+    "color": "white",
+    "style": "case",
+    "stamp": "GUILTY",
+    "freeze": true
+  },
+  "tints": [],
+  "sfx": [
+    {
+      "time": 1.36,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55,
+      "dur": 0.5
+    },
+    {
+      "time": 2.0,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.49,
+      "dur": 0.9
+    },
+    {
+      "time": 2.0,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 0.45
+    },
+    {
+      "time": 2.95,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 1.2
+    },
+    {
+      "time": 4.11,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55,
+      "dur": 0.5
+    },
+    {
+      "time": 5.0,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 1.125
+    },
+    {
+      "time": 6.85,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 0.585
+    },
+    {
+      "time": 9.0,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 0.675
+    },
+    {
+      "time": 13.31,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55,
+      "dur": 0.5
+    },
+    {
+      "time": 15.15,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 1.035
+    },
+    {
+      "time": 23.0,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 1.035
+    },
+    {
+      "time": 23.26,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.55,
+      "dur": 0.5
+    },
+    {
+      "time": 25.35,
+      "file": "sounds/sfx/typing_keyboard_01.wav",
+      "volume": 0.3,
+      "dur": 0.9
+    },
+    {
+      "time": 30.72,
+      "file": "sounds/sfx/impact_boom-bass_01.wav",
+      "volume": 0.5
+    }
+  ],
+  "music": {
+    "file": "results/Who_Ate_The_Fried_Chicken_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.5,
+    "name": "Monkeys Spinning Monkeys — Kevin MacLeod"
+  },
+  "sceneCuts": [
+    2.0,
+    6.567,
+    11.267,
+    12.967,
+    18.467,
+    22.433,
+    25.267,
+    30.167
+  ],
+  "grades": [
+    {
+      "start": 2.9,
+      "end": 12.95,
+      "type": "noir"
+    }
+  ],
+  "stamps": [
+    {
+      "start": 1.25,
+      "end": 2.0,
+      "text": "SUSPECT #1",
+      "x": 0.5,
+      "y": 0.3,
+      "rotate": -9
+    },
+    {
+      "start": 4.0,
+      "end": 4.95,
+      "text": "CASE OPEN",
+      "x": 0.7,
+      "y": 0.29,
+      "rotate": 8,
+      "size": 0.065
+    },
+    {
+      "start": 13.2,
+      "end": 14.05,
+      "text": "SUSPECT FOUND",
+      "x": 0.5,
+      "y": 0.33,
+      "rotate": -7
+    },
+    {
+      "start": 23.15,
+      "end": 24.15,
+      "text": "LIE",
+      "x": 0.27,
+      "y": 0.3,
+      "rotate": -10,
+      "size": 0.09
+    }
+  ]
+}

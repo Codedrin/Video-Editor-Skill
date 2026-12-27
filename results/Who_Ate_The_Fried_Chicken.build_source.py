@@ -20,7 +20,7 @@ SEG = [
     (69.6, 73.55, 0.24, 0.24, 1, "n", 1.2, 0.38),      # 9 Speed: "I was looking forward to that fried chicken… I need protein"
     (73.55, 76.4, 0.68, 0.68, 1, "n", 1.2, 0.42),      # 10 Jamal: "No I didn't." "I need protein too."
     (85.5, 90.4, 0.40, 0.46, 1, "n", 1.0, 0.5),        # 11 kay Sensei: "He said it'd be hard to finish his training. He ate the chicken."
-    (79.0, 79.6, 0.70, 0.70, 1, "n", 1.2, 0.42),       # 12 nakangising Jamal -> skull ending
+    (74.2, 74.8, 0.73, 0.73, 1, "n", 1.2, 0.42),       # 12 tumatawang Jamal -> GUILTY ending
 ]
 A = "aresample=48000,aformat=channel_layouts=stereo"
 fc, cat, t, offs = [], "", 0.0, []

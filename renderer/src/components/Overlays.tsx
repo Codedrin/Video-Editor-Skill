@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { FONT, resolveColor, textGlow } from "../style";
-import type { Arrow, Circle, Ellipse, EmojiItem, NameTag, TitleCard } from "../types";
+import { TYPE_FONT, FONT, resolveColor, textGlow } from "../style";
+import type { Arrow, Circle, Ellipse, EmojiItem, NameTag, Stamp, TitleCard } from "../types";
 
 type P = { palette: Record<string, string> };
 
@@ -208,6 +208,69 @@ export const TitleCardView: React.FC<{ c: TitleCard } & P> = ({ c, palette }) =>
   );
 };
 
+// ------------------------------------------------------------ Rubber stamp (case file): bumabagsak, may konting tilt at gasgas
+const StampMark: React.FC<{ text: string; px: number; color: string; seed: number }> = ({ text, px, color, seed }) => (
+  <div style={{ position: "relative", fontFamily: FONT, fontWeight: 900, fontSize: px, lineHeight: 1, color, whiteSpace: "nowrap",
+    padding: `${px * 0.16}px ${px * 0.32}px`, border: `${Math.max(6, px * 0.13)}px solid ${color}`, borderRadius: px * 0.14,
+    letterSpacing: "0.05em", textTransform: "uppercase", background: "rgba(0,0,0,0.18)",
+    WebkitMaskImage: `repeating-linear-gradient(${35 + seed * 17}deg, #000 0 ${px * 0.5}px, rgba(0,0,0,0.82) ${px * 0.5}px ${px * 0.58}px)`,
+    filter: "drop-shadow(0 0 2px rgba(0,0,0,0.9)) drop-shadow(0 4px 8px rgba(0,0,0,0.6))" }}>
+    {text}
+  </div>
+);
+
+export const StampView: React.FC<{ s: Stamp; i: number } & P> = ({ s, i, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  if (t < s.start || t >= s.end) return null;
+  const k = interpolate(t, [s.start, s.start + 0.11], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
+  const scale = interpolate(k, [0, 1], [2.3, 1]);
+  const out = interpolate(t, [s.end - 0.12, s.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const shake = t - s.start > 0.11 && t - s.start < 0.25 ? Math.sin(frame * 2.7) * 0.006 * width : 0;
+  const px = (s.size ?? 0.085) * width;
+  return (
+    <div style={{ position: "absolute", left: s.x * width + shake, top: s.y * height, transform: `translate(-50%, -50%) rotate(${s.rotate ?? -8}deg) scale(${scale})`, opacity: k * out }}>
+      <StampMark text={s.text} px={px} color={resolveColor(s.color ?? "#E3241B", palette)} seed={i} />
+    </div>
+  );
+};
+
+// case ending: naka-freeze, bumagsak ang malaking tatak (GUILTY), tapos tina-type ang hatol sa ilalim
+const CaseEnding: React.FC<{ e: { start: number; text: string; color: string; stamp?: string } } & P> = ({ e, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height, durationInFrames } = useVideoConfig();
+  const t = frame / fps;
+  if (t < e.start) return null;
+  const vig = interpolate(t, [e.start, e.start + 0.3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const st = e.start + 0.2;
+  const k = interpolate(t, [st, st + 0.12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
+  const shake = t - st > 0.12 && t - st < 0.32 ? Math.sin(frame * 2.9) * 0.012 * width : 0;
+  const text = e.text.replace(/\*/g, "");
+  const shown = Math.floor(interpolate(t, [st + 0.35, st + 0.35 + 0.05 * text.length], [0, text.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const px = Math.min(0.062 * width, (0.86 * width) / (text.length * 0.6));
+  const color = resolveColor(e.color, palette);
+  const fade = interpolate(frame, [durationInFrames - Math.round(0.5 * fps), durationInFrames - 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.in(Easing.quad) });
+  return (
+    <AbsoluteFill style={{ transform: `translateX(${shake}px)` }}>
+      <AbsoluteFill style={{ opacity: vig, background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.7) 100%)" }} />
+      {t >= st ? (
+        <div style={{ position: "absolute", left: width / 2, top: 0.57 * height, transform: `translate(-50%, -50%) rotate(-12deg) scale(${interpolate(k, [0, 1], [2.6, 1])})`, opacity: k * 0.95 }}>
+          <StampMark text={e.stamp ?? "GUILTY"} px={0.15 * width} color={resolveColor("#E3241B", palette)} seed={3} />
+        </div>
+      ) : null}
+      {shown > 0 ? (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 0.675 * height, display: "flex", justifyContent: "center", transform: "translateY(-50%)" }}>
+          <div style={{ fontFamily: TYPE_FONT, fontWeight: 700, fontSize: px, color, background: "rgba(8,8,8,0.85)", padding: `${px * 0.14}px ${px * 0.4}px`, whiteSpace: "pre", textTransform: "uppercase" }}>
+            {text.slice(0, shown)}
+          </div>
+        </div>
+      ) : null}
+      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+    </AbsoluteFill>
+  );
+};
+
 // ------------------------------------------------------------ Watermark
 export const Watermark: React.FC<{ text: string; y?: number }> = ({ text, y }) => {
   const { width, height } = useVideoConfig();
@@ -289,7 +352,8 @@ const SkullEnding: React.FC<{ e: { start: number; text: string; color: string } 
   );
 };
 
-export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string } } & P> = ({ e, palette }) => {
+export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string; stamp?: string; y?: number } } & P> = ({ e, palette }) => {
+  if (e.style === "case") return <CaseEnding e={e} palette={palette} />;
   if (e.style === "skull") return <SkullEnding e={e} palette={palette} />;
   if (e.style === "photo") return (<><PhotoFrame start={e.start} /><EmojiEnding e={e} palette={palette} /></>);
   return <EmojiEnding e={e} palette={palette} />;
@@ -311,7 +375,7 @@ const PhotoFrame: React.FC<{ start: number }> = ({ start }) => {
   );
 };
 
-const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string } } & P> = ({ e, palette }) => {
+const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; y?: number } } & P> = ({ e, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;

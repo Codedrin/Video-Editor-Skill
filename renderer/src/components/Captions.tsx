@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { FONT, resolveColor, textGlow } from "../style";
+import { FONT, TYPE_FONT, resolveColor, textGlow } from "../style";
 import type { Caption, Word } from "../types";
 
 const BASE_SIZE = 0.088; // fraction ng LAPAD (~95px sa 1080): 3-4 salita ≈ 85% ng lapad, gaya ng reference
@@ -39,11 +39,50 @@ const WordView: React.FC<{ w: Word; px: number; italic: boolean; palette: Record
   );
 };
 
+// Typewriter (case file): monospace na tina-type letra-letra sa itim na label, may kumikislap na cursor
+const TypewriterView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ c, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  if (t < c.start || t >= c.end) return null;
+  const lines = c.lines.map((l) => l.map((w) => w.text).join(" "));
+  const total = lines.reduce((n, l) => n + l.length, 0);
+  const typeDur = c.typeDuration ?? Math.min(1.2, 0.045 * total);
+  let budget = Math.floor(interpolate(t, [c.start, c.start + typeDur], [0, total], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const longest = Math.max(...lines.map((l) => l.length));
+  const px = Math.min(0.05 * width * (c.size ?? 1), (0.86 * width) / (longest * 0.6));
+  const typing = budget < total;
+  const cursorOn = typing || Math.floor(t * 2.5) % 2 === 0;
+  const out = interpolate(t, [c.end - 3 / fps, c.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  let cursorPlaced = false;
+  return (
+    <AbsoluteFill style={{ opacity: out }}>
+      {lines.map((l, i) => {
+        const n = Math.min(budget, l.length);
+        budget -= n;
+        if (n <= 0 && i > 0) return null;
+        const showCursor = !cursorPlaced && (n < l.length || i === lines.length - 1);
+        if (showCursor) cursorPlaced = true;
+        const color = resolveColor(c.lines[i][0]?.color ?? "white", palette);
+        return (
+          <div key={i} style={{ position: "absolute", left: 0, right: 0, top: c.y * height + i * px * 1.45, display: "flex", justifyContent: "center", transform: "translateY(-50%)" }}>
+            <div style={{ fontFamily: TYPE_FONT, fontWeight: 700, fontSize: px, lineHeight: 1.2, color, background: "rgba(8,8,8,0.82)", padding: `${px * 0.12}px ${px * 0.35}px`, whiteSpace: "pre", textTransform: "uppercase", letterSpacing: "0.02em", boxShadow: "0 4px 14px rgba(0,0,0,0.5)" }}>
+              {l.slice(0, n)}
+              <span style={{ opacity: showCursor && cursorOn ? 1 : 0 }}>▌</span>
+            </div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 const CaptionView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ c, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
   if (t < c.start || t >= c.end) return null;
+  if (c.style === "typewriter") return <TypewriterView c={c} palette={palette} />;
 
   const italic = c.style === "action";
   const longest = Math.max(...c.lines.map((l) => l.reduce((n, w) => n + w.text.length + 1, 0) + (l.some((w) => w.src) ? 2 : 0)));

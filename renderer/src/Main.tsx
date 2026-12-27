@@ -8,11 +8,12 @@ import {
   EmojiView,
   EndingView,
   NameTagView,
+  StampView,
   TitleCardView,
   Watermark,
 } from "./components/Overlays";
 import { loadFonts, resolveColor } from "./style";
-import type { EditPlan, Flash, Tint } from "./types";
+import type { EditPlan, Flash, Grade, Tint } from "./types";
 
 loadFonts();
 
@@ -45,6 +46,7 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
   let scale = 1;
   let shiftX = 0;
   let hue = 0;
+  let contrast = 1;
 
   for (const f of plan.flashes) {
     const a = flashAmount(f, t);
@@ -72,6 +74,16 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
     }
   }
 
+  // noir grade: B&W + mataas na contrast (mabilis pumasok/lumabas)
+  for (const g of plan.grades ?? []) {
+    const k = interpolate(t, [g.start, g.start + 0.08, g.end - 0.08, g.end], [0, 1, 1, 0], clamp);
+    if (k > 0 && g.type === "noir") {
+      gray = Math.max(gray, k);
+      contrast = Math.max(contrast, 1 + 0.35 * k);
+      bright = bright * (1 - 0.08 * k);
+    }
+  }
+
   let origin = "50% 50%";
   const z = plan.zooms.find((z) => t >= z.start && t < z.end);
   if (z && z.x !== undefined && z.y !== undefined) origin = `${z.x * 100}% ${z.y * 100}%`;
@@ -79,7 +91,12 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
   const e = plan.ending;
   if (e && t >= e.start) {
     const k = interpolate(t, [e.start, e.start + 0.3], [0, 1], clamp);
-    if (e.style === "photo") {
+    if (e.style === "case") {
+      // case ending: kupas na kulay, mataas na contrast, bahagyang zoom-in
+      gray = Math.max(gray, 0.55 * k);
+      contrast = Math.max(contrast, 1 + 0.25 * k);
+      scale = Math.max(scale, 1 + 0.04 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
+    } else if (e.style === "photo") {
       // photo ending: malinaw na litrato (walang blur/dilim), bahagyang zoom-in
       scale = Math.max(scale, 1 + 0.03 * interpolate(t, [e.start, plan.duration], [0, 1], clamp));
     } else if (e.style === "skull") {
@@ -104,7 +121,7 @@ const VideoLayer: React.FC<{ plan: EditPlan }> = ({ plan }) => {
         style={{
           transform: `translateX(${shiftX}px) scale(${scale})`,
           transformOrigin: origin,
-          filter: `grayscale(${gray}) blur(${blur}px) brightness(${bright}) hue-rotate(${hue}deg)`,
+          filter: `grayscale(${gray}) contrast(${contrast}) blur(${blur}px) brightness(${bright}) hue-rotate(${hue}deg)`,
         }}
       >
         {frozen}
@@ -146,18 +163,42 @@ const TintLayer: React.FC<{ tints: Tint[]; palette: Record<string, string> }> = 
   );
 };
 
+// Noir overlay: vignette + gumagalaw na film grain + manipis na gasgas, habang may noir grade
+const GradeLayer: React.FC<{ grades: Grade[] }> = ({ grades }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  const g = grades.find((x) => x.type === "noir" && t >= x.start && t < x.end);
+  if (!g) return null;
+  const k = interpolate(t, [g.start, g.start + 0.08, g.end - 0.08, g.end], [0, 1, 1, 0], clamp);
+  const seed = frame % 8;
+  const scratchX = ((frame * 37) % 97) / 97;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", opacity: k }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.62) 100%)" }} />
+      <svg width={width} height={height} style={{ position: "absolute", opacity: 0.16, mixBlendMode: "overlay" }}>
+        <filter id={`grain${seed}`}><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={seed} stitchTiles="stitch" /></filter>
+        <rect width="100%" height="100%" filter={`url(#grain${seed})`} />
+      </svg>
+      {frame % 5 < 2 ? <div style={{ position: "absolute", left: scratchX * width, top: 0, width: 2, height, background: "rgba(255,255,255,0.18)" }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
 export const Main: React.FC<{ plan: EditPlan }> = ({ plan }) => {
   const p = plan.colors ?? {};
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <VideoLayer plan={plan} />
       <TintLayer tints={plan.tints ?? []} palette={p} />
+      <GradeLayer grades={plan.grades ?? []} />
       {/* 2. highlights */}
       {plan.ellipses.map((e, i) => <EllipseView key={`el${i}`} e={e} palette={p} />)}
       {plan.circles.map((c, i) => <CircleView key={`c${i}`} c={c} palette={p} />)}
       {/* 3. arrows, name tags */}
       {plan.arrows.map((a, i) => <ArrowView key={`a${i}`} a={a} palette={p} />)}
       {plan.nameTags.map((n, i) => <NameTagView key={`n${i}`} n={n} palette={p} />)}
+      {(plan.stamps ?? []).map((s, i) => <StampView key={`s${i}`} s={s} i={i} palette={p} />)}
       {/* 4. emoji */}
       {plan.emojis.map((e, i) => <EmojiView key={`e${i}`} e={e} />)}
       {/* 5. captions at title cards */}

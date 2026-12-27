@@ -15,7 +15,7 @@ export type Caption = {
   start: number;
   end: number;
   y: number; // 0..1 ng taas (center ng unang linya)
-  style: "normal" | "action" | "quote";
+  style: "normal" | "action" | "quote" | "typewriter"; // typewriter = case-file na tina-type (monospace, itim na label)
   sentiment?: string;
   lines: Word[][];
   size?: number; // multiplier ng font size (default 1)
@@ -70,10 +70,17 @@ export type Ending = {
   emoji: string;
   src?: string | null;
   color: ColorName;
-  style?: "emoji" | "skull" | "photo"; // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2); photo = malinaw na freeze na may puting polaroid frame
+  style?: "emoji" | "skull" | "photo" | "case"; // case = freeze + tatak (hal. GUILTY) + tina-type na text // skull = ☠️ icon + madilim/B&W na video (Deagzz batch 2); photo = malinaw na freeze na may puting polaroid frame
   freeze?: boolean; // i-freeze ang video sa simula ng ending
   y?: number; // emoji style: taas ng emoji (default 0.53); ang text ay 0.08 sa ilalim nito
+  stamp?: string; // case style: salita sa tatak (default "GUILTY")
 };
+
+// Color grade sa isang bahagi ng video. noir = B&W, mataas ang contrast, vignette at film grain
+export type Grade = { start: number; end: number; type: "noir" };
+
+// Pulang rubber stamp na bumabagsak sa screen (hal. "CASE #001", "SUSPECT", "EVIDENCE")
+export type Stamp = { start: number; end: number; text: string; x: number; y: number; rotate?: number; color?: ColorName; size?: number };
 
 // Buong-frame na kulay (hal. pula sa *FAILED*, berde sa *PERFECT*)
 export type Tint = { start: number; end: number; color: ColorName; strength?: number };
@@ -99,4 +106,6 @@ export type EditPlan = {
   zooms: Zoom[];
   ending: Ending | null;
   tints?: Tint[];
+  grades?: Grade[];
+  stamps?: Stamp[];
 };

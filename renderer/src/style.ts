@@ -1,6 +1,7 @@
 import { continueRender, delayRender, staticFile } from "remotion";
 
 export const FONT = "DIMontserrat";
+export const TYPE_FONT = "DITypewriter"; // FreeMono Bold (GNU FreeFont): para sa typewriter captions at case-file stamps
 
 let loaded = false;
 export const loadFonts = () => {
@@ -10,6 +11,7 @@ export const loadFonts = () => {
   const faces = [
     new FontFace(FONT, `url(${staticFile("fonts/Montserrat.ttf")})`, { weight: "100 900", style: "normal" }),
     new FontFace(FONT, `url(${staticFile("fonts/Montserrat-Italic.ttf")})`, { weight: "100 900", style: "italic" }),
+    new FontFace(TYPE_FONT, `url(${staticFile("fonts/FreeMonoBold.ttf")})`, { weight: "100 900", style: "normal" }),
   ];
   Promise.all(faces.map((f) => f.load()))
     .then((fs) => fs.forEach((f) => document.fonts.add(f)))
