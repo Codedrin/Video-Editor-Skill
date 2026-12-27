@@ -1,0 +1,563 @@
+{
+  "name": "Speed_Wall_Run",
+  "video": "work/Speed_Wall_Run/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 24.541,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 2.17,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*SPEED",
+            "start": 0.05,
+            "end": 2.17,
+            "color": "yellow"
+          },
+          {
+            "text": "VS",
+            "start": 0.05,
+            "end": 2.17,
+            "color": "yellow"
+          },
+          {
+            "text": "PHYSICS*",
+            "start": 0.05,
+            "end": 2.17,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "emoji": "😱",
+      "emojiAt": 0.35,
+      "typeDuration": 0.3,
+      "emojiSrc": "emoji/1f631.png"
+    },
+    {
+      "start": 0.25,
+      "end": 2.2,
+      "y": 0.27,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE'S",
+            "start": 0.25,
+            "end": 2.2,
+            "color": "white"
+          },
+          {
+            "text": "RUNNING",
+            "start": 0.38,
+            "end": 2.2,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ON",
+            "start": 0.51,
+            "end": 2.2,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 0.64,
+            "end": 2.2,
+            "color": "white"
+          },
+          {
+            "text": "WALL",
+            "start": 0.77,
+            "end": 2.2,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.15
+    },
+    {
+      "start": 2.2,
+      "end": 3.1,
+      "y": 0.5,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*MOMENTS",
+            "start": 2.2,
+            "end": 3.1,
+            "color": "white"
+          },
+          {
+            "text": "EARLIER*",
+            "start": 2.2,
+            "end": 3.1,
+            "color": "white"
+          }
+        ]
+      ],
+      "typeDuration": 0.2
+    },
+    {
+      "start": 3.13,
+      "end": 8.97,
+      "y": 0.12,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*THE",
+            "start": 3.13,
+            "end": 8.97,
+            "color": "cyan"
+          },
+          {
+            "text": "PHYSICS",
+            "start": 3.13,
+            "end": 8.97,
+            "color": "cyan"
+          },
+          {
+            "text": "CHALLENGE*",
+            "start": 3.13,
+            "end": 8.97,
+            "color": "cyan"
+          }
+        ]
+      ],
+      "emoji": "🤯",
+      "emojiAt": 3.43,
+      "typeDuration": 0.3,
+      "emojiSrc": "emoji/1f92f.png"
+    },
+    {
+      "start": 3.26,
+      "end": 4.6,
+      "y": 0.3,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 3.26,
+            "end": 4.6,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 3.528,
+            "end": 4.6,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 3.796,
+            "end": 4.6,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "PHYSICS",
+            "start": 4.064,
+            "end": 4.6,
+            "color": "cyan"
+          },
+          {
+            "text": "CHALLENGE",
+            "start": 4.332,
+            "end": 4.6,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.6,
+      "end": 7.15,
+      "y": 0.3,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THE",
+            "start": 4.6,
+            "end": 7.15,
+            "color": "white"
+          },
+          {
+            "text": "ONLY",
+            "start": 4.893,
+            "end": 7.15,
+            "color": "white"
+          },
+          {
+            "text": "WAY",
+            "start": 5.185,
+            "end": 7.15,
+            "color": "white"
+          },
+          {
+            "text": "UP",
+            "start": 5.478,
+            "end": 7.15,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 5.77,
+            "end": 7.15,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "RUNNING",
+            "start": 6.062,
+            "end": 7.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "ALL",
+            "start": 6.355,
+            "end": 7.15,
+            "color": "white"
+          },
+          {
+            "text": "AROUND",
+            "start": 6.648,
+            "end": 7.15,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.18,
+      "end": 8.48,
+      "y": 0.3,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 7.18,
+            "end": 8.48,
+            "color": "white"
+          },
+          {
+            "text": "STUCK",
+            "start": 7.385,
+            "end": 8.48,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "DOWN",
+            "start": 7.59,
+            "end": 8.48,
+            "color": "white"
+          },
+          {
+            "text": "THERE",
+            "start": 7.795,
+            "end": 8.48,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.5,
+      "end": 9.0,
+      "y": 0.3,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 8.5,
+            "end": 9.0,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GO!",
+            "start": 8.675,
+            "end": 9.0,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.3
+    },
+    {
+      "start": 10.0,
+      "end": 12.8,
+      "y": 0.22,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE'S",
+            "start": 10.0,
+            "end": 12.8,
+            "color": "white"
+          },
+          {
+            "text": "ACTUALLY",
+            "start": 10.2,
+            "end": 12.8,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "DOING",
+            "start": 10.4,
+            "end": 12.8,
+            "color": "white"
+          },
+          {
+            "text": "IT",
+            "start": 10.6,
+            "end": 12.8,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.9,
+      "end": 15.85,
+      "y": 0.22,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "RUNNING",
+            "start": 12.9,
+            "end": 15.85,
+            "color": "white"
+          },
+          {
+            "text": "ON",
+            "start": 13.1,
+            "end": 15.85,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THE",
+            "start": 13.3,
+            "end": 15.85,
+            "color": "white"
+          },
+          {
+            "text": "WALL",
+            "start": 13.5,
+            "end": 15.85,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "emoji": "😱",
+      "emojiAt": 13.6,
+      "emojiSrc": "emoji/1f631.png"
+    },
+    {
+      "start": 16.5,
+      "end": 19.85,
+      "y": 0.22,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "ALMOST",
+            "start": 16.5,
+            "end": 19.85,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THERE…",
+            "start": 16.85,
+            "end": 19.85,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.9,
+      "end": 21.95,
+      "y": 0.22,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HE",
+            "start": 19.9,
+            "end": 21.95,
+            "color": "white"
+          },
+          {
+            "text": "MADE",
+            "start": 20.067,
+            "end": 21.95,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IT!",
+            "start": 20.233,
+            "end": 21.95,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.3
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 0.0,
+      "type": "white",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 0.8,
+      "type": "white",
+      "duration": 0.12,
+      "zoom": true
+    },
+    {
+      "time": 2.2,
+      "type": "glitch",
+      "duration": 0.3,
+      "zoom": false
+    },
+    {
+      "time": 3.1,
+      "type": "white",
+      "duration": 0.07,
+      "zoom": false
+    },
+    {
+      "time": 8.5,
+      "type": "yellow",
+      "duration": 0.15,
+      "zoom": true
+    },
+    {
+      "time": 9.0,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": false
+    },
+    {
+      "time": 15.9,
+      "type": "white",
+      "duration": 0.12,
+      "zoom": true
+    },
+    {
+      "time": 19.9,
+      "type": "yellow",
+      "duration": 0.2,
+      "zoom": true
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 8.5,
+      "end": 9.0,
+      "scale": 1.1,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 22.0,
+    "text": "*SPEED BEAT PHYSICS*",
+    "emoji": "🤯",
+    "color": "#FFD400",
+    "style": "photo",
+    "freeze": true,
+    "src": "emoji/1f92f.png"
+  },
+  "tints": [
+    {
+      "start": 2.2,
+      "end": 3.1,
+      "color": "cyan",
+      "strength": 0.35
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.55,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 2.2,
+      "file": "sounds/sfx/whoosh_reverse_01.wav",
+      "volume": 0.75,
+      "seek": 0.49,
+      "dur": 0.9
+    },
+    {
+      "time": 15.65,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 22.0,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.6
+    }
+  ],
+  "music": {
+    "file": "results/Speed_Wall_Run_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.5,
+    "name": "Close Eyes — DVRST"
+  },
+  "sceneCuts": [
+    12.567
+  ]
+}
