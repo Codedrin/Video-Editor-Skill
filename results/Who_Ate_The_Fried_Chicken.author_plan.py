@@ -94,9 +94,8 @@ notes = [  # (text, start, end) case notes sa itaas
 
 caps = [
     # ---------- HOOK (kulay)
-    action("WHO ATE THE FRIED CHICKEN?", 0.05, END(0) - 0.03, "yellow", y=0.12, emoji="🍗", type_dur=0.35),
-    say("JAMAL, WHERE'S / IT AT?", T(0, 61.3), T(0, 62.02), T(0, 62.45), {"JAMAL,": ORANGE}),
-    say("YOU / ATE IT.", T(0, 62.48), T(0, 63.2), END(0), {"ATE": "yellow", "IT.": "yellow"}, size=1.2),
+    action("WHO ATE THE FRIED CHICKEN?", 0.05, END(0) - 0.03, "yellow", y=0.22, emoji="🍗", type_dur=0.35),
+    say("JAMAL, WHERE'S / IT AT?", T(0, 61.3), T(0, 62.02), END(0), {"JAMAL,": ORANGE}),
     tw("2 MINUTES EARLIER...", SEGS[1]["out"], END(1), y=0.5, type_dur=0.45),
     # ---------- imbestigasyon (noir)
     say("BRO, WHO ATE THE / FRIED CHICKEN?", T(2, 2.48), T(2, 4.2), END(2), {"FRIED": "yellow", "CHICKEN?": "yellow"}),
@@ -125,14 +124,13 @@ p["arrows"], p["circles"] = [], []
 p["nameTags"] = [{"start": REVEAL + 0.15, "end": END(7), "text": "SUSPECT: JAMAL", "x": 0.5, "y": 0.2, "color": ORANGE}]
 p["grades"] = [{"start": SEGS[2]["out"], "end": REVEAL, "type": "noir"}]
 p["stamps"] = [
-    {"start": T(0, 62.55), "end": END(0), "text": "SUSPECT #1", "x": 0.5, "y": 0.3, "rotate": -9},
     {"start": T(2, 3.4), "end": END(2), "text": "CASE OPEN", "x": 0.7, "y": 0.29, "rotate": 8, "size": 0.065},
     {"start": REVEAL + 0.25, "end": T(7, 62.4), "text": "SUSPECT FOUND", "x": 0.5, "y": 0.33, "rotate": -7},
     {"start": T(10, 74.3), "end": T(10, 75.3), "text": "LIE", "x": 0.27, "y": 0.3, "rotate": -10, "size": 0.09},
 ]
 
 p["flashes"] = [
-    {"time": 0.0, "type": "white", "duration": 0.15, "zoom": True},
+    # walang flash sa 0.0: diretso ang loop mula sa dulo papunta sa simula
     {"time": SEGS[1]["out"], "type": "glitch", "duration": 0.3, "zoom": False},
     {"time": REVEAL, "type": "white", "duration": 0.3, "zoom": True},      # bumalik ang kulay: nahuli si Jamal
 ]
@@ -145,7 +143,17 @@ p["zooms"] = [
     {"start": T(6, 56.74), "end": END(6), "scale": 1.12, "x": 0.5, "y": 0.45},   # REALLY?!
     {"start": T(10, 73.9), "end": T(10, 75.3), "scale": 1.1, "x": 0.5, "y": 0.4},  # "No, I didn't."
 ]
-p["ending"] = {"start": FREEZE, "text": "CASE CLOSED", "emoji": "", "color": "white", "style": "case", "stamp": "GUILTY", "freeze": True}
+p["ending"] = {"start": FREEZE, "text": "CASE CLOSED", "emoji": "", "color": "white", "style": "case", "stamp": "GUILTY", "freeze": True, "fade": False}
+
+# "retention by action": CASE SOLVED bar. Sa hook nasa 80% (pahiwatig), babalik sa 0 sa rewind, tumataas sa bawat clue,
+# 100% lang sa GUILTY sa dulo.
+def step(t, v0, v1):
+    return [[t, v0], [t + 0.3, v1]]
+p["progress"] = [{"start": 0.0, "end": p["duration"], "label": "CASE SOLVED", "color": "#FF2A2A", "keyframes": [
+    [0.0, 80], [SEGS[1]["out"] + 0.1, 80], [END(1), 0],
+    *step(T(2, 3.4), 0, 10), *step(SEGS[4]["out"] + 0.3, 10, 30), *step(SEGS[5]["out"] + 0.05, 30, 50),
+    *step(REVEAL + 0.25, 50, 75), *step(SEGS[8]["out"] + 0.2, 75, 85), *step(SEGS[11]["out"] + 0.1, 85, 95),
+    *step(FREEZE + 0.3, 95, 100)]}]
 
 S = "sounds/sfx/"
 sfx = [(SEGS[1]["out"], "whoosh_reverse_01", 0.75, 1.39 - SEGS[1]["dur"], SEGS[1]["dur"])]   # rewind
@@ -170,7 +178,7 @@ A = "aformat=sample_rates=44100:channel_layouts=stereo"
 fc = [
     f"[0:a]atrim=40.0:{40.0 + hook:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=in:d=0.1,afade=t=out:st={hook - 0.25:.3f}:d=0.25,{A}[h]",
     f"anullsrc=r=44100:cl=stereo,atrim=0:{g_start - hook:.3f}[s]",
-    f"[0:a]atrim=0:{rest:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=out:st={rest - 1.5:.3f}:d=1.5,{A}[b]",
+    f"[0:a]atrim=0:{rest:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=out:st={rest - 0.5:.3f}:d=0.5,{A}[b]",
     "[h][s][b]concat=n=3:v=0:a=1[m]",
 ]
 mus = ROOT / "results/Who_Ate_The_Fried_Chicken_music.m4a"

@@ -72,27 +72,27 @@ FREEZE = T(3, 21.4)             # mukha ni Speed sa camera
 
 caps = [
     # ---------- HOOK
-    action("SPEED VS PHYSICS", 0.05, END(0) - 0.03, "yellow", y=0.12, emoji="😱", type_dur=0.3),
-    say("HE'S RUNNING / ON THE WALL", 0.25, 0.9, END(0), {"WALL": YEL}, y=0.27, size=1.15),
+    action("THE ONLY WAY OUT IS THE WALL", 0.05, END(0) - 0.03, "yellow", y=0.19, emoji="😱", type_dur=0.35),
+    say("CAN HE / MAKE IT OUT?", 0.25, 0.9, END(0), {"OUT?": YEL}, y=0.34, size=1.15),
     action("MOMENTS EARLIER", SEGS[1]["out"], END(1), "white", y=0.5, type_dur=0.2),
     # ---------- paliwanag
-    action("THE PHYSICS CHALLENGE", SEGS[2]["out"] + 0.03, END(2) - 0.03, "cyan", y=0.12, emoji="🤯", type_dur=0.3),
-    say("THIS IS THE / PHYSICS CHALLENGE", T(2, 0.66), T(2, 2.0), T(2, 2.0), {"PHYSICS": "cyan"}, y=0.3),
-    say("THE ONLY WAY UP IS / RUNNING ALL AROUND", T(2, 2.0), T(2, 4.34), T(2, 4.55), {"RUNNING": YEL}, y=0.3),
-    say("I'M STUCK / DOWN THERE", T(2, 4.58), T(2, 5.4), T(2, 5.88), y=0.3),
-    say("LET'S / GO!", T(2, 5.9), T(2, 6.25), END(2), {"GO!": YEL}, y=0.3, size=1.3),
+    action("THE PHYSICS CHALLENGE", SEGS[2]["out"] + 0.03, END(2) - 0.03, "cyan", y=0.19, emoji="🤯", type_dur=0.3),
+    say("THIS IS THE / PHYSICS CHALLENGE", T(2, 0.66), T(2, 2.0), T(2, 2.0), {"PHYSICS": "cyan"}, y=0.34),
+    say("THE ONLY WAY UP IS / RUNNING ALL AROUND", T(2, 2.0), T(2, 4.34), T(2, 4.55), {"RUNNING": YEL}, y=0.34),
+    say("I'M STUCK / DOWN THERE", T(2, 4.58), T(2, 5.4), T(2, 5.88), y=0.34),
+    say("LET'S / GO!", T(2, 5.9), T(2, 6.25), END(2), {"GO!": YEL}, y=0.34, size=1.3),
     # ---------- ang takbo (nasa itaas ang caption para hindi matakpan si Speed)
-    say("HE'S ACTUALLY / DOING IT", RUN + 0.1, RUN + 0.9, T(3, 12.2), y=0.22),
-    say("RUNNING ON / THE WALL", T(3, 12.3), T(3, 13.1), PASS - 0.05, {"WALL": YEL}, y=0.22, emoji="😱", emoji_at=T(3, 13.0)),
-    say("ALMOST / THERE…", PASS + 0.6, PASS + 1.3, TOP - 0.05, y=0.22),
-    say("HE MADE / IT!", TOP, TOP + 0.5, FREEZE - 0.05, {"IT!": YEL}, y=0.22, size=1.3),
+    say("HE'S ACTUALLY / DOING IT", RUN + 0.1, RUN + 0.9, T(3, 12.2), y=0.26),
+    say("RUNNING ON / THE WALL", T(3, 12.3), T(3, 13.1), PASS - 0.05, {"WALL": YEL}, y=0.26, emoji="😱", emoji_at=T(3, 13.0)),
+    say("ALMOST / THERE…", PASS + 0.6, PASS + 1.3, TOP - 0.05, y=0.26),
+    say("HE MADE / IT!", TOP, TOP + 0.5, FREEZE - 0.05, {"IT!": YEL}, y=0.26, size=1.3),
 ]
 p["captions"] = caps
 p["emojis"] = []
 p["nameTags"], p["arrows"], p["circles"] = [], [], []
 
 p["flashes"] = [
-    {"time": 0.0, "type": "white", "duration": 0.15, "zoom": True},
+    # walang flash sa 0.0: diretso ang loop mula sa dulo papunta sa simula
     {"time": T(0, 15.3), "type": "white", "duration": 0.12, "zoom": True},
     {"time": SEGS[1]["out"], "type": "glitch", "duration": 0.3, "zoom": False},
     {"time": SEGS[2]["out"], "type": "white", "duration": 0.07, "zoom": False},
@@ -105,7 +105,11 @@ p["tints"] = [{"start": SEGS[1]["out"], "end": END(1), "color": "cyan", "strengt
 p["zooms"] = [
     {"start": T(2, 5.9), "end": END(2), "scale": 1.1, "x": 0.5, "y": 0.45},
 ]
-p["ending"] = {"start": FREEZE, "text": "*SPEED BEAT PHYSICS*", "emoji": "🤯", "color": YEL, "style": "photo", "freeze": True}
+p["ending"] = {"start": FREEZE, "text": "*SPEED BEAT PHYSICS*", "emoji": "🤯", "color": YEL, "style": "photo", "freeze": True, "fade": False}
+# "retention by action": ESCAPE bar. Sa hook nasa ~60% (pahiwatig), babalik sa 0 sa rewind, 100% lang sa dulo.
+p["progress"] = [{"start": 0.0, "end": p["duration"], "label": "ESCAPE", "color": YEL, "keyframes": [
+    [0.0, 58], [END(0), 64], [SEGS[1]["out"] + 0.1, 64], [END(1), 0], [RUN, 0], [T(3, 12.3), 25], [PASS, 55],
+    [T(3, 18.0), 82], [TOP, 100]]}]
 
 S = "sounds/sfx/"
 sfx = [
@@ -132,7 +136,7 @@ A = "aformat=sample_rates=44100:channel_layouts=stereo"
 fc = [
     f"[0:a]atrim=60.0:{60.0 + hook:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=in:d=0.1,afade=t=out:st={hook - 0.25:.3f}:d=0.25,{A}[h]",
     f"anullsrc=r=44100:cl=stereo,atrim=0:{g_start - hook:.3f}[s]",
-    f"[0:a]atrim={off:.3f}:{off + rest:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},volume='if(gte(t\\,{RUN - g_start - 0.2:.2f})\\,0.7\\,1)':eval=frame,afade=t=in:d=0.3,afade=t=out:st={rest - 1.5:.3f}:d=1.5,{A}[b]",
+    f"[0:a]atrim={off:.3f}:{off + rest:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},volume='if(gte(t\\,{RUN - g_start - 0.2:.2f})\\,0.7\\,1)':eval=frame,afade=t=in:d=0.3,afade=t=out:st={rest - 0.5:.3f}:d=0.5,{A}[b]",
     "[h][s][b]concat=n=3:v=0:a=1[m]",
 ]
 mus = ROOT / "results/Speed_Wall_Run_music.m4a"

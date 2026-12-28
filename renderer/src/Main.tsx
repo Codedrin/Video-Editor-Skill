@@ -8,6 +8,7 @@ import {
   EmojiView,
   EndingView,
   NameTagView,
+  ProgressView,
   StampView,
   TitleCardView,
   Watermark,
@@ -198,6 +199,7 @@ export const Main: React.FC<{ plan: EditPlan }> = ({ plan }) => {
       {/* 3. arrows, name tags */}
       {plan.arrows.map((a, i) => <ArrowView key={`a${i}`} a={a} palette={p} />)}
       {plan.nameTags.map((n, i) => <NameTagView key={`n${i}`} n={n} palette={p} />)}
+      {(plan.progress ?? []).map((g, i) => <ProgressView key={`g${i}`} g={g} palette={p} />)}
       {(plan.stamps ?? []).map((s, i) => <StampView key={`s${i}`} s={s} i={i} palette={p} />)}
       {/* 4. emoji */}
       {plan.emojis.map((e, i) => <EmojiView key={`e${i}`} e={e} />)}

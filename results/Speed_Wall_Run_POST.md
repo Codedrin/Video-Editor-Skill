@@ -5,6 +5,12 @@
 **Source:** 9:16 na clip mula sa user (`raw-videos/Speed_Slide.mp4`, 24 s)
 **Kuwento:** ang "physics challenge". Nasa ilalim ng pink na butas si Speed, at ang tanging paraan paakyat ay tumakbo paikot sa pader. Tumakbo siya patagilid sa pader, nakaakyat, at tumakbo diretso sa camera na gulat ang mukha.
 
+## v2 (strategy na "retention by action")
+- **Hook na pahiwatig lang:** tumatakbo si Speed sa pader, may tanong na *"CAN HE MAKE IT OUT?"* at label na *"THE ONLY WAY OUT IS THE WALL"*. Hindi pa ipinapakita kung nakaakyat siya.
+- **ESCAPE progress bar sa itaas:** ~60% sa hook, babalik sa 0% sa rewind, at tataas habang tumatakbo. Aabot lang sa 100% sa "HE MADE IT!".
+- **Loop:** walang fade to black at walang flash sa simula. 1.4 s lang ang hold ng photo ending, kaya diretso itong uulit.
+- Haba: 23.5 s (dating 24.5 s).
+
 ## Title
 **Speed ran on the wall 😱**
 

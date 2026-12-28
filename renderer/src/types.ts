@@ -74,6 +74,7 @@ export type Ending = {
   freeze?: boolean; // i-freeze ang video sa simula ng ending
   y?: number; // emoji style: taas ng emoji (default 0.53); ang text ay 0.08 sa ilalim nito
   stamp?: string; // case style: salita sa tatak (default "GUILTY")
+  fade?: boolean; // false = walang fade to black sa dulo (para mag-loop ang Short)
 };
 
 // Color grade sa isang bahagi ng video. noir = B&W, mataas ang contrast, vignette at film grain
@@ -81,6 +82,10 @@ export type Grade = { start: number; end: number; type: "noir" };
 
 // Pulang rubber stamp na bumabagsak sa screen (hal. "CASE #001", "SUSPECT", "EVIDENCE")
 export type Stamp = { start: number; end: number; text: string; x: number; y: number; rotate?: number; color?: ColorName; size?: number };
+
+// "Retention by action" na progress bar sa itaas (hal. ESCAPE 0-100%, CASE SOLVED 0-100%)
+// keyframes: [oras, porsyento]; linear ang pagitan. Pumipintig kapag tumataas.
+export type Progress = { start: number; end: number; label: string; keyframes: [number, number][]; color?: ColorName; y?: number };
 
 // Buong-frame na kulay (hal. pula sa *FAILED*, berde sa *PERFECT*)
 export type Tint = { start: number; end: number; color: ColorName; strength?: number };
@@ -108,4 +113,5 @@ export type EditPlan = {
   tints?: Tint[];
   grades?: Grade[];
   stamps?: Stamp[];
+  progress?: Progress[];
 };

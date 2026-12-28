@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TYPE_FONT, FONT, resolveColor, textGlow } from "../style";
-import type { Arrow, Circle, Ellipse, EmojiItem, NameTag, Stamp, TitleCard } from "../types";
+import type { Arrow, Circle, Ellipse, EmojiItem, NameTag, Progress, Stamp, TitleCard } from "../types";
 
 type P = { palette: Record<string, string> };
 
@@ -237,7 +237,7 @@ export const StampView: React.FC<{ s: Stamp; i: number } & P> = ({ s, i, palette
 };
 
 // case ending: naka-freeze, bumagsak ang malaking tatak (GUILTY), tapos tina-type ang hatol sa ilalim
-const CaseEnding: React.FC<{ e: { start: number; text: string; color: string; stamp?: string } } & P> = ({ e, palette }) => {
+const CaseEnding: React.FC<{ e: { start: number; text: string; color: string; stamp?: string; fade?: boolean } } & P> = ({ e, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;
@@ -266,8 +266,48 @@ const CaseEnding: React.FC<{ e: { start: number; text: string; color: string; st
           </div>
         </div>
       ) : null}
-      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+      {e.fade === false ? null : <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />}
     </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------ Progress bar ("retention by action")
+const progAt = (k: [number, number][], t: number) => {
+  if (t <= k[0][0]) return k[0][1];
+  for (let i = 1; i < k.length; i++) {
+    if (t <= k[i][0]) {
+      const [t0, v0] = k[i - 1];
+      const [t1, v1] = k[i];
+      return v0 + ((v1 - v0) * (t - t0)) / Math.max(t1 - t0, 1e-3);
+    }
+  }
+  return k[k.length - 1][1];
+};
+
+export const ProgressView: React.FC<{ g: Progress } & P> = ({ g, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  if (t < g.start || t >= g.end || !g.keyframes.length) return null;
+  const v = Math.max(0, Math.min(100, progAt(g.keyframes, t)));
+  const dv = progAt(g.keyframes, t) - progAt(g.keyframes, t - 0.15);
+  const pulse = dv > 0.5 ? 1.06 : 1;
+  const color = resolveColor(g.color ?? "yellow", palette);
+  const w = 0.74 * width;
+  const h = 0.022 * height;
+  const px = 0.034 * width;
+  const appear = interpolate(t, [g.start, g.start + 0.15], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const full = v >= 99.5;
+  return (
+    <div style={{ position: "absolute", left: width / 2 - w / 2, top: (g.y ?? 0.045) * height, width: w, opacity: appear, transform: `scale(${pulse})`, transformOrigin: "50% 50%" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", fontFamily: FONT, fontWeight: 900, fontSize: px, color: "#fff", textShadow: "0 2px 4px rgba(0,0,0,0.9), 0 0 2px #000", marginBottom: px * 0.2, letterSpacing: "0.04em" }}>
+        <span>{g.label.toUpperCase()}</span>
+        <span style={{ color: full ? color : "#fff" }}>{Math.round(v)}%</span>
+      </div>
+      <div style={{ position: "relative", width: w, height: h, borderRadius: h / 2, background: "rgba(0,0,0,0.6)", border: "3px solid rgba(255,255,255,0.9)", overflow: "hidden", boxShadow: "0 3px 10px rgba(0,0,0,0.5)" }}>
+        <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: `${v}%`, background: color, boxShadow: `0 0 14px ${color}` }} />
+      </div>
+    </div>
   );
 };
 
@@ -323,7 +363,7 @@ export const SkullIcon: React.FC<{ size: number }> = ({ size }) => (
   </svg>
 );
 
-const SkullEnding: React.FC<{ e: { start: number; text: string; color: string } } & P> = ({ e, palette }) => {
+const SkullEnding: React.FC<{ e: { start: number; text: string; color: string; fade?: boolean } } & P> = ({ e, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;
@@ -347,12 +387,12 @@ const SkullEnding: React.FC<{ e: { start: number; text: string; color: string } 
           {e.text.slice(0, shown)}
         </div>
       ) : null}
-      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+      {e.fade === false ? null : <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />}
     </AbsoluteFill>
   );
 };
 
-export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string; stamp?: string; y?: number } } & P> = ({ e, palette }) => {
+export const EndingView: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; style?: string; stamp?: string; y?: number; fade?: boolean } } & P> = ({ e, palette }) => {
   if (e.style === "case") return <CaseEnding e={e} palette={palette} />;
   if (e.style === "skull") return <SkullEnding e={e} palette={palette} />;
   if (e.style === "photo") return (<><PhotoFrame start={e.start} /><EmojiEnding e={e} palette={palette} /></>);
@@ -375,7 +415,7 @@ const PhotoFrame: React.FC<{ start: number }> = ({ start }) => {
   );
 };
 
-const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; y?: number } } & P> = ({ e, palette }) => {
+const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | null; color: string; y?: number; fade?: boolean } } & P> = ({ e, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;
@@ -405,7 +445,7 @@ const EmojiEnding: React.FC<{ e: { start: number; text: string; src?: string | n
           {e.text.slice(0, shown)}
         </div>
       ) : null}
-      <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />
+      {e.fade === false ? null : <AbsoluteFill style={{ backgroundColor: "#000", opacity: fade }} />}
     </AbsoluteFill>
   );
 };

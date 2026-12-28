@@ -8,7 +8,7 @@ OUT = "raw-videos/Who_Ate_The_Fried_Chicken_cut.mp4"
 CW = 202  # 9:16 na bintana sa 640x360
 # (start, end, x_start, x_end, speed, mode, zoom, y_center)
 SEG = [
-    (61.3, 63.3, 0.48, 0.53, 1, "n", 1.3, 0.42),       # 0 HOOK: lumabas si Jamal, takip ang bibig, ngumunguya. "You ate it."
+    (61.3, 62.4, 0.48, 0.50, 1, "n", 1.3, 0.42),       # 0 HOOK (pahiwatig lang): lumabas si Jamal, takip ang bibig. Putol bago ang "You ate it."
     (40.0, 63.3, 0.50, 0.50, 25.9, "rev", 1.0, 0.5),   # 1 rewind (~0.9 s)
     (2.3, 4.35, 0.60, 0.62, 1, "n", 1.15, 0.4),        # 2 "Bro, who ate the fried chicken, bro?"
     (30.7, 32.3, 0.60, 0.42, 1, "n", 1.1, 0.42),       # 3 "Nah bro, let's get to the bottom of this"

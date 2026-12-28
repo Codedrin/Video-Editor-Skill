@@ -15,6 +15,12 @@
 
 Bago sa renderer (puwede nang gamitin sa susunod na edit): `grades` (noir), `stamps`, caption style na `typewriter`, at ending style na `case`.
 
+## v2 (strategy na "retention by action")
+- **Hook na pahiwatig lang (1.1 s):** lumabas si Jamal na nakatakip ang bibig, at nagtanong si Speed: "JAMAL, WHERE'S IT AT?". Putol ito bago ang "you ate it", at wala na ang SUSPECT #1 stamp.
+- **CASE SOLVED progress bar sa itaas:** 80% sa hook, babalik sa 0% sa rewind, at tataas sa bawat clue (10, 30, 50, 75, 85, 95). Aabot lang sa 100% sa GUILTY sa dulo.
+- **Loop:** walang fade to black at walang flash sa simula. Mula sa GUILTY, diretso ito pabalik kay Jamal na nakatakip ang bibig.
+- Haba: 31.5 s (dating 33.4 s).
+
 ## Title
 **Who ate the fried chicken? 🍗💀**
 
