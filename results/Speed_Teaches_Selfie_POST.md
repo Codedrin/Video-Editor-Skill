@@ -43,7 +43,7 @@ Would you know how to take a selfie with Speed? 📸👇
 ```
 
 ## Posting time
-Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
+Naka-schedule: **Dec 31, 8:00 AM PH** (public). Video ID: `xweMatNaZ3Q`, https://youtube.com/shorts/xweMatNaZ3Q
 
 ## Copyright
 ⚠️ Music: "Headlights (slowed)" (Alok & Alan Walker feat. KIDDO), mahina sa ilalim ng boses. Copyrighted ito, kaya pagka-upload, tingnan ang Studio → Content → Restrictions kung may claim (kadalasan ay ads lang ang napupunta sa may-ari, hindi block).
