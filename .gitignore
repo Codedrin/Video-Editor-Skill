@@ -7,3 +7,4 @@ __pycache__/
 sounds/sfx/_chop/
 raw-videos/streams/
 results/clips/**/*.mp4
+models/kokoro/
