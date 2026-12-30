@@ -77,12 +77,76 @@ const TypewriterView: React.FC<{ c: Caption; palette: Record<string, string> }> 
   );
 };
 
+// Documentary/storytime: maliit na puting text sa itim na pill (lower third) para sa AI narrator.
+// Buong parirala ang lumalabas; may kulay ang mga keyword (w.color).
+const NarratorView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ c, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  const longest = Math.max(...c.lines.map((l) => l.reduce((n, w) => n + w.text.length + 1, 0)));
+  const px = Math.min(0.05 * width * (c.size ?? 1), (0.84 * width) / (longest * 0.56));
+  const s = spring({ frame: frame - Math.round(c.start * fps), fps, config: { damping: 14, stiffness: 260, mass: 0.6 } });
+  const out = interpolate(t, [c.end - 3 / fps, c.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ opacity: out }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: c.y * height, display: "flex", justifyContent: "center", transform: `translateY(-50%) scale(${interpolate(s, [0, 1], [0.92, 1])})` }}>
+        <div style={{ background: "rgba(6,6,6,0.8)", borderRadius: px * 0.55, padding: `${px * 0.28}px ${px * 0.62}px`, boxShadow: "0 6px 18px rgba(0,0,0,0.45)", textAlign: "center" }}>
+          {c.lines.map((l, i) => (
+            <div key={i} style={{ fontFamily: FONT, fontWeight: 800, fontSize: px, lineHeight: 1.25, whiteSpace: "nowrap", letterSpacing: "0.01em" }}>
+              {l.map((w, j) => {
+                const col = resolveColor(w.color, palette);
+                const on = t >= w.start;
+                return (
+                  <span key={j} style={{ color: col, opacity: on ? 1 : 0.55, marginRight: j < l.length - 1 ? px * 0.26 : 0 }}>{w.text}</span>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Documentary/storytime: totoong sinabi ng tao, dilaw na may “quotation marks”, salita-salitang lumalabas.
+const QuoteView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ c, palette }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  const longest = Math.max(...c.lines.map((l) => l.reduce((n, w) => n + w.text.length + 1, 0) + 2));
+  const px = Math.min(0.06 * width * (c.size ?? 1), (0.88 * width) / (longest * 0.6));
+  const out = interpolate(t, [c.end - 3 / fps, c.end], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const nl = c.lines.length;
+  return (
+    <AbsoluteFill style={{ opacity: out }}>
+      {c.lines.map((l, i) => (
+        <div key={i} style={{ position: "absolute", left: 0, right: 0, top: c.y * height + i * px * 1.2, transform: "translateY(-50%)", display: "flex", justifyContent: "center", fontFamily: FONT, fontWeight: 900, fontSize: px, lineHeight: 1, whiteSpace: "nowrap" }}>
+          {l.map((w, j) => {
+            const f0 = Math.round(w.start * fps);
+            if (frame < f0) return null;
+            const pop = spring({ frame: frame - f0, fps, config: { damping: 11, stiffness: 260, mass: 0.6 } });
+            const col = resolveColor(w.color, palette);
+            const txt = `${i === 0 && j === 0 ? "\u201C" : ""}${w.text}${i === nl - 1 && j === l.length - 1 ? "\u201D" : ""}`;
+            return (
+              <span key={j} style={{ display: "inline-block", margin: `0 ${px * 0.13}px`, color: col, transform: `scale(${interpolate(pop, [0, 1], [1.15, 1])})`, WebkitTextStroke: `${px * 0.09}px #000`, paintOrder: "stroke fill", textShadow: `0 ${px * 0.06}px ${px * 0.18}px rgba(0,0,0,0.7)` }}>
+                {txt}
+              </span>
+            );
+          })}
+        </div>
+      ))}
+    </AbsoluteFill>
+  );
+};
+
 const CaptionView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ c, palette }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
   if (t < c.start || t >= c.end) return null;
   if (c.style === "typewriter") return <TypewriterView c={c} palette={palette} />;
+  if (c.style === "narrator") return <NarratorView c={c} palette={palette} />;
+  if (c.style === "quote") return <QuoteView c={c} palette={palette} />;
 
   const italic = c.style === "action";
   const longest = Math.max(...c.lines.map((l) => l.reduce((n, w) => n + w.text.length + 1, 0) + (l.some((w) => w.src) ? 2 : 0)));

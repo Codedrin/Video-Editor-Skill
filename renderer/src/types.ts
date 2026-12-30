@@ -15,7 +15,7 @@ export type Caption = {
   start: number;
   end: number;
   y: number; // 0..1 ng taas (center ng unang linya)
-  style: "normal" | "action" | "quote" | "typewriter"; // typewriter = case-file na tina-type (monospace, itim na label)
+  style: "normal" | "action" | "quote" | "typewriter" | "narrator"; // narrator = AI narrator sa itim na pill; quote = dilaw na “sinabi” ng tao // typewriter = case-file na tina-type (monospace, itim na label)
   sentiment?: string;
   lines: Word[][];
   size?: number; // multiplier ng font size (default 1)
