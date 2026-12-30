@@ -1,0 +1,1779 @@
+{
+  "name": "Japan_Top5_Doc",
+  "video": "work/Japan_Top5_Doc/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 70.1,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 5.22,
+      "y": 0.19,
+      "style": "normal",
+      "size": 0.9,
+      "lines": [
+        [
+          {
+            "text": "TOP",
+            "start": 0,
+            "end": 5.27,
+            "color": "white"
+          },
+          {
+            "text": "5",
+            "start": 0,
+            "end": 5.27,
+            "color": "#FFD400"
+          },
+          {
+            "text": "MOMENTS",
+            "start": 0,
+            "end": 5.27,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "SPEED",
+            "start": 0,
+            "end": 5.27,
+            "color": "white"
+          },
+          {
+            "text": "IN",
+            "start": 0,
+            "end": 5.27,
+            "color": "white"
+          },
+          {
+            "text": "JAPAN",
+            "start": 0,
+            "end": 5.27,
+            "color": "#FF3B30"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 0.02,
+      "end": 2.084,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "The",
+            "start": 0.12,
+            "end": 2.084,
+            "color": "white"
+          },
+          {
+            "text": "five",
+            "start": 0.513,
+            "end": 2.084,
+            "color": "#FFD400"
+          },
+          {
+            "text": "craziest",
+            "start": 0.906,
+            "end": 2.084,
+            "color": "#FFD400"
+          },
+          {
+            "text": "moments",
+            "start": 1.298,
+            "end": 2.084,
+            "color": "white"
+          },
+          {
+            "text": "of",
+            "start": 1.691,
+            "end": 2.084,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.084,
+      "end": 3.487,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "iShowSpeed",
+            "start": 2.084,
+            "end": 3.487,
+            "color": "white"
+          },
+          {
+            "text": "in",
+            "start": 2.551,
+            "end": 3.487,
+            "color": "white"
+          },
+          {
+            "text": "Japan.",
+            "start": 3.019,
+            "end": 3.487,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.487,
+      "end": 5.24,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "And",
+            "start": 3.487,
+            "end": 5.24,
+            "color": "white"
+          },
+          {
+            "text": "number",
+            "start": 3.837,
+            "end": 5.24,
+            "color": "#FFD400"
+          },
+          {
+            "text": "one",
+            "start": 4.188,
+            "end": 5.24,
+            "color": "white"
+          },
+          {
+            "text": "is",
+            "start": 4.539,
+            "end": 5.24,
+            "color": "white"
+          },
+          {
+            "text": "insane.",
+            "start": 4.889,
+            "end": 5.24,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.29,
+      "end": 6.205,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Number",
+            "start": 5.39,
+            "end": 6.205,
+            "color": "#FFD400"
+          },
+          {
+            "text": "five.",
+            "start": 5.797,
+            "end": 6.205,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.205,
+      "end": 8.174,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Speed",
+            "start": 6.205,
+            "end": 8.174,
+            "color": "white"
+          },
+          {
+            "text": "rode",
+            "start": 6.599,
+            "end": 8.174,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 6.993,
+            "end": 8.174,
+            "color": "white"
+          },
+          {
+            "text": "decorated",
+            "start": 7.386,
+            "end": 8.174,
+            "color": "white"
+          },
+          {
+            "text": "horse,",
+            "start": 7.78,
+            "end": 8.174,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.174,
+      "end": 9.84,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "in",
+            "start": 8.174,
+            "end": 9.84,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 8.531,
+            "end": 9.84,
+            "color": "white"
+          },
+          {
+            "text": "festival",
+            "start": 8.887,
+            "end": 9.84,
+            "color": "white"
+          },
+          {
+            "text": "parade.",
+            "start": 9.244,
+            "end": 9.84,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.39,
+      "end": 14.214,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Number",
+            "start": 13.49,
+            "end": 14.214,
+            "color": "#FFD400"
+          },
+          {
+            "text": "four.",
+            "start": 13.852,
+            "end": 14.214,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.214,
+      "end": 15.601,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Then",
+            "start": 14.214,
+            "end": 15.601,
+            "color": "white"
+          },
+          {
+            "text": "Jamal",
+            "start": 14.491,
+            "end": 15.601,
+            "color": "#FFD400"
+          },
+          {
+            "text": "climbed",
+            "start": 14.769,
+            "end": 15.601,
+            "color": "white"
+          },
+          {
+            "text": "on",
+            "start": 15.046,
+            "end": 15.601,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 15.323,
+            "end": 15.601,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.601,
+      "end": 16.204,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "horse",
+            "start": 15.601,
+            "end": 16.204,
+            "color": "white"
+          },
+          {
+            "text": "too,",
+            "start": 15.902,
+            "end": 16.204,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.204,
+      "end": 17.44,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "and",
+            "start": 16.204,
+            "end": 17.44,
+            "color": "white"
+          },
+          {
+            "text": "started",
+            "start": 16.606,
+            "end": 17.44,
+            "color": "white"
+          },
+          {
+            "text": "singing.",
+            "start": 17.008,
+            "end": 17.44,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.89,
+      "end": 27.747,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Number",
+            "start": 26.99,
+            "end": 27.747,
+            "color": "#FFD400"
+          },
+          {
+            "text": "three.",
+            "start": 27.369,
+            "end": 27.747,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.747,
+      "end": 28.854,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "While",
+            "start": 27.747,
+            "end": 28.854,
+            "color": "white"
+          },
+          {
+            "text": "meeting",
+            "start": 28.116,
+            "end": 28.854,
+            "color": "white"
+          },
+          {
+            "text": "fans,",
+            "start": 28.485,
+            "end": 28.854,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 28.854,
+      "end": 30.484,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Speed",
+            "start": 28.854,
+            "end": 30.484,
+            "color": "white"
+          },
+          {
+            "text": "suddenly",
+            "start": 29.261,
+            "end": 30.484,
+            "color": "white"
+          },
+          {
+            "text": "dropped",
+            "start": 29.669,
+            "end": 30.484,
+            "color": "white"
+          },
+          {
+            "text": "down,",
+            "start": 30.076,
+            "end": 30.484,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.484,
+      "end": 32.24,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "and",
+            "start": 30.484,
+            "end": 32.24,
+            "color": "white"
+          },
+          {
+            "text": "started",
+            "start": 30.969,
+            "end": 32.24,
+            "color": "white"
+          },
+          {
+            "text": "breakdancing.",
+            "start": 31.455,
+            "end": 32.24,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 38.09,
+      "end": 38.937,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Number",
+            "start": 38.19,
+            "end": 38.937,
+            "color": "#FFD400"
+          },
+          {
+            "text": "two.",
+            "start": 38.563,
+            "end": 38.937,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 38.937,
+      "end": 40.837,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "A",
+            "start": 38.937,
+            "end": 40.837,
+            "color": "white"
+          },
+          {
+            "text": "real",
+            "start": 39.317,
+            "end": 40.837,
+            "color": "white"
+          },
+          {
+            "text": "samurai",
+            "start": 39.697,
+            "end": 40.837,
+            "color": "#FFD400"
+          },
+          {
+            "text": "master",
+            "start": 40.077,
+            "end": 40.837,
+            "color": "white"
+          },
+          {
+            "text": "showed",
+            "start": 40.457,
+            "end": 40.837,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 40.837,
+      "end": 41.923,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "them",
+            "start": 40.837,
+            "end": 41.923,
+            "color": "white"
+          },
+          {
+            "text": "how",
+            "start": 41.108,
+            "end": 41.923,
+            "color": "white"
+          },
+          {
+            "text": "to",
+            "start": 41.38,
+            "end": 41.923,
+            "color": "white"
+          },
+          {
+            "text": "cut,",
+            "start": 41.651,
+            "end": 41.923,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 41.923,
+      "end": 43.44,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "with",
+            "start": 41.923,
+            "end": 43.44,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 42.262,
+            "end": 43.44,
+            "color": "white"
+          },
+          {
+            "text": "safety",
+            "start": 42.601,
+            "end": 43.44,
+            "color": "#FFD400"
+          },
+          {
+            "text": "sword.",
+            "start": 42.941,
+            "end": 43.44,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 52.89,
+      "end": 53.929,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "And",
+            "start": 52.99,
+            "end": 53.929,
+            "color": "white"
+          },
+          {
+            "text": "number",
+            "start": 53.303,
+            "end": 53.929,
+            "color": "#FFD400"
+          },
+          {
+            "text": "one.",
+            "start": 53.616,
+            "end": 53.929,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 53.929,
+      "end": 55.306,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "It",
+            "start": 53.929,
+            "end": 55.306,
+            "color": "white"
+          },
+          {
+            "text": "was",
+            "start": 54.204,
+            "end": 55.306,
+            "color": "white"
+          },
+          {
+            "text": "Speed's",
+            "start": 54.48,
+            "end": 55.306,
+            "color": "#FFD400"
+          },
+          {
+            "text": "turn",
+            "start": 54.755,
+            "end": 55.306,
+            "color": "white"
+          },
+          {
+            "text": "to",
+            "start": 55.031,
+            "end": 55.306,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 55.306,
+      "end": 56.54,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "become",
+            "start": 55.306,
+            "end": 56.54,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 55.661,
+            "end": 56.54,
+            "color": "white"
+          },
+          {
+            "text": "samurai.",
+            "start": 56.015,
+            "end": 56.54,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.29,
+      "end": 6.07,
+      "y": 0.43,
+      "style": "normal",
+      "size": 2.8,
+      "lines": [
+        [
+          {
+            "text": "#5",
+            "start": 5.29,
+            "end": 6.07,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 13.34,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "typeDuration": 0.35,
+      "emoji": "🐴",
+      "emojiAt": 5.67,
+      "lines": [
+        [
+          {
+            "text": "*#5",
+            "start": 5.32,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 5.32,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "FESTIVAL",
+            "start": 5.32,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "HORSE*",
+            "start": 5.32,
+            "end": 13.37,
+            "color": "white"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/1f434.png"
+    },
+    {
+      "start": 13.39,
+      "end": 14.17,
+      "y": 0.43,
+      "style": "normal",
+      "size": 2.8,
+      "lines": [
+        [
+          {
+            "text": "#4",
+            "start": 13.39,
+            "end": 14.17,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.42,
+      "end": 26.84,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "typeDuration": 0.35,
+      "emoji": "🤠",
+      "emojiAt": 13.77,
+      "lines": [
+        [
+          {
+            "text": "*#4",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "JAMAL'S",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "OLD",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "TOWN",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "ROAD*",
+            "start": 13.42,
+            "end": 26.87,
+            "color": "white"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/1f920.png"
+    },
+    {
+      "start": 26.89,
+      "end": 27.67,
+      "y": 0.43,
+      "style": "normal",
+      "size": 2.8,
+      "lines": [
+        [
+          {
+            "text": "#3",
+            "start": 26.89,
+            "end": 27.67,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.92,
+      "end": 38.04,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "typeDuration": 0.35,
+      "emoji": "🕺",
+      "emojiAt": 27.27,
+      "lines": [
+        [
+          {
+            "text": "*#3",
+            "start": 26.92,
+            "end": 38.07,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 26.92,
+            "end": 38.07,
+            "color": "white"
+          },
+          {
+            "text": "SURPRISE",
+            "start": 26.92,
+            "end": 38.07,
+            "color": "white"
+          },
+          {
+            "text": "BREAKDANCE*",
+            "start": 26.92,
+            "end": 38.07,
+            "color": "white"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/1f57a.png"
+    },
+    {
+      "start": 38.09,
+      "end": 38.87,
+      "y": 0.43,
+      "style": "normal",
+      "size": 2.8,
+      "lines": [
+        [
+          {
+            "text": "#2",
+            "start": 38.09,
+            "end": 38.87,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 38.12,
+      "end": 52.84,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "typeDuration": 0.35,
+      "emoji": "⚔️",
+      "emojiAt": 38.47,
+      "lines": [
+        [
+          {
+            "text": "*#2",
+            "start": 38.12,
+            "end": 52.87,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 38.12,
+            "end": 52.87,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 38.12,
+            "end": 52.87,
+            "color": "white"
+          },
+          {
+            "text": "SAFETY",
+            "start": 38.12,
+            "end": 52.87,
+            "color": "white"
+          },
+          {
+            "text": "SWORD*",
+            "start": 38.12,
+            "end": 52.87,
+            "color": "white"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/2694.png"
+    },
+    {
+      "start": 52.89,
+      "end": 53.67,
+      "y": 0.43,
+      "style": "normal",
+      "size": 2.8,
+      "lines": [
+        [
+          {
+            "text": "#1",
+            "start": 52.89,
+            "end": 53.67,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 52.92,
+      "end": 68.69,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "typeDuration": 0.35,
+      "emoji": "⚔️",
+      "emojiAt": 53.27,
+      "lines": [
+        [
+          {
+            "text": "*#1",
+            "start": 52.92,
+            "end": 68.77,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 52.92,
+            "end": 68.77,
+            "color": "white"
+          },
+          {
+            "text": "SPEED",
+            "start": 52.92,
+            "end": 68.77,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 52.92,
+            "end": 68.77,
+            "color": "white"
+          },
+          {
+            "text": "SAMURAI*",
+            "start": 52.92,
+            "end": 68.77,
+            "color": "white"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/2694.png"
+    },
+    {
+      "start": 9.87,
+      "end": 11.18,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "iShow",
+            "start": 9.87,
+            "end": 11.18,
+            "color": "#FFD400"
+          },
+          {
+            "text": "speed.",
+            "start": 10.39,
+            "end": 11.18,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.21,
+      "end": 13.34,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Riding",
+            "start": 11.21,
+            "end": 13.34,
+            "color": "#FFD400"
+          },
+          {
+            "text": "a",
+            "start": 11.39,
+            "end": 13.34,
+            "color": "#FFD400"
+          },
+          {
+            "text": "horse",
+            "start": 11.55,
+            "end": 13.34,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "in",
+            "start": 11.79,
+            "end": 13.34,
+            "color": "#FFD400"
+          },
+          {
+            "text": "Japan.",
+            "start": 12.45,
+            "end": 13.34,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.75,
+      "end": 19.9,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Hey,",
+            "start": 17.75,
+            "end": 19.9,
+            "color": "#FFD400"
+          },
+          {
+            "text": "I'm",
+            "start": 18.49,
+            "end": 19.9,
+            "color": "#FFD400"
+          },
+          {
+            "text": "gonna",
+            "start": 18.73,
+            "end": 19.9,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "take",
+            "start": 19.03,
+            "end": 19.9,
+            "color": "#FFD400"
+          },
+          {
+            "text": "my",
+            "start": 19.49,
+            "end": 19.9,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 19.93,
+      "end": 21.56,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "horse",
+            "start": 19.93,
+            "end": 21.56,
+            "color": "#FFD400"
+          },
+          {
+            "text": "to",
+            "start": 20.47,
+            "end": 21.56,
+            "color": "#FFD400"
+          },
+          {
+            "text": "the",
+            "start": 20.75,
+            "end": 21.56,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "old",
+            "start": 21.01,
+            "end": 21.56,
+            "color": "#FFD400"
+          },
+          {
+            "text": "town",
+            "start": 21.23,
+            "end": 21.56,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.59,
+      "end": 22.24,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "road.",
+            "start": 21.59,
+            "end": 22.24,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.39,
+      "end": 24.3,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Poor",
+            "start": 22.39,
+            "end": 24.3,
+            "color": "#FFD400"
+          },
+          {
+            "text": "horse.",
+            "start": 22.59,
+            "end": 24.3,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 24.33,
+      "end": 25.66,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Why",
+            "start": 24.33,
+            "end": 25.66,
+            "color": "#FFD400"
+          },
+          {
+            "text": "are",
+            "start": 24.91,
+            "end": 25.66,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you",
+            "start": 25.03,
+            "end": 25.66,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "doing",
+            "start": 25.17,
+            "end": 25.66,
+            "color": "#FFD400"
+          },
+          {
+            "text": "this",
+            "start": 25.49,
+            "end": 25.66,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.69,
+      "end": 26.84,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "to",
+            "start": 25.69,
+            "end": 26.84,
+            "color": "#FFD400"
+          },
+          {
+            "text": "this",
+            "start": 25.79,
+            "end": 26.84,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "horse,",
+            "start": 25.93,
+            "end": 26.84,
+            "color": "#FFD400"
+          },
+          {
+            "text": "bro?",
+            "start": 26.31,
+            "end": 26.84,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 43.59,
+      "end": 45.28,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Sensei,",
+            "start": 43.59,
+            "end": 45.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "shouldn't",
+            "start": 44.39,
+            "end": 45.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "we",
+            "start": 44.73,
+            "end": 45.28,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "be",
+            "start": 44.91,
+            "end": 45.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "cutting",
+            "start": 45.15,
+            "end": 45.28,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 45.31,
+      "end": 45.84,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "a",
+            "start": 45.31,
+            "end": 45.84,
+            "color": "#FFD400"
+          },
+          {
+            "text": "rock?",
+            "start": 45.45,
+            "end": 45.84,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 61.43,
+      "end": 64.44,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Let's",
+            "start": 61.43,
+            "end": 64.44,
+            "color": "#FFD400"
+          },
+          {
+            "text": "go,",
+            "start": 62.09,
+            "end": 64.44,
+            "color": "#FFD400"
+          },
+          {
+            "text": "bro!",
+            "start": 62.65,
+            "end": 64.44,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 64.47,
+      "end": 68.02,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "I'm",
+            "start": 64.47,
+            "end": 68.02,
+            "color": "#FFD400"
+          },
+          {
+            "text": "a",
+            "start": 65.11,
+            "end": 68.02,
+            "color": "#FFD400"
+          },
+          {
+            "text": "samurai!",
+            "start": 65.25,
+            "end": 68.02,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 68.05,
+      "end": 68.74,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Let's",
+            "start": 68.05,
+            "end": 68.74,
+            "color": "#FFD400"
+          },
+          {
+            "text": "go!",
+            "start": 68.41,
+            "end": 68.74,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 34.62,
+      "end": 35.97,
+      "y": 0.6,
+      "style": "normal",
+      "emoji": "🤯",
+      "emojiAt": 34.77,
+      "lines": [
+        [
+          {
+            "text": "WAIT",
+            "start": 34.62,
+            "end": 35.97,
+            "color": "white"
+          },
+          {
+            "text": "WHAT?!",
+            "start": 34.77,
+            "end": 35.97,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "emojiSrc": "emoji/1f92f.png"
+    },
+    {
+      "start": 49.27,
+      "end": 51.17,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "What",
+            "start": 49.27,
+            "end": 51.17,
+            "color": "#FFD400"
+          },
+          {
+            "text": "the",
+            "start": 49.42,
+            "end": 51.17,
+            "color": "#FFD400"
+          },
+          {
+            "text": "hell?!",
+            "start": 49.62,
+            "end": 51.17,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 51.27,
+      "end": 52.84,
+      "y": 0.6,
+      "style": "quote",
+      "size": 1.2,
+      "lines": [
+        [
+          {
+            "text": "Sensei!",
+            "start": 51.27,
+            "end": 52.87,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 5.27,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 13.37,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 26.87,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 38.07,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 52.87,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 47.37,
+      "type": "white",
+      "duration": 0.08,
+      "zoom": true
+    },
+    {
+      "time": 59.54,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 64.47,
+      "type": "yellow",
+      "duration": 0.15,
+      "zoom": true
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 5.27,
+      "end": 9.87,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 13.37,
+      "end": 17.47,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 26.87,
+      "end": 32.27,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 38.07,
+      "end": 43.47,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 52.87,
+      "end": 56.57,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 68.72,
+    "text": "*SAMURAI SPEED*",
+    "emoji": "⚔️",
+    "color": "#FFD400",
+    "style": "photo",
+    "freeze": true,
+    "fade": false,
+    "src": "emoji/2694.png"
+  },
+  "tints": [],
+  "sfx": [
+    {
+      "time": 5.07,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 5.29,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 13.17,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 13.39,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 26.67,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 26.89,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 34.57,
+      "file": "sounds/sfx/whoosh_soft_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 37.87,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 38.09,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 47.22,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 47.37,
+      "file": "sounds/sfx/impact_snap_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 52.67,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 52.89,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 59.39,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 59.54,
+      "file": "sounds/sfx/impact_snap_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 68.72,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.5
+    }
+  ],
+  "music": {
+    "file": "results/Japan_Top5_Doc_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.55,
+    "name": "RAPTURE — INTERWORLD"
+  },
+  "sceneCuts": [
+    5.3,
+    9.9,
+    13.4,
+    22.3,
+    26.9,
+    38.1,
+    43.5,
+    45.9,
+    48.9,
+    52.9,
+    61.0
+  ],
+  "watermarkY": 0.84,
+  "stamps": [],
+  "grades": [],
+  "progress": [
+    {
+      "start": 0.0,
+      "end": 70.1,
+      "label": "COUNTDOWN",
+      "color": "#FFD400",
+      "keyframes": [
+        [
+          0.0,
+          88
+        ],
+        [
+          5.22,
+          90
+        ],
+        [
+          5.27,
+          0
+        ],
+        [
+          5.569999999999999,
+          10
+        ],
+        [
+          13.37,
+          10
+        ],
+        [
+          13.67,
+          30
+        ],
+        [
+          26.87,
+          30
+        ],
+        [
+          27.17,
+          50
+        ],
+        [
+          38.07,
+          50
+        ],
+        [
+          38.37,
+          70
+        ],
+        [
+          52.87,
+          70
+        ],
+        [
+          53.169999999999995,
+          85
+        ],
+        [
+          64.47,
+          85
+        ],
+        [
+          64.77,
+          100
+        ]
+      ]
+    }
+  ]
+}
