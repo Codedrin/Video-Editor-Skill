@@ -1,0 +1,984 @@
+{
+  "name": "Speed_Teaches_Selfie",
+  "video": "work/Speed_Teaches_Selfie/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 34.118,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 4.65,
+      "y": 0.13,
+      "style": "normal",
+      "size": 1.05,
+      "lines": [
+        [
+          {
+            "text": "SPEED",
+            "start": 0.0,
+            "end": 4.7,
+            "color": "white"
+          },
+          {
+            "text": "IN",
+            "start": 0.0,
+            "end": 4.7,
+            "color": "white"
+          },
+          {
+            "text": "JAPAN",
+            "start": 0.0,
+            "end": 4.7,
+            "color": "#FF3B30"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "iShowSpeed",
+            "start": 0.0,
+            "end": 2.5,
+            "color": "#FFD400"
+          },
+          {
+            "text": "met",
+            "start": 0.357,
+            "end": 2.5,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 0.714,
+            "end": 2.5,
+            "color": "white"
+          },
+          {
+            "text": "little",
+            "start": 1.071,
+            "end": 2.5,
+            "color": "white"
+          },
+          {
+            "text": "fan",
+            "start": 1.429,
+            "end": 2.5,
+            "color": "white"
+          },
+          {
+            "text": "in",
+            "start": 1.786,
+            "end": 2.5,
+            "color": "white"
+          },
+          {
+            "text": "Japan,",
+            "start": 2.143,
+            "end": 2.5,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.5,
+      "end": 4.68,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "who",
+            "start": 2.5,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "didn't",
+            "start": 2.772,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "know",
+            "start": 3.045,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "how",
+            "start": 3.318,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "to",
+            "start": 3.59,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "take",
+            "start": 3.863,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 4.135,
+            "end": 4.68,
+            "color": "white"
+          },
+          {
+            "text": "selfie.",
+            "start": 4.408,
+            "end": 4.68,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.55,
+      "end": 5.72,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "During",
+            "start": 4.55,
+            "end": 5.72,
+            "color": "white"
+          },
+          {
+            "text": "his",
+            "start": 4.94,
+            "end": 5.72,
+            "color": "white"
+          },
+          {
+            "text": "stream,",
+            "start": 5.33,
+            "end": 5.72,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.72,
+      "end": 7.58,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "fans",
+            "start": 5.72,
+            "end": 7.58,
+            "color": "white"
+          },
+          {
+            "text": "ran",
+            "start": 6.03,
+            "end": 7.58,
+            "color": "white"
+          },
+          {
+            "text": "up",
+            "start": 6.34,
+            "end": 7.58,
+            "color": "white"
+          },
+          {
+            "text": "to",
+            "start": 6.65,
+            "end": 7.58,
+            "color": "white"
+          },
+          {
+            "text": "Speed's",
+            "start": 6.96,
+            "end": 7.58,
+            "color": "white"
+          },
+          {
+            "text": "car.",
+            "start": 7.27,
+            "end": 7.58,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.9,
+      "end": 10.38,
+      "y": 0.5,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Are",
+            "start": 7.9,
+            "end": 10.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you",
+            "start": 8.1,
+            "end": 10.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "my",
+            "start": 9.5,
+            "end": 10.38,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "fan",
+            "start": 9.6,
+            "end": 10.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "too,",
+            "start": 9.8,
+            "end": 10.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "bro?",
+            "start": 10.1,
+            "end": 10.38,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.6,
+      "end": 11.95,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Bro,",
+            "start": 10.6,
+            "end": 11.95,
+            "color": "#FFD400"
+          },
+          {
+            "text": "here,",
+            "start": 11.1,
+            "end": 11.95,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you're",
+            "start": 11.3,
+            "end": 11.95,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "NOT",
+            "start": 11.3,
+            "end": 11.95,
+            "color": "#FFD400"
+          },
+          {
+            "text": "giving",
+            "start": 11.4,
+            "end": 11.95,
+            "color": "#FFD400"
+          },
+          {
+            "text": "to",
+            "start": 11.6,
+            "end": 11.95,
+            "color": "#FFD400"
+          },
+          {
+            "text": "me.",
+            "start": 11.7,
+            "end": 11.95,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.0,
+      "end": 13.38,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "He",
+            "start": 12.0,
+            "end": 13.38,
+            "color": "white"
+          },
+          {
+            "text": "don't",
+            "start": 12.1,
+            "end": 13.38,
+            "color": "white"
+          },
+          {
+            "text": "know",
+            "start": 12.2,
+            "end": 13.38,
+            "color": "white"
+          },
+          {
+            "text": "how",
+            "start": 12.6,
+            "end": 13.38,
+            "color": "white"
+          },
+          {
+            "text": "to",
+            "start": 12.7,
+            "end": 13.38,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "take",
+            "start": 12.7,
+            "end": 13.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "a",
+            "start": 12.8,
+            "end": 13.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "picture,",
+            "start": 12.9,
+            "end": 13.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "bro.",
+            "start": 13.2,
+            "end": 13.38,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.15,
+      "end": 15.05,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "But",
+            "start": 13.15,
+            "end": 15.05,
+            "color": "white"
+          },
+          {
+            "text": "instead",
+            "start": 13.53,
+            "end": 15.05,
+            "color": "white"
+          },
+          {
+            "text": "of",
+            "start": 13.91,
+            "end": 15.05,
+            "color": "white"
+          },
+          {
+            "text": "driving",
+            "start": 14.29,
+            "end": 15.05,
+            "color": "white"
+          },
+          {
+            "text": "away,",
+            "start": 14.67,
+            "end": 15.05,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.05,
+      "end": 17.48,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Speed",
+            "start": 15.05,
+            "end": 17.48,
+            "color": "white"
+          },
+          {
+            "text": "did",
+            "start": 15.536,
+            "end": 17.48,
+            "color": "white"
+          },
+          {
+            "text": "something",
+            "start": 16.022,
+            "end": 17.48,
+            "color": "white"
+          },
+          {
+            "text": "nobody",
+            "start": 16.508,
+            "end": 17.48,
+            "color": "#FFD400"
+          },
+          {
+            "text": "expected.",
+            "start": 16.994,
+            "end": 17.48,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.6,
+      "end": 18.55,
+      "y": 0.5,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Look,",
+            "start": 17.6,
+            "end": 18.55,
+            "color": "#FFD400"
+          },
+          {
+            "text": "look.",
+            "start": 18.1,
+            "end": 18.55,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.6,
+      "end": 20.15,
+      "y": 0.5,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "This",
+            "start": 18.6,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "is",
+            "start": 18.7,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "how",
+            "start": 18.8,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you",
+            "start": 18.8,
+            "end": 20.15,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "take",
+            "start": 18.9,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "a",
+            "start": 19.0,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "selfie,",
+            "start": 19.1,
+            "end": 20.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "G.",
+            "start": 19.5,
+            "end": 20.15,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.2,
+      "end": 20.68,
+      "y": 0.5,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Come",
+            "start": 20.2,
+            "end": 20.68,
+            "color": "#FFD400"
+          },
+          {
+            "text": "here.",
+            "start": 20.4,
+            "end": 20.68,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.8,
+      "end": 23.28,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "You",
+            "start": 20.8,
+            "end": 23.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "gotta",
+            "start": 21.2,
+            "end": 23.28,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "point",
+            "start": 21.5,
+            "end": 23.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "it",
+            "start": 22.6,
+            "end": 23.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "UP,",
+            "start": 22.8,
+            "end": 23.28,
+            "color": "#FFD400"
+          },
+          {
+            "text": "bro.",
+            "start": 23.1,
+            "end": 23.28,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.4,
+      "end": 24.75,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Alright,",
+            "start": 23.4,
+            "end": 24.75,
+            "color": "#FFD400"
+          },
+          {
+            "text": "now",
+            "start": 23.7,
+            "end": 24.75,
+            "color": "#FFD400"
+          },
+          {
+            "text": "press",
+            "start": 23.7,
+            "end": 24.75,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "the",
+            "start": 23.9,
+            "end": 24.75,
+            "color": "#FFD400"
+          },
+          {
+            "text": "white",
+            "start": 24.1,
+            "end": 24.75,
+            "color": "#FFD400"
+          },
+          {
+            "text": "one.",
+            "start": 24.5,
+            "end": 24.75,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 24.8,
+      "end": 25.38,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Press",
+            "start": 24.8,
+            "end": 25.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "the",
+            "start": 25.0,
+            "end": 25.38,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "white",
+            "start": 25.1,
+            "end": 25.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "one.",
+            "start": 25.2,
+            "end": 25.38,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.5,
+      "end": 26.98,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "That's",
+            "start": 25.5,
+            "end": 26.98,
+            "color": "#FFD400"
+          },
+          {
+            "text": "how",
+            "start": 25.9,
+            "end": 26.98,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you",
+            "start": 26.0,
+            "end": 26.98,
+            "color": "#FFD400"
+          },
+          {
+            "text": "take",
+            "start": 26.1,
+            "end": 26.98,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "a",
+            "start": 26.2,
+            "end": 26.98,
+            "color": "#FFD400"
+          },
+          {
+            "text": "selfie,",
+            "start": 26.4,
+            "end": 26.98,
+            "color": "white"
+          },
+          {
+            "text": "bro.",
+            "start": 26.7,
+            "end": 26.98,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.05,
+      "end": 29.38,
+      "y": 0.715,
+      "style": "narrator",
+      "lines": [
+        [
+          {
+            "text": "Then",
+            "start": 27.05,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "the",
+            "start": 27.341,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "fans",
+            "start": 27.633,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "had",
+            "start": 27.924,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "a",
+            "start": 28.215,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "surprise",
+            "start": 28.506,
+            "end": 29.38,
+            "color": "#FFD400"
+          },
+          {
+            "text": "for",
+            "start": 28.797,
+            "end": 29.38,
+            "color": "white"
+          },
+          {
+            "text": "him.",
+            "start": 29.089,
+            "end": 29.38,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 29.5,
+      "end": 31.15,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Oh,",
+            "start": 29.5,
+            "end": 31.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "you",
+            "start": 29.9,
+            "end": 31.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "give",
+            "start": 30.0,
+            "end": 31.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "me",
+            "start": 30.1,
+            "end": 31.15,
+            "color": "#FFD400"
+          }
+        ],
+        [
+          {
+            "text": "one",
+            "start": 30.2,
+            "end": 31.15,
+            "color": "#FFD400"
+          },
+          {
+            "text": "piece!",
+            "start": 30.5,
+            "end": 31.15,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 31.2,
+      "end": 32.55,
+      "y": 0.6,
+      "style": "quote",
+      "lines": [
+        [
+          {
+            "text": "Yes!",
+            "start": 31.2,
+            "end": 32.55,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.2
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 7.6,
+      "type": "white",
+      "duration": 0.08,
+      "zoom": false
+    },
+    {
+      "time": 13.4,
+      "type": "white",
+      "duration": 0.08,
+      "zoom": false
+    },
+    {
+      "time": 29.4,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 4.7,
+      "end": 7.6,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 13.4,
+      "end": 17.5,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    },
+    {
+      "start": 27.0,
+      "end": 29.4,
+      "scale": 1.07,
+      "x": 0.5,
+      "y": 0.45
+    }
+  ],
+  "ending": {
+    "start": 32.550000000000004,
+    "text": "*FAN FOR LIFE*",
+    "emoji": "🫶",
+    "color": "#FFD400",
+    "style": "photo",
+    "freeze": true,
+    "fade": false,
+    "src": "emoji/1faf6.png"
+  },
+  "tints": [],
+  "sfx": [
+    {
+      "time": 32.55,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.45
+    }
+  ],
+  "music": {
+    "file": "results/Speed_Teaches_Selfie_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.45,
+    "name": "Cool chill flex"
+  },
+  "sceneCuts": [
+    4.7,
+    7.6,
+    10.4,
+    13.4,
+    17.5,
+    20.7,
+    21.733,
+    27.0,
+    29.4
+  ],
+  "watermarkY": 0.84,
+  "grades": [],
+  "stamps": [],
+  "progress": []
+}
