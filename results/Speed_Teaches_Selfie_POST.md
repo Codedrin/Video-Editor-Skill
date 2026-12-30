@@ -11,7 +11,7 @@ Batay sa reference na `references/Speed_Found_Fake_Balun_Shoes_Storytime.mp4`.
 - **Mga quote ni Speed:** dilaw na text na may **“quotation marks”**, lumalabas habang sinasabi.
 - **Split screen** sa usapan (mga fan sa itaas, si Speed sa ibaba).
 - Dahan-dahang zoom sa mga bahaging may narrator.
-- **Walang background music, SFX lang** sa mga nakikitang aksyon: whoosh kapag nahati ang screen, riser at bass hit papunta sa pagtuturo, camera shutter at flash sa selfie, pop sa regalo, at impact sa freeze.
+- **Mahinang background music** ("Headlights (slowed)", mga 10–12 dB sa ilalim ng boses), at **SFX** sa mga nakikitang aksyon: whoosh kapag nahati ang screen, riser at bass hit papunta sa pagtuturo, camera shutter at flash sa selfie, pop sa regalo, at impact sa freeze.
 - Hook = buod ng kuwento + pahiwatig ng payoff (ang selfie nila), may "SPEED IN JAPAN".
 - Loop ending: photo freeze na *FAN FOR LIFE* 🫶, walang fade.
 
@@ -46,7 +46,7 @@ Would you know how to take a selfie with Speed? 📸👇
 Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
 
 ## Copyright
-Walang background music (SFX lang), kaya walang inaasahang music claim.
+⚠️ Music: "Headlights (slowed)" (Alok & Alan Walker feat. KIDDO), mahina sa ilalim ng boses. Copyrighted ito, kaya pagka-upload, tingnan ang Studio → Content → Restrictions kung may claim (kadalasan ay ads lang ang napupunta sa may-ari, hindi block).
 
 ## Edit breakdown
 | Oras | Nangyayari |

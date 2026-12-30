@@ -1,6 +1,6 @@
 """Speed_Teaches_Selfie: DOCUMENTARY / storytime style (gaya ng reference na Fake Balun).
 AI narrator (Kokoro am_michael) sa itim na pill; totoong sinabi ni Speed sa dilaw na may “quotes”; split screen sa usapan.
-Walang background music (gusto ng user): SFX lang. Loop ending (walang fade)."""
+Mahinang background music ("Headlights (slowed)", 10) at SFX sa mga nakikitang aksyon. Loop ending (walang fade)."""
 import json
 import subprocess
 import sys
@@ -117,8 +117,20 @@ p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v} fo
 p["flashes"] += [{"time": SEGS[5]["out"], "type": "white", "duration": 0.08, "zoom": True},
                  {"time": SHUTTER, "type": "white", "duration": 0.14, "zoom": False}]
 
-# ---------- WALANG MUSIC (gusto ng user): SFX lang, sa mga nakikitang aksyon/transition
-p["music"] = None
+# ---------- MAHINANG MUSIC (gusto ng user): "Headlights (slowed)" (10), malayo sa ilalim ng boses (-23 LUFS bago i-duck).
+# (20 s lang ang "Cool chill flex", kaya mawawala sa gitna; ayaw ng user ng paulit-ulit na loop.)
+# Tuloy-tuloy mula sa simula; kasama pa rin ang mga SFX.
+lib = {s["file"]: s for s in P._library()}
+song = lib["background-music/10_emotional_headlights-slowed.mp3"]
+total = p["duration"]
+g = 10 ** ((-23.0 - song["lufs"]) / 20)
+A = "aformat=sample_rates=44100:channel_layouts=stereo"
+fc = [f"[0:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=in:d=0.4,afade=t=out:st={total - 0.5:.3f}:d=0.5,{A}[m]"]
+mus = ROOT / f"results/{NAME}_music.m4a"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / song["file"]), "-filter_complex", ";".join(fc),
+                "-map", "[m]", "-vn", "-c:a", "aac", "-b:a", "256k", str(mus)], check=True)
+p["music"] = {"file": f"results/{NAME}_music.m4a", "loop": False, "start": 0.0, "delay": 0.0,
+              "volume": 1.0, "duck": 0.6, "name": song["name"]}
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))
 print("ok", len(caps), "captions dur", p["duration"], "freeze", FREEZE, "sfx", len(sfx))

@@ -999,7 +999,15 @@
       "volume": 0.5
     }
   ],
-  "music": null,
+  "music": {
+    "file": "results/Speed_Teaches_Selfie_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.6,
+    "name": "Headlights (slowed) — Alok & Alan Walker feat. KIDDO"
+  },
   "sceneCuts": [
     4.7,
     7.6,
