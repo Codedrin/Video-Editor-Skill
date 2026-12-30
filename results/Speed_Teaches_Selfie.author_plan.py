@@ -1,6 +1,6 @@
 """Speed_Teaches_Selfie: DOCUMENTARY / storytime style (gaya ng reference na Fake Balun).
 AI narrator (Kokoro am_michael) sa itim na pill; totoong sinabi ni Speed sa dilaw na may “quotes”; split screen sa usapan.
-Music: "Cool chill flex" (06), hindi pa nagagamit, mahina sa ilalim ng boses. Loop ending (walang fade)."""
+Walang background music (gusto ng user): SFX lang. Loop ending (walang fade)."""
 import json
 import subprocess
 import sys
@@ -101,23 +101,24 @@ p["tints"], p["grades"], p["stamps"], p["progress"] = [], [], [], []
 p["zooms"] = [{"start": SEGS[i]["out"], "end": END(i), "scale": 1.07, "x": 0.5, "y": 0.45} for i in (1, 4, 9)]
 FREEZE = END(10) - 0.05
 p["ending"] = {"start": FREEZE, "text": "*FAN FOR LIFE*", "emoji": "🫶", "color": YEL, "style": "photo", "freeze": True, "fade": False}
-p["sfx"] = [{"time": round(FREEZE, 3), "file": "sounds/sfx/impact_hit-reverb_01.wav", "volume": 0.45}]
+S = "sounds/sfx/"
+SHUTTER = SEGS[8]["out"]        # "That's how you take a selfie": kuha ang litrato
+GIFT = T(10, 33.85)             # inabot ang kahon
+sfx = [
+    (SEGS[2]["out"] - 0.12, "whoosh_soft_01", 0.4),        # nahati ang screen (split)
+    (SEGS[5]["out"] - 2.05, "riser_noise-build_01", 0.22),  # "...nobody expected" -> papunta sa pagtuturo
+    (SEGS[5]["out"], "impact_bass_01", 0.45),              # nagsimulang magturo si Speed (split + flash)
+    (SHUTTER, "flash_camera-shutter_01", 0.7),             # kuha ang selfie (may white flash)
+    (SEGS[10]["out"] - 0.1, "whoosh_soft_01", 0.35),       # lumabas ang regalo
+    (GIFT, "pop_01", 0.5),                                 # inabot ang kahon
+    (FREEZE, "impact_hit-reverb_01", 0.5),                 # photo freeze
+]
+p["sfx"] = sorted(({"time": round(t, 3), "file": S + f + ".wav", "volume": v} for t, f, v in sfx), key=lambda x: x["time"])
+p["flashes"] += [{"time": SEGS[5]["out"], "type": "white", "duration": 0.08, "zoom": True},
+                 {"time": SHUTTER, "type": "white", "duration": 0.14, "zoom": False}]
 
-# ---------- MUSIC: "Cool chill flex" (06). Tuloy-tuloy mula sa simula; tumatapat ang drop sa pagtuturo ni Speed.
-lib = {s["file"]: s for s in P._library()}
-song = lib["background-music/06_flex_cool-chill_94bpm.mp3"]
-total = p["duration"]
-g = 10 ** ((-19.0 - song["lufs"]) / 20)
-off = max(0.0, song["drop"] - SEGS[5]["out"])
-A = "aformat=sample_rates=44100:channel_layouts=stereo"
-fc = [f"[0:a]atrim={off:.3f}:{off + total:.3f},asetpts=PTS-STARTPTS,volume={g:.3f},afade=t=in:d=0.4,"
-      f"afade=t=out:st={total - 0.5:.3f}:d=0.5,{A}[m]"]
-mus = ROOT / f"results/{NAME}_music.m4a"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / song["file"]), "-filter_complex", ";".join(fc),
-                "-map", "[m]", "-vn", "-c:a", "aac", "-b:a", "256k", str(mus)], check=True)
-p["music"] = {"file": f"results/{NAME}_music.m4a", "loop": False, "start": 0.0, "delay": 0.0,
-              "volume": 1.0, "duck": 0.45, "name": song["name"]}
-
+# ---------- WALANG MUSIC (gusto ng user): SFX lang, sa mga nakikitang aksyon/transition
+p["music"] = None
 E.resolve_emojis(p)
 wp.write_text(json.dumps(p, ensure_ascii=False, indent=1))
-print("ok", len(caps), "captions dur", total, "freeze", FREEZE, "music off", round(off, 2))
+print("ok", len(caps), "captions dur", p["duration"], "freeze", FREEZE, "sfx", len(sfx))

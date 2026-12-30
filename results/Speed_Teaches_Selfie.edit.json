@@ -909,6 +909,18 @@
       "type": "white",
       "duration": 0.1,
       "zoom": true
+    },
+    {
+      "time": 17.5,
+      "type": "white",
+      "duration": 0.08,
+      "zoom": true
+    },
+    {
+      "time": 25.4,
+      "type": "white",
+      "duration": 0.14,
+      "zoom": false
     }
   ],
   "arrows": [],
@@ -952,20 +964,42 @@
   "tints": [],
   "sfx": [
     {
+      "time": 7.48,
+      "file": "sounds/sfx/whoosh_soft_01.wav",
+      "volume": 0.4
+    },
+    {
+      "time": 15.45,
+      "file": "sounds/sfx/riser_noise-build_01.wav",
+      "volume": 0.22
+    },
+    {
+      "time": 17.5,
+      "file": "sounds/sfx/impact_bass_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 25.4,
+      "file": "sounds/sfx/flash_camera-shutter_01.wav",
+      "volume": 0.7
+    },
+    {
+      "time": 29.3,
+      "file": "sounds/sfx/whoosh_soft_01.wav",
+      "volume": 0.35
+    },
+    {
+      "time": 30.05,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
       "time": 32.55,
       "file": "sounds/sfx/impact_hit-reverb_01.wav",
-      "volume": 0.45
+      "volume": 0.5
     }
   ],
-  "music": {
-    "file": "results/Speed_Teaches_Selfie_music.m4a",
-    "loop": false,
-    "start": 0.0,
-    "delay": 0.0,
-    "volume": 1.0,
-    "duck": 0.45,
-    "name": "Cool chill flex"
-  },
+  "music": null,
   "sceneCuts": [
     4.7,
     7.6,

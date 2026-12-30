@@ -10,7 +10,8 @@ Batay sa reference na `references/Speed_Found_Fake_Balun_Shoes_Storytime.mp4`.
 - **AI narrator** (Kokoro, boses na *Michael*): nagkukuwento sa pagitan ng totoong audio. Maliit na puting text sa **itim na pill**, may dilaw na keyword.
 - **Mga quote ni Speed:** dilaw na text na may **“quotation marks”**, lumalabas habang sinasabi.
 - **Split screen** sa usapan (mga fan sa itaas, si Speed sa ibaba).
-- Dahan-dahang zoom sa mga bahaging may narrator; malinis, walang meme SFX.
+- Dahan-dahang zoom sa mga bahaging may narrator.
+- **Walang background music, SFX lang** sa mga nakikitang aksyon: whoosh kapag nahati ang screen, riser at bass hit papunta sa pagtuturo, camera shutter at flash sa selfie, pop sa regalo, at impact sa freeze.
 - Hook = buod ng kuwento + pahiwatig ng payoff (ang selfie nila), may "SPEED IN JAPAN".
 - Loop ending: photo freeze na *FAN FOR LIFE* 🫶, walang fade.
 
@@ -45,7 +46,7 @@ Would you know how to take a selfie with Speed? 📸👇
 Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
 
 ## Copyright
-Music: "Cool chill flex" (06), mahina sa ilalim ng boses. Pagka-upload, tingnan ang Studio → Content → Restrictions kung may claim.
+Walang background music (SFX lang), kaya walang inaasahang music claim.
 
 ## Edit breakdown
 | Oras | Nangyayari |
