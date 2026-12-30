@@ -128,7 +128,7 @@ const QuoteView: React.FC<{ c: Caption; palette: Record<string, string> }> = ({ 
             const col = resolveColor(w.color, palette);
             const txt = `${i === 0 && j === 0 ? "\u201C" : ""}${w.text}${i === nl - 1 && j === l.length - 1 ? "\u201D" : ""}`;
             return (
-              <span key={j} style={{ display: "inline-block", margin: `0 ${px * 0.13}px`, color: col, transform: `scale(${interpolate(pop, [0, 1], [1.15, 1])})`, WebkitTextStroke: `${px * 0.09}px #000`, paintOrder: "stroke fill", textShadow: `0 ${px * 0.06}px ${px * 0.18}px rgba(0,0,0,0.7)` }}>
+              <span key={j} style={{ display: "inline-block", margin: `0 ${px * 0.21}px`, color: col, transform: `scale(${interpolate(pop, [0, 1], [1.15, 1])})`, WebkitTextStroke: `${px * 0.09}px #000`, paintOrder: "stroke fill", textShadow: `0 ${px * 0.06}px ${px * 0.18}px rgba(0,0,0,0.7)` }}>
                 {txt}
               </span>
             );
