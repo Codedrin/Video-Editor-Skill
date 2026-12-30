@@ -1,6 +1,6 @@
 # Japan_Top5: YouTube Shorts post kit (@dailyidols)
 
-**Video:** `results/Japan_Top5.mp4` (~57 s, 1080×1920)
+**Video:** `results/Japan_Top5.mp4` (56.8 s, 1080×1920, −14.8 LUFS)
 **Thumbnail:** `results/Japan_Top5_thumbnail.jpg`
 **Source:** Morioka stream, mga clip #11, #12, #01, #04 at #05 sa `results/clips/japan_picks/`. 9:16 tracked crop + AI upscale (Real-ESRGAN x4) mula 360p.
 **Format:** COMPILATION na countdown: "TOP 5 CRAZIEST MOMENTS IN JAPAN" (#5 → #1).

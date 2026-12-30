@@ -1,0 +1,1379 @@
+{
+  "name": "Japan_Top5",
+  "video": "work/Japan_Top5/prepped.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 56.809,
+  "watermark": "@DAILYIDOLS",
+  "colors": {
+    "normal": "#FFFFFF",
+    "positive": "#39FF14",
+    "negative": "#FF2020",
+    "emphasis": "#FFE600",
+    "emotional": "#FF2BD6",
+    "cool": "#00E5FF"
+  },
+  "captions": [
+    {
+      "start": 0.03,
+      "end": 1.34,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*TOP",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          },
+          {
+            "text": "5",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          },
+          {
+            "text": "CRAZIEST",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          },
+          {
+            "text": "MOMENTS",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          },
+          {
+            "text": "IN",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          },
+          {
+            "text": "JAPAN*",
+            "start": 0.03,
+            "end": 1.34,
+            "color": "yellow"
+          }
+        ]
+      ],
+      "typeDuration": 0.3
+    },
+    {
+      "start": 0.5,
+      "end": 1.34,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAIT",
+            "start": 0.5,
+            "end": 1.34,
+            "color": "white"
+          },
+          {
+            "text": "FOR",
+            "start": 0.617,
+            "end": 1.34,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "#1",
+            "start": 0.733,
+            "end": 1.34,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.2,
+      "emoji": "😱",
+      "emojiAt": 0.6,
+      "emojiSrc": "emoji/1f631.png"
+    },
+    {
+      "start": 1.39,
+      "end": 2.12,
+      "y": 0.43,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "#5",
+            "start": 1.39,
+            "end": 2.12,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 2.8
+    },
+    {
+      "start": 1.42,
+      "end": 10.24,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*#5",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          },
+          {
+            "text": "RIDING",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          },
+          {
+            "text": "FESTIVAL",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          },
+          {
+            "text": "HORSE*",
+            "start": 1.42,
+            "end": 10.24,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🐴",
+      "emojiAt": 1.77,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/1f434.png"
+    },
+    {
+      "start": 10.29,
+      "end": 11.02,
+      "y": 0.43,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "#4",
+            "start": 10.29,
+            "end": 11.02,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 2.8
+    },
+    {
+      "start": 10.32,
+      "end": 23.24,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*#4",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          },
+          {
+            "text": "JAMAL'S",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          },
+          {
+            "text": "OLD",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          },
+          {
+            "text": "TOWN",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          },
+          {
+            "text": "ROAD*",
+            "start": 10.32,
+            "end": 23.24,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🤠",
+      "emojiAt": 10.67,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/1f920.png"
+    },
+    {
+      "start": 23.29,
+      "end": 24.02,
+      "y": 0.43,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "#3",
+            "start": 23.29,
+            "end": 24.02,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 2.8
+    },
+    {
+      "start": 23.32,
+      "end": 29.04,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*#3",
+            "start": 23.32,
+            "end": 29.04,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 23.32,
+            "end": 29.04,
+            "color": "white"
+          },
+          {
+            "text": "SURPRISE",
+            "start": 23.32,
+            "end": 29.04,
+            "color": "white"
+          },
+          {
+            "text": "BREAKDANCE*",
+            "start": 23.32,
+            "end": 29.04,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🕺",
+      "emojiAt": 23.67,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/1f57a.png"
+    },
+    {
+      "start": 29.09,
+      "end": 29.82,
+      "y": 0.43,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "#2",
+            "start": 29.09,
+            "end": 29.82,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 2.8
+    },
+    {
+      "start": 29.12,
+      "end": 40.84,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*#2",
+            "start": 29.12,
+            "end": 40.84,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 29.12,
+            "end": 40.84,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 29.12,
+            "end": 40.84,
+            "color": "white"
+          },
+          {
+            "text": "SAFETY",
+            "start": 29.12,
+            "end": 40.84,
+            "color": "white"
+          },
+          {
+            "text": "SWORD*",
+            "start": 29.12,
+            "end": 40.84,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "⚔️",
+      "emojiAt": 29.47,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/2694.png"
+    },
+    {
+      "start": 40.89,
+      "end": 41.62,
+      "y": 0.43,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "#1",
+            "start": 40.89,
+            "end": 41.62,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 2.8
+    },
+    {
+      "start": 40.92,
+      "end": 55.39,
+      "y": 0.19,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*#1",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          },
+          {
+            "text": "·",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          },
+          {
+            "text": "SPEED",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          },
+          {
+            "text": "BECOMES",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          },
+          {
+            "text": "SAMURAI*",
+            "start": 40.92,
+            "end": 55.39,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "⚔️",
+      "emojiAt": 41.27,
+      "typeDuration": 0.35,
+      "emojiSrc": "emoji/2694.png"
+    },
+    {
+      "start": 1.66,
+      "end": 3.3,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 1.66,
+            "end": 3.3,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GO!",
+            "start": 1.98,
+            "end": 3.3,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.3,
+      "end": 4.72,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "HAJIME!",
+            "start": 3.3,
+            "end": 4.72,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.93,
+      "end": 6.6,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LOOK",
+            "start": 4.93,
+            "end": 6.6,
+            "color": "white"
+          },
+          {
+            "text": "AT",
+            "start": 5.153,
+            "end": 6.6,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "ME",
+            "start": 5.377,
+            "end": 6.6,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.77,
+      "end": 8.05,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "ISHOWSPEED…",
+            "start": 6.77,
+            "end": 8.05,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.11,
+      "end": 10.22,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "RIDING",
+            "start": 8.11,
+            "end": 10.22,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 8.408,
+            "end": 10.22,
+            "color": "white"
+          },
+          {
+            "text": "HORSE",
+            "start": 8.706,
+            "end": 10.22,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "IN",
+            "start": 9.004,
+            "end": 10.22,
+            "color": "white"
+          },
+          {
+            "text": "JAPAN",
+            "start": 9.302,
+            "end": 10.22,
+            "color": "#FF3B30"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.39,
+      "end": 13.37,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 11.39,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "GONNA",
+            "start": 11.692,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "TAKE",
+            "start": 11.994,
+            "end": 13.37,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "MY",
+            "start": 12.296,
+            "end": 13.37,
+            "color": "white"
+          },
+          {
+            "text": "HORSE",
+            "start": 12.598,
+            "end": 13.37,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.37,
+      "end": 15.4,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "TO",
+            "start": 13.37,
+            "end": 15.4,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 13.616,
+            "end": 15.4,
+            "color": "white"
+          },
+          {
+            "text": "OLD",
+            "start": 13.862,
+            "end": 15.4,
+            "color": "#FF8A00"
+          }
+        ],
+        [
+          {
+            "text": "TOWN",
+            "start": 14.108,
+            "end": 15.4,
+            "color": "#FF8A00"
+          },
+          {
+            "text": "ROAD",
+            "start": 14.354,
+            "end": 15.4,
+            "color": "#FF8A00"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.43,
+      "end": 16.02,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 15.43,
+            "end": 16.02,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GOING",
+            "start": 15.665,
+            "end": 16.02,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.12,
+      "end": 17.28,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "OH",
+            "start": 16.12,
+            "end": 17.28,
+            "color": "white"
+          },
+          {
+            "text": "MY",
+            "start": 16.28,
+            "end": 17.28,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GOD",
+            "start": 16.44,
+            "end": 17.28,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.28,
+      "end": 18.62,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THIS",
+            "start": 17.28,
+            "end": 18.62,
+            "color": "white"
+          },
+          {
+            "text": "IS",
+            "start": 17.444,
+            "end": 18.62,
+            "color": "white"
+          },
+          {
+            "text": "NOT",
+            "start": 17.608,
+            "end": 18.62,
+            "color": "#FF3B30"
+          }
+        ],
+        [
+          {
+            "text": "GOOD,",
+            "start": 17.772,
+            "end": 18.62,
+            "color": "white"
+          },
+          {
+            "text": "GUYS",
+            "start": 17.936,
+            "end": 18.62,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.79,
+      "end": 20.6,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "POOR",
+            "start": 18.79,
+            "end": 20.6,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HORSE",
+            "start": 19.145,
+            "end": 20.6,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.73,
+      "end": 23.22,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHY",
+            "start": 20.73,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "ARE",
+            "start": 20.971,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "YOU",
+            "start": 21.212,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "DOING",
+            "start": 21.453,
+            "end": 23.22,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "THIS",
+            "start": 21.694,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "TO",
+            "start": 21.936,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "THIS",
+            "start": 22.177,
+            "end": 23.22,
+            "color": "white"
+          },
+          {
+            "text": "HORSE,",
+            "start": 22.418,
+            "end": 23.22,
+            "color": "#FFD400"
+          },
+          {
+            "text": "BRO?",
+            "start": 22.659,
+            "end": 23.22,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.62,
+      "end": 26.87,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WAIT",
+            "start": 25.62,
+            "end": 26.87,
+            "color": "white"
+          },
+          {
+            "text": "WHAT?!",
+            "start": 25.695,
+            "end": 26.87,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "emoji": "🤯",
+      "emojiAt": 25.77,
+      "emojiSrc": "emoji/1f92f.png"
+    },
+    {
+      "start": 29.19,
+      "end": 31.42,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SENSEI,",
+            "start": 29.19,
+            "end": 31.42,
+            "color": "white"
+          },
+          {
+            "text": "SHOULDN'T",
+            "start": 29.456,
+            "end": 31.42,
+            "color": "white"
+          },
+          {
+            "text": "WE",
+            "start": 29.721,
+            "end": 31.42,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BE",
+            "start": 29.987,
+            "end": 31.42,
+            "color": "white"
+          },
+          {
+            "text": "CUTTING",
+            "start": 30.253,
+            "end": 31.42,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 30.519,
+            "end": 31.42,
+            "color": "white"
+          },
+          {
+            "text": "ROCK?",
+            "start": 30.784,
+            "end": 31.42,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 31.52,
+      "end": 32.92,
+      "y": 0.3,
+      "style": "action",
+      "typing": true,
+      "lines": [
+        [
+          {
+            "text": "*IT'S",
+            "start": 31.52,
+            "end": 32.92,
+            "color": "cyan"
+          },
+          {
+            "text": "A",
+            "start": 31.52,
+            "end": 32.92,
+            "color": "cyan"
+          },
+          {
+            "text": "SAFETY",
+            "start": 31.52,
+            "end": 32.92,
+            "color": "cyan"
+          },
+          {
+            "text": "SWORD*",
+            "start": 31.52,
+            "end": 32.92,
+            "color": "cyan"
+          }
+        ]
+      ],
+      "typeDuration": 0.3
+    },
+    {
+      "start": 34.6,
+      "end": 36.9,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "WHAT",
+            "start": 34.6,
+            "end": 36.9,
+            "color": "white"
+          },
+          {
+            "text": "THE",
+            "start": 34.833,
+            "end": 36.9,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "HELL?!",
+            "start": 35.067,
+            "end": 36.9,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "emoji": "😱",
+      "emojiAt": 35.3,
+      "emojiSrc": "emoji/1f631.png"
+    },
+    {
+      "start": 37.05,
+      "end": 39.9,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "SENSEI!",
+            "start": 37.05,
+            "end": 39.9,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.2
+    },
+    {
+      "start": 40.0,
+      "end": 40.82,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "THAT",
+            "start": 40.0,
+            "end": 40.82,
+            "color": "white"
+          },
+          {
+            "text": "WAS",
+            "start": 40.167,
+            "end": 40.82,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "AMAZING",
+            "start": 40.333,
+            "end": 40.82,
+            "color": "white"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 46.07,
+      "end": 47.95,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "ARIGATOU",
+            "start": 46.07,
+            "end": 47.95,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GOZAIMASU",
+            "start": 46.635,
+            "end": 47.95,
+            "color": "white"
+          }
+        ]
+      ],
+      "emoji": "🙇",
+      "emojiAt": 46.4,
+      "emojiSrc": "emoji/1f647.png"
+    },
+    {
+      "start": 48.13,
+      "end": 51.0,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 48.13,
+            "end": 51.0,
+            "color": "white"
+          },
+          {
+            "text": "GO,",
+            "start": 48.587,
+            "end": 51.0,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "BRO!",
+            "start": 49.043,
+            "end": 51.0,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 51.17,
+      "end": 54.5,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "I'M",
+            "start": 51.17,
+            "end": 54.5,
+            "color": "white"
+          },
+          {
+            "text": "A",
+            "start": 51.413,
+            "end": 54.5,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "SAMURAI!",
+            "start": 51.657,
+            "end": 54.5,
+            "color": "#FFD400"
+          }
+        ]
+      ],
+      "size": 1.2,
+      "emoji": "⚔️",
+      "emojiAt": 51.9,
+      "emojiSrc": "emoji/2694.png"
+    },
+    {
+      "start": 54.6,
+      "end": 55.39,
+      "y": 0.62,
+      "style": "normal",
+      "lines": [
+        [
+          {
+            "text": "LET'S",
+            "start": 54.6,
+            "end": 55.39,
+            "color": "white"
+          }
+        ],
+        [
+          {
+            "text": "GO!",
+            "start": 54.725,
+            "end": 55.39,
+            "color": "#FFD400"
+          }
+        ]
+      ]
+    }
+  ],
+  "emojis": [],
+  "flashes": [
+    {
+      "time": 1.37,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 10.27,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 23.27,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 29.07,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 40.87,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 32.97,
+      "type": "white",
+      "duration": 0.08,
+      "zoom": true
+    },
+    {
+      "time": 43.84,
+      "type": "white",
+      "duration": 0.1,
+      "zoom": true
+    },
+    {
+      "time": 51.17,
+      "type": "yellow",
+      "duration": 0.15,
+      "zoom": true
+    }
+  ],
+  "arrows": [],
+  "circles": [],
+  "ellipses": [],
+  "nameTags": [],
+  "titleCards": [],
+  "zooms": [
+    {
+      "start": 25.67,
+      "end": 27.07,
+      "scale": 1.08,
+      "x": 0.5,
+      "y": 0.6
+    }
+  ],
+  "ending": {
+    "start": 55.42,
+    "text": "*SAMURAI SPEED*",
+    "emoji": "⚔️",
+    "color": "#FFD400",
+    "style": "photo",
+    "freeze": true,
+    "fade": false,
+    "src": "emoji/2694.png"
+  },
+  "tints": [],
+  "sfx": [
+    {
+      "time": 1.17,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 1.39,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 10.07,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 10.29,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 23.07,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 23.29,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 25.57,
+      "file": "sounds/sfx/whoosh_soft_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 28.87,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 29.09,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 32.82,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 32.97,
+      "file": "sounds/sfx/impact_snap_01.wav",
+      "volume": 0.55
+    },
+    {
+      "time": 40.67,
+      "file": "sounds/sfx/whoosh_01.wav",
+      "volume": 0.45
+    },
+    {
+      "time": 40.89,
+      "file": "sounds/sfx/pop_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 43.69,
+      "file": "sounds/sfx/whoosh_burst_01.wav",
+      "volume": 0.5
+    },
+    {
+      "time": 43.84,
+      "file": "sounds/sfx/impact_snap_01.wav",
+      "volume": 0.6
+    },
+    {
+      "time": 55.42,
+      "file": "sounds/sfx/impact_hit-reverb_01.wav",
+      "volume": 0.5
+    }
+  ],
+  "music": {
+    "file": "results/Japan_Top5_music.m4a",
+    "loop": false,
+    "start": 0.0,
+    "delay": 0.0,
+    "volume": 1.0,
+    "duck": 0.55,
+    "name": "RAPTURE — INTERWORLD"
+  },
+  "sceneCuts": [
+    1.4,
+    4.8,
+    10.3,
+    16.1,
+    18.7,
+    23.3,
+    29.1,
+    31.5,
+    34.5,
+    40.9,
+    45.3
+  ],
+  "stamps": [],
+  "grades": [],
+  "progress": [
+    {
+      "start": 0.0,
+      "end": 56.809,
+      "label": "COUNTDOWN",
+      "color": "#FFD400",
+      "keyframes": [
+        [
+          0.0,
+          88
+        ],
+        [
+          1.32,
+          90
+        ],
+        [
+          1.37,
+          0
+        ],
+        [
+          1.6700000000000002,
+          10
+        ],
+        [
+          10.27,
+          10
+        ],
+        [
+          10.57,
+          30
+        ],
+        [
+          23.27,
+          30
+        ],
+        [
+          23.57,
+          50
+        ],
+        [
+          29.07,
+          50
+        ],
+        [
+          29.37,
+          70
+        ],
+        [
+          40.87,
+          70
+        ],
+        [
+          41.169999999999995,
+          85
+        ],
+        [
+          51.17,
+          85
+        ],
+        [
+          51.47,
+          100
+        ]
+      ]
+    }
+  ]
+}
