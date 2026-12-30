@@ -50,7 +50,7 @@ Which moment was the craziest? 5, 4, 3, 2 or 1? 👇
 ```
 
 ## Posting time
-Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
+Naka-schedule: **Jan 1, 2027, 8:00 AM PH** (public). Video ID: `BFIG9ny3SrM`, https://youtube.com/shorts/BFIG9ny3SrM
 
 ## Copyright
 ⚠️ Music: "RAPTURE" (INTERWORLD), mahina sa ilalim ng boses. Copyrighted ito, kaya pagka-upload, tingnan ang Studio → Content → Restrictions kung may claim.
