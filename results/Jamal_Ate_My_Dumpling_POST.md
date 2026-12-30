@@ -6,7 +6,7 @@
 **Source:** `results/clips/japan_picks/09_Jamal_Ate_My_Dumpling.mp4` (360p → AI upscale)
 **Music:** "Sahara" (mahina, ~−25 LUFS, naka-duck sa salita). ⚠️ May copyright; tingnan ang Studio → Content → Restrictions.
 
-Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
+Naka-schedule: **Jan 2, 2027, 8:00 AM PH** (public). Video ID: `5L19hWojTRE`, https://youtube.com/shorts/5L19hWojTRE
 
 **Kuwento:**
 - Hook: "iShowSpeed's dumpling suddenly disappeared, and he blamed Jamal." + "WHO ATE THE DUMPLING?" 🥟
