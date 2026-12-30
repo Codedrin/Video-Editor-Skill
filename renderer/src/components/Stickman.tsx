@@ -5,6 +5,7 @@ import { ThreeCanvas } from "@remotion/three";
 import * as THREE from "three";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import type { StickNarrator, StickGesture } from "../types";
+import { DaiFigure } from "./Mascot";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const OUT = new THREE.MeshBasicMaterial({ color: "#000000", side: THREE.BackSide });
@@ -164,11 +165,11 @@ export const StickmanView: React.FC<{ s: StickNarrator }> = ({ s }) => {
     <div style={{ position: "absolute", left, top: top + (1 - enter) * boxH * 0.6 + exit * boxH, width: boxW, height: boxH, opacity: Math.min(1, enter * 1.5) * (1 - exit) }}>
       {/* anino sa ilalim */}
       <div style={{ position: "absolute", left: "22%", right: "22%", bottom: "1.5%", height: "4%", borderRadius: "50%", background: "radial-gradient(ellipse, rgba(0,0,0,0.55), rgba(0,0,0,0))" }} />
-      <ThreeCanvas width={Math.round(boxW)} height={Math.round(boxH)} camera={{ fov: 28, position: [0, 0.55, 8.4] }} gl={{ antialias: true, alpha: true }}>
+      <ThreeCanvas width={Math.round(boxW)} height={Math.round(boxH)} camera={{ fov: 28, position: [0, s.char === "dai" ? 0.72 : 0.55, s.char === "dai" ? 9.0 : 8.4] }} gl={{ antialias: true, alpha: true }}>
         <ambientLight intensity={0.75} />
         <directionalLight position={[2.5, 4, 5]} intensity={2.0} />
         <directionalLight position={[-3, 1, -2]} intensity={1.2} color="#9fd8ff" />
-        <Figure s={s} t={t} talk={talk} blink={blink} brow={brow} pose={pose} mat={mat} geos={geos} />
+        {s.char === "dai" ? <DaiFigure t={t} talk={talk} blink={blink} brow={brow} pose={pose} /> : <Figure s={s} t={t} talk={talk} blink={blink} brow={brow} pose={pose} mat={mat} geos={geos} />}
       </ThreeCanvas>
     </div>
   );
