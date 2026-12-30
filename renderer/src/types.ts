@@ -90,6 +90,15 @@ export type Progress = { start: number; end: number; label: string; keyframes: [
 // Buong-frame na kulay (hal. pula sa *FAILED*, berde sa *PERFECT*)
 export type Tint = { start: number; end: number; color: ColorName; strength?: number };
 
+// 3D stickman na tagapagsalaysay (commentary style)
+export type StickGesture = { time: number; duration?: number; type: "point" | "pointLeft" | "shrug" | "shock" | "wave" | "facepalm" | "laugh" | "think" };
+export type StickNarrator = {
+  start: number; end: number; exitAt?: number;
+  x: number; y: number; size: number; // gitna-x at paa-y (0-1), taas bilang bahagi ng frame
+  env?: number[]; envFps?: number; envStart?: number; // lakas ng boses bawat frame (0-1)
+  gestures?: StickGesture[]; facing?: number; brow?: number; color?: string;
+};
+
 export type EditPlan = {
   name: string;
   video: string;
@@ -113,5 +122,6 @@ export type EditPlan = {
   tints?: Tint[];
   grades?: Grade[];
   stamps?: Stamp[];
+  stickman?: StickNarrator[];
   progress?: Progress[];
 };
