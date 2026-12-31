@@ -9,7 +9,7 @@ Component: `renderer/src/components/AnimeNarrator.tsx` (`stickman: [{..., "char"
 **Source:** `results/clips/japan_picks/18_Anime_High_School_Bullies.mp4` (360p → AI upscale)
 **Music:** "Close Eyes" (mahina, ~−25 LUFS, naka-duck sa salita). ⚠️ May copyright; tingnan ang Studio → Content → Restrictions.
 
-Hindi pa naka-schedule. Hinihintay ang desisyon ng user (hindi ito ia-upload nang hindi tinatanong).
+Naka-schedule: **Dec 31, 2026, 10:00 AM PH** (public). Video ID: `4QxHyDcRzb0`, https://youtube.com/shorts/4QxHyDcRzb0
 
 **Kuwento:**
 - Hook (flash-forward): "iShowSpeed walked into an anime high school in Japan, and saw something he couldn't ignore." + *SPEED VS ANIME BULLIES* 😤
