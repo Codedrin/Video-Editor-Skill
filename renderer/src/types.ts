@@ -97,7 +97,7 @@ export type StickNarrator = {
   x: number; y: number; size: number; // gitna-x at paa-y (0-1), taas bilang bahagi ng frame
   env?: number[]; envFps?: number; envStart?: number; // lakas ng boses bawat frame (0-1)
   gestures?: StickGesture[]; facing?: number; brow?: number; color?: string;
-  char?: "stick" | "dai"; // "dai" = anime-style na mascot ng channel (Mascot.tsx)
+  char?: "stick" | "dai" | "kai"; art?: string; // "kai" = 2D anime na mascot (AnimeNarrator.tsx), art = PNG sa public/ // "dai" = anime-style na mascot ng channel (Mascot.tsx)
 };
 
 export type EditPlan = {

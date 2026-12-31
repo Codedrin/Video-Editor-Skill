@@ -11,7 +11,7 @@ EMOJI_DIR = RENDERER / "public" / "emoji"
 
 # emoji -> pangalan ng folder sa github.com/microsoft/fluentui-emoji/assets
 FLUENT = {
-    "⚔️": "Crossed swords", "🍜": "Steaming bowl", "💜": "Purple heart", "🎁": "Wrapped gift", "🍗": "Poultry leg", "🔍": "Magnifying glass tilted left", "🚨": "Police car light", "🤥": "Lying face", "🎤": "Microphone", "🏆": "Trophy", "💙": "Blue heart", "🐐": "Goat", "🤓": "Nerd face", "🧵": "Thread", "🥟": "Dumpling", "🐴": "Horse face", "🕺": "Man dancing", "🤠": "Cowboy hat face", "🧐": "Face with monocle", "🗡️": "Dagger", "😬": "Grimacing face",
+    "⚔️": "Crossed swords", "🍜": "Steaming bowl", "💜": "Purple heart", "🎁": "Wrapped gift", "🍗": "Poultry leg", "🔍": "Magnifying glass tilted left", "🚨": "Police car light", "🤥": "Lying face", "🎤": "Microphone", "🏆": "Trophy", "💙": "Blue heart", "🐐": "Goat", "🤓": "Nerd face", "🧵": "Thread", "🥟": "Dumpling", "👉": "Backhand index pointing right", "🤷": "Person shrugging", "👋": "Waving hand", "🤦": "Person facepalming", "🐴": "Horse face", "🕺": "Man dancing", "🤠": "Cowboy hat face", "🧐": "Face with monocle", "🗡️": "Dagger", "😬": "Grimacing face",
     "🏯": "Japanese castle", "🙇": "Person bowing",
     "🚲": "Bicycle", "😠": "Angry face", "🫶": "Heart hands", "🩷": "Pink heart",
     "😂": "Face with tears of joy", "🤣": "Rolling on the floor laughing", "❤️": "Red heart",

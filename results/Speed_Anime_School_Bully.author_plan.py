@@ -1,4 +1,4 @@
-"""Speed_Anime_School_Bully: COMMENTARY na si DAI (3D anime-style mascot ng dailyidols, renderer/src/components/Mascot.tsx)
+"""Speed_Anime_School_Bully: COMMENTARY na si KAI (2D anime-style mascot ng dailyidols, renderer/src/components/AnimeNarrator.tsx)
 ang nagkukuwento sa kaliwang ibaba, boses: Kokoro am_puck. Pumasok si Speed sa "anime high school", may nakitang binu-bully,
 ipinagtanggol at pinalakas ang loob ng estudyante, pero "No, no" ang sagot. Dilaw = Speed, cyan = estudyante.
 Mahinang music: "Close Eyes" (16). Loop ending."""
@@ -127,8 +127,8 @@ G = [
     (T(11, 82.5), "think", 1.5),           # "You're a strong guy."
     (T(12, 87.2), "point", 1.8),           # "I better not see y'all..."
 ]
-p["stickman"] = [{"start": 0.0, "end": p["duration"], "x": 0.2, "y": 0.985, "size": 0.4, "env": env, "envFps": p["fps"],
-                  "facing": 0.25, "char": "dai", "gestures": [{"time": round(t, 3), "type": k, "duration": d} for t, k, d in G]}]
+p["stickman"] = [{"start": 0.0, "end": p["duration"], "x": 0.22, "y": 1.02, "size": 0.36, "env": env, "envFps": p["fps"],
+                  "char": "kai", "art": "chars/kai_base.png", "gestures": [{"time": round(t, 3), "type": k, "duration": d} for t, k, d in G]}]
 
 lib = {s["file"]: s for s in P._library()}
 song = lib["background-music/16_phonk_close-eyes-dvrst.mp3"]

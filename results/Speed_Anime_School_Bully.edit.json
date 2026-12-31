@@ -992,9 +992,9 @@
     {
       "start": 0.0,
       "end": 54.577,
-      "x": 0.2,
-      "y": 0.985,
-      "size": 0.4,
+      "x": 0.22,
+      "y": 1.02,
+      "size": 0.36,
       "env": [
         0.0,
         0.0,
@@ -2637,8 +2637,8 @@
         0.0
       ],
       "envFps": 30,
-      "facing": 0.25,
-      "char": "dai",
+      "char": "kai",
+      "art": "chars/kai_base.png",
       "gestures": [
         {
           "time": 2.9,

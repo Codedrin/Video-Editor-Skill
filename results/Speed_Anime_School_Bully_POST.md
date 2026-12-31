@@ -2,9 +2,10 @@
 
 **Video:** `results/Speed_Anime_School_Bully.mp4` (54.6 s, 1080×1920, −14.3 LUFS)
 **Thumbnail:** `results/Speed_Anime_School_Bully_thumbnail.jpg`
-**Format:** COMMENTARY na si **DAI** ang nagkukuwento: orihinal na 3D anime-style mascot ng dailyidols
-(teal na spiky na buhok, puting hoodie na may dilaw na trim, headphones). Boses: Kokoro **am_puck**.
-Component: `renderer/src/components/Mascot.tsx` (`stickman: [{..., "char": "dai"}]`).
+**Format:** COMMENTARY na si **KAI** ang nagkukuwento: orihinal na 2D anime-style mascot ng dailyidols
+(AI-generated gamit ang open anime model: `python/char_gen.py` seed 21 → `python/char_cutout.py` → `renderer/public/chars/kai_base.png`).
+Bumubuka ang bibig ayon sa boses, kumukurap, at nagre-react na may emoji. Boses: Kokoro **am_puck**.
+Component: `renderer/src/components/AnimeNarrator.tsx` (`stickman: [{..., "char": "kai"}]`).
 **Source:** `results/clips/japan_picks/18_Anime_High_School_Bullies.mp4` (360p → AI upscale)
 **Music:** "Close Eyes" (mahina, ~−25 LUFS, naka-duck sa salita). ⚠️ May copyright; tingnan ang Studio → Content → Restrictions.
 

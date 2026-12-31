@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Freeze, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Captions } from "./components/Captions";
 import { StickmanView } from "./components/Stickman";
+import { AnimeNarratorView } from "./components/AnimeNarrator";
 import {
   ArrowView,
   CircleView,
@@ -205,7 +206,7 @@ export const Main: React.FC<{ plan: EditPlan }> = ({ plan }) => {
       {/* 4. emoji */}
       {plan.emojis.map((e, i) => <EmojiView key={`e${i}`} e={e} />)}
       {/* 4b. 3D stickman narrator */}
-      {(plan.stickman ?? []).map((s, i) => <StickmanView key={`sm${i}`} s={s} />)}
+      {(plan.stickman ?? []).map((s, i) => (s.char === "kai" ? <AnimeNarratorView key={`sm${i}`} s={s} /> : <StickmanView key={`sm${i}`} s={s} />))}
       {/* 5. captions at title cards */}
       <Captions captions={plan.captions} palette={p} />
       {plan.titleCards.map((c, i) => <TitleCardView key={`t${i}`} c={c} palette={p} />)}
