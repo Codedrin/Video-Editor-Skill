@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_Dubai_Midnight.mp4` (59.9 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_Dubai_Midnight_thumbnail.jpg`
-**Schedule (balak):** Jan 5, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 5, 2027 8:00 AM PH, Public. YouTube ID `wpS2_WU5VYQ` (https://youtube.com/shorts/wpS2_WU5VYQ)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** Countdown sa Burj Khalifa, backflip ni Speed pagpatak ng 2027 (ipinangako niya kay Jamal), fireworks, at ang reaksyon niya.

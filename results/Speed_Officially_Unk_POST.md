@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_Officially_Unk.mp4` (57.2 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_Officially_Unk_thumbnail.jpg`
-**Schedule (balak):** Jan 6, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 6, 2027 8:00 AM PH, Public. YouTube ID `nin8U1KoDYw` (https://youtube.com/shorts/nin8U1KoDYw)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** Nalaman ni Speed na magiging 18 si Jamal, at 22 naman siya: "I'm Unk", "he never had a girlfriend", "Is Unk 25 plus?".

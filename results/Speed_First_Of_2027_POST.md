@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_First_Of_2027.mp4` (56.4 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_First_Of_2027_thumbnail.jpg`
-**Schedule (balak):** Jan 7, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 7, 2027 8:00 AM PH, Public. YouTube ID `cf-9-ZMAcVI` (https://youtube.com/shorts/cf-9-ZMAcVI)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** "Haven't showered since last year", unang bark, flashback sa backflip, unang SIUUU ng 2027, tapos "Habibi".

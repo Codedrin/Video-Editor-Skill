@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_Burj_Khalifa.mp4` (52.9 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_Burj_Khalifa_thumbnail.jpg`
-**Schedule (balak):** Jan 3, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 3, 2027 8:00 AM PH, Public. YouTube ID `CyrFX8d7anA` (https://youtube.com/shorts/CyrFX8d7anA)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** Pagkatapos ng fireworks, ipinakita sa Burj Khalifa ang sariling brand ni Speed (Balun). "It's me on a Burj Khalifa!" "I just hopped on a Burj Khalifa!" (x3).

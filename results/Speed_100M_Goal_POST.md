@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_100M_Goal.mp4` (48.6 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_100M_Goal_thumbnail.jpg`
-**Schedule (balak):** Jan 4, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 4, 2027 8:00 AM PH, Public. YouTube ID `eO26Dd_mXQ4` (https://youtube.com/shorts/eO26Dd_mXQ4)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** Nagtawaran si Speed sa sarili niyang goal para sa 2027: 100M → "too far" → 75M → 80M → 100M subs. May malalaking numero sa screen habang nagtatawaran, tapos inasar si Jamal ("you're losing weight").

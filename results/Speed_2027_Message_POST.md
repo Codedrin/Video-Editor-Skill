@@ -2,7 +2,7 @@
 
 **Video:** `results/Speed_2027_Message.mp4` (62.7 s, 1080×1920, HD mula sa 1440p, walang upscale)
 **Thumbnail:** `results/Speed_2027_Message_thumbnail.jpg`
-**Schedule (balak):** Jan 8, 2027 8:00 AM PH, Public
+**Naka-schedule:** Jan 8, 2027 8:00 AM PH, Public. YouTube ID `R7PDZIvSiZs` (https://youtube.com/shorts/R7PDZIvSiZs)
 **Source:** Dubai New Year's Eve stream (Google Drive, `raw-videos/drive_irl/irl.webm`)
 **Style:** documentary/commentary. Si KAI (original 2D anime narrator) ang nagkukuwento gamit ang boses na Puck. May pill captions para sa narration at dilaw na quotes para sa totoong sinabi.
 **Kuwento:** Mensahe ni Speed sa fans bago mag-2027 ("Set a goal... write it down and focus on it... you made it past GTA 6"), tapos "Please God, give me a girlfriend", at binasa niya ang mga wish ng chat.
