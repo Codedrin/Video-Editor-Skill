@@ -1,0 +1,269 @@
+[
+  {
+    "text": "Happy",
+    "start": 0.25,
+    "end": 0.43
+  },
+  {
+    "text": "new",
+    "start": 0.43,
+    "end": 0.61
+  },
+  {
+    "text": "years,",
+    "start": 0.61,
+    "end": 0.89
+  },
+  {
+    "text": "bro.",
+    "start": 0.99,
+    "end": 1.09,
+    "eos": true
+  },
+  {
+    "text": "Everybody",
+    "start": 1.95,
+    "end": 2.43
+  },
+  {
+    "text": "in",
+    "start": 2.43,
+    "end": 2.61
+  },
+  {
+    "text": "the",
+    "start": 2.61,
+    "end": 2.67
+  },
+  {
+    "text": "chat.",
+    "start": 2.67,
+    "end": 2.93,
+    "eos": true
+  },
+  {
+    "text": "Spill",
+    "start": 4.45,
+    "end": 4.83
+  },
+  {
+    "text": "them",
+    "start": 4.83,
+    "end": 4.97
+  },
+  {
+    "text": "happy",
+    "start": 4.97,
+    "end": 5.21
+  },
+  {
+    "text": "new",
+    "start": 5.21,
+    "end": 5.49
+  },
+  {
+    "text": "years.",
+    "start": 5.49,
+    "end": 5.87,
+    "eos": true
+  },
+  {
+    "text": "Everybody",
+    "start": 6.13,
+    "end": 6.69
+  },
+  {
+    "text": "in",
+    "start": 12.71,
+    "end": 13.09
+  },
+  {
+    "text": "the",
+    "start": 13.09,
+    "end": 13.21
+  },
+  {
+    "text": "stream.",
+    "start": 13.21,
+    "end": 13.53,
+    "eos": true
+  },
+  {
+    "text": "Spill",
+    "start": 14.65,
+    "end": 15.09
+  },
+  {
+    "text": "them",
+    "start": 15.09,
+    "end": 15.21
+  },
+  {
+    "text": "happy",
+    "start": 15.21,
+    "end": 15.45
+  },
+  {
+    "text": "new",
+    "start": 15.45,
+    "end": 15.69
+  },
+  {
+    "text": "years.",
+    "start": 15.69,
+    "end": 16.01,
+    "eos": true
+  },
+  {
+    "text": "Dad's",
+    "start": 16.01,
+    "end": 16.51
+  },
+  {
+    "text": "happy",
+    "start": 16.51,
+    "end": 16.67
+  },
+  {
+    "text": "new",
+    "start": 16.67,
+    "end": 18.41
+  },
+  {
+    "text": "years.",
+    "start": 18.41,
+    "end": 18.61,
+    "eos": true
+  },
+  {
+    "text": "Telling",
+    "start": 19.19,
+    "end": 19.63
+  },
+  {
+    "text": "dad",
+    "start": 19.63,
+    "end": 19.75
+  },
+  {
+    "text": "I",
+    "start": 19.75,
+    "end": 19.87
+  },
+  {
+    "text": "said",
+    "start": 19.87,
+    "end": 20.03
+  },
+  {
+    "text": "happy",
+    "start": 20.03,
+    "end": 20.23
+  },
+  {
+    "text": "new",
+    "start": 20.23,
+    "end": 20.45
+  },
+  {
+    "text": "years,",
+    "start": 20.45,
+    "end": 20.65
+  },
+  {
+    "text": "man.",
+    "start": 20.77,
+    "end": 20.91,
+    "eos": true
+  },
+  {
+    "text": "Merry",
+    "start": 25.07,
+    "end": 25.51
+  },
+  {
+    "text": "Christmas,",
+    "start": 25.51,
+    "end": 25.91
+  },
+  {
+    "text": "dawg.",
+    "start": 26.11,
+    "end": 26.55,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 35.64,
+    "end": 35.8
+  },
+  {
+    "text": "new",
+    "start": 35.8,
+    "end": 35.98
+  },
+  {
+    "text": "year,",
+    "start": 35.98,
+    "end": 36.14
+  },
+  {
+    "text": "man.",
+    "start": 36.2,
+    "end": 36.3,
+    "eos": true
+  },
+  {
+    "text": "20",
+    "start": 37.54,
+    "end": 37.84
+  },
+  {
+    "text": "-27.",
+    "start": 37.84,
+    "end": 38.2,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 40.43,
+    "end": 40.87
+  },
+  {
+    "text": "new",
+    "start": 40.87,
+    "end": 41.09
+  },
+  {
+    "text": "year,",
+    "start": 41.09,
+    "end": 41.27
+  },
+  {
+    "text": "man.",
+    "start": 41.33,
+    "end": 41.51,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 43.49,
+    "end": 43.75
+  },
+  {
+    "text": "new",
+    "start": 43.75,
+    "end": 43.97
+  },
+  {
+    "text": "years,",
+    "start": 43.97,
+    "end": 44.13
+  },
+  {
+    "text": "everybody.",
+    "start": 44.19,
+    "end": 44.41,
+    "eos": true
+  }
+]

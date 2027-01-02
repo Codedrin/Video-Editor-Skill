@@ -1,0 +1,101 @@
+[
+ {
+  "a": 695.2,
+  "b": 701.2,
+  "mode": "nar",
+  "nar": "h",
+  "layout": "single",
+  "out": 0.0,
+  "dur": 6.0
+ },
+ {
+  "a": 573.0,
+  "b": 577.2,
+  "mode": "nar",
+  "nar": "n2",
+  "layout": "single",
+  "out": 6.0,
+  "dur": 4.2
+ },
+ {
+  "a": 606.3,
+  "b": 609.8,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 10.2,
+  "dur": 3.5
+ },
+ {
+  "a": 612.0,
+  "b": 616.7,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 13.7,
+  "dur": 4.7
+ },
+ {
+  "a": 676.0,
+  "b": 678.0,
+  "mode": "nar",
+  "nar": "n3",
+  "layout": "single",
+  "out": 18.4,
+  "dur": 2.0
+ },
+ {
+  "a": 682.9,
+  "b": 689.3,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 20.4,
+  "dur": 6.4
+ },
+ {
+  "a": 689.3,
+  "b": 701.0,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 26.8,
+  "dur": 11.7
+ },
+ {
+  "a": 735.0,
+  "b": 737.6,
+  "mode": "nar",
+  "nar": "n4",
+  "layout": "single",
+  "out": 38.5,
+  "dur": 2.6
+ },
+ {
+  "a": 719.4,
+  "b": 724.7,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 41.1,
+  "dur": 5.3
+ },
+ {
+  "a": 729.5,
+  "b": 733.8,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 46.4,
+  "dur": 4.3
+ },
+ {
+  "a": 743.3,
+  "b": 751.0,
+  "mode": "n",
+  "nar": null,
+  "layout": "single",
+  "out": 50.7,
+  "dur": 7.7
+ }
+]

@@ -1,0 +1,300 @@
+[
+  {
+    "text": "I",
+    "start": 0.25,
+    "end": 0.33
+  },
+  {
+    "text": "can't",
+    "start": 0.33,
+    "end": 0.59
+  },
+  {
+    "text": "believe",
+    "start": 0.59,
+    "end": 0.77
+  },
+  {
+    "text": "it.",
+    "start": 0.77,
+    "end": 0.99,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 1.15,
+    "end": 1.25
+  },
+  {
+    "text": "is",
+    "start": 1.25,
+    "end": 1.49
+  },
+  {
+    "text": "it,",
+    "start": 1.49,
+    "end": 1.59
+  },
+  {
+    "text": "bro?",
+    "start": 1.69,
+    "end": 1.75,
+    "eos": true
+  },
+  {
+    "text": "Damn,",
+    "start": 3.94,
+    "end": 4.28
+  },
+  {
+    "text": "you",
+    "start": 4.6,
+    "end": 4.7
+  },
+  {
+    "text": "turning",
+    "start": 4.7,
+    "end": 4.84
+  },
+  {
+    "text": "18?",
+    "start": 4.84,
+    "end": 5.08,
+    "eos": true
+  },
+  {
+    "text": "Yeah.",
+    "start": 5.4,
+    "end": 5.62,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 6.0,
+    "end": 6.16
+  },
+  {
+    "text": "turning",
+    "start": 6.16,
+    "end": 6.3
+  },
+  {
+    "text": "22,",
+    "start": 6.3,
+    "end": 6.68
+  },
+  {
+    "text": "bro.",
+    "start": 6.8,
+    "end": 6.94,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 7.62,
+    "end": 7.84
+  },
+  {
+    "text": "you",
+    "start": 7.9,
+    "end": 8.02
+  },
+  {
+    "text": "onk",
+    "start": 8.02,
+    "end": 8.4
+  },
+  {
+    "text": "for",
+    "start": 8.4,
+    "end": 8.54
+  },
+  {
+    "text": "real.",
+    "start": 8.54,
+    "end": 8.72,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 8.8,
+    "end": 9.0
+  },
+  {
+    "text": "onk,",
+    "start": 9.0,
+    "end": 9.36
+  },
+  {
+    "text": "bro.",
+    "start": 9.36,
+    "end": 9.54,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 10.8,
+    "end": 11.16
+  },
+  {
+    "text": "that",
+    "start": 11.16,
+    "end": 11.3
+  },
+  {
+    "text": "ass",
+    "start": 11.3,
+    "end": 11.52
+  },
+  {
+    "text": "onk.",
+    "start": 11.52,
+    "end": 11.9,
+    "eos": true
+  },
+  {
+    "text": "I've",
+    "start": 11.9,
+    "end": 12.04
+  },
+  {
+    "text": "been",
+    "start": 12.04,
+    "end": 12.1
+  },
+  {
+    "text": "doing",
+    "start": 12.1,
+    "end": 12.22
+  },
+  {
+    "text": "this",
+    "start": 12.22,
+    "end": 12.38
+  },
+  {
+    "text": "for",
+    "start": 12.38,
+    "end": 12.48
+  },
+  {
+    "text": "them",
+    "start": 12.48,
+    "end": 12.62
+  },
+  {
+    "text": "for",
+    "start": 12.62,
+    "end": 12.72
+  },
+  {
+    "text": "10",
+    "start": 12.72,
+    "end": 13.0
+  },
+  {
+    "text": "years,",
+    "start": 13.0,
+    "end": 13.24
+  },
+  {
+    "text": "bro.",
+    "start": 13.38,
+    "end": 13.52,
+    "eos": true
+  },
+  {
+    "text": "I've",
+    "start": 13.58,
+    "end": 13.66
+  },
+  {
+    "text": "been",
+    "start": 13.66,
+    "end": 13.76
+  },
+  {
+    "text": "doing",
+    "start": 13.76,
+    "end": 13.92
+  },
+  {
+    "text": "YouTube",
+    "start": 13.92,
+    "end": 14.1
+  },
+  {
+    "text": "for",
+    "start": 14.1,
+    "end": 14.32
+  },
+  {
+    "text": "10",
+    "start": 14.32,
+    "end": 14.5
+  },
+  {
+    "text": "years",
+    "start": 14.5,
+    "end": 14.68
+  },
+  {
+    "text": "now,",
+    "start": 14.68,
+    "end": 14.9
+  },
+  {
+    "text": "bro.",
+    "start": 14.92,
+    "end": 15.14,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 15.98,
+    "end": 16.34
+  },
+  {
+    "text": "onk,",
+    "start": 16.34,
+    "end": 16.7
+  },
+  {
+    "text": "bro.",
+    "start": 16.74,
+    "end": 16.86,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 18.6,
+    "end": 18.96
+  },
+  {
+    "text": "onk.",
+    "start": 18.96,
+    "end": 19.32,
+    "eos": true
+  },
+  {
+    "text": "22",
+    "start": 19.74,
+    "end": 20.1
+  },
+  {
+    "text": "years",
+    "start": 20.1,
+    "end": 20.46
+  },
+  {
+    "text": "old,",
+    "start": 20.46,
+    "end": 20.72
+  },
+  {
+    "text": "bro.",
+    "start": 20.76,
+    "end": 20.9,
+    "eos": true
+  }
+]

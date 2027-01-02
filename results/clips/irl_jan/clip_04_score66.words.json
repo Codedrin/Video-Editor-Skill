@@ -1,0 +1,307 @@
+[
+  {
+    "text": "No,",
+    "start": 0.25,
+    "end": 0.45
+  },
+  {
+    "text": "bro.",
+    "start": 0.57,
+    "end": 0.73,
+    "eos": true
+  },
+  {
+    "text": "Hey,",
+    "start": 2.19,
+    "end": 2.55
+  },
+  {
+    "text": "Chad,",
+    "start": 3.75,
+    "end": 3.93
+  },
+  {
+    "text": "he",
+    "start": 4.09,
+    "end": 4.17
+  },
+  {
+    "text": "never",
+    "start": 4.17,
+    "end": 4.47
+  },
+  {
+    "text": "had",
+    "start": 4.47,
+    "end": 4.67
+  },
+  {
+    "text": "a",
+    "start": 4.67,
+    "end": 4.79
+  },
+  {
+    "text": "girlfriend.",
+    "start": 4.79,
+    "end": 5.09,
+    "eos": true
+  },
+  {
+    "text": "Never,",
+    "start": 6.31,
+    "end": 6.67
+  },
+  {
+    "text": "never",
+    "start": 6.67,
+    "end": 7.03
+  },
+  {
+    "text": "had",
+    "start": 7.03,
+    "end": 7.27
+  },
+  {
+    "text": "one.",
+    "start": 7.27,
+    "end": 7.43,
+    "eos": true
+  },
+  {
+    "text": "That's",
+    "start": 7.63,
+    "end": 7.93
+  },
+  {
+    "text": "all",
+    "start": 7.93,
+    "end": 8.05
+  },
+  {
+    "text": "good.",
+    "start": 8.05,
+    "end": 8.21,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 8.31,
+    "end": 8.39
+  },
+  {
+    "text": "never",
+    "start": 8.39,
+    "end": 8.55
+  },
+  {
+    "text": "had",
+    "start": 8.55,
+    "end": 8.73
+  },
+  {
+    "text": "one",
+    "start": 8.73,
+    "end": 8.93
+  },
+  {
+    "text": "either.",
+    "start": 8.93,
+    "end": 9.15,
+    "eos": true
+  },
+  {
+    "text": "We",
+    "start": 9.15,
+    "end": 9.99
+  },
+  {
+    "text": "don't",
+    "start": 9.99,
+    "end": 11.57
+  },
+  {
+    "text": "need",
+    "start": 11.57,
+    "end": 11.73
+  },
+  {
+    "text": "one.",
+    "start": 11.73,
+    "end": 12.03,
+    "eos": true
+  },
+  {
+    "text": "You",
+    "start": 13.21,
+    "end": 13.53
+  },
+  {
+    "text": "know",
+    "start": 13.53,
+    "end": 13.57
+  },
+  {
+    "text": "what?",
+    "start": 13.57,
+    "end": 13.77,
+    "eos": true
+  },
+  {
+    "text": "You",
+    "start": 14.51,
+    "end": 14.71
+  },
+  {
+    "text": "know",
+    "start": 14.71,
+    "end": 15.03
+  },
+  {
+    "text": "what?",
+    "start": 15.03,
+    "end": 15.23,
+    "eos": true
+  },
+  {
+    "text": "We",
+    "start": 15.65,
+    "end": 15.81
+  },
+  {
+    "text": "have",
+    "start": 15.81,
+    "end": 15.95
+  },
+  {
+    "text": "our",
+    "start": 15.95,
+    "end": 16.09
+  },
+  {
+    "text": "animation",
+    "start": 16.09,
+    "end": 16.61
+  },
+  {
+    "text": "by",
+    "start": 16.61,
+    "end": 16.95
+  },
+  {
+    "text": "us.",
+    "start": 16.95,
+    "end": 17.19,
+    "eos": true
+  },
+  {
+    "text": "Hey,",
+    "start": 18.57,
+    "end": 18.83
+  },
+  {
+    "text": "you",
+    "start": 18.97,
+    "end": 18.97
+  },
+  {
+    "text": "doing",
+    "start": 18.97,
+    "end": 19.09
+  },
+  {
+    "text": "all",
+    "start": 19.09,
+    "end": 19.25
+  },
+  {
+    "text": "else?",
+    "start": 19.25,
+    "end": 19.53,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 19.71,
+    "end": 19.87
+  },
+  {
+    "text": "got",
+    "start": 19.87,
+    "end": 20.17
+  },
+  {
+    "text": "family.",
+    "start": 20.17,
+    "end": 20.43,
+    "eos": true
+  },
+  {
+    "text": "Oh,",
+    "start": 20.97,
+    "end": 21.23
+  },
+  {
+    "text": "man.",
+    "start": 21.35,
+    "end": 21.55,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 21.79,
+    "end": 22.01
+  },
+  {
+    "text": "you.",
+    "start": 22.01,
+    "end": 22.23,
+    "eos": true
+  },
+  {
+    "text": "Thank",
+    "start": 22.59,
+    "end": 22.97
+  },
+  {
+    "text": "you,",
+    "start": 22.97,
+    "end": 23.19
+  },
+  {
+    "text": "bro.",
+    "start": 23.25,
+    "end": 23.35,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 23.55,
+    "end": 23.69
+  },
+  {
+    "text": "New",
+    "start": 23.69,
+    "end": 23.85
+  },
+  {
+    "text": "Year,",
+    "start": 23.85,
+    "end": 23.97
+  },
+  {
+    "text": "man.",
+    "start": 24.05,
+    "end": 24.17,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 24.23,
+    "end": 24.41
+  },
+  {
+    "text": "New",
+    "start": 24.41,
+    "end": 24.61
+  }
+]

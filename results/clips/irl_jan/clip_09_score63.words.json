@@ -1,0 +1,78 @@
+[
+  {
+    "text": "This",
+    "start": 0.25,
+    "end": 0.77
+  },
+  {
+    "text": "is",
+    "start": 0.77,
+    "end": 0.99
+  },
+  {
+    "text": "crazy.",
+    "start": 0.99,
+    "end": 1.55,
+    "eos": true
+  },
+  {
+    "text": "Merry",
+    "start": 5.55,
+    "end": 5.85
+  },
+  {
+    "text": "Christmas.",
+    "start": 5.85,
+    "end": 6.41,
+    "eos": true
+  },
+  {
+    "text": "Wow.",
+    "start": 13.95,
+    "end": 14.43,
+    "eos": true
+  },
+  {
+    "text": "That",
+    "start": 17.93,
+    "end": 18.37
+  },
+  {
+    "text": "was",
+    "start": 18.37,
+    "end": 18.55
+  },
+  {
+    "text": "amazing.",
+    "start": 18.55,
+    "end": 18.81,
+    "eos": true
+  },
+  {
+    "text": "Really",
+    "start": 21.75,
+    "end": 22.05
+  },
+  {
+    "text": "wicked.",
+    "start": 22.05,
+    "end": 22.39,
+    "eos": true
+  },
+  {
+    "text": "That",
+    "start": 25.9,
+    "end": 26.12
+  },
+  {
+    "text": "was",
+    "start": 26.12,
+    "end": 26.24
+  },
+  {
+    "text": "crazy.",
+    "start": 26.24,
+    "end": 26.56,
+    "eos": true
+  }
+]

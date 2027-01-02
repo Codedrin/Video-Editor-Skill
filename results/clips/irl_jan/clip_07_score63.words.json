@@ -1,0 +1,212 @@
+[
+  {
+    "text": "Wait,",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "what",
+    "start": 0.87,
+    "end": 0.99
+  },
+  {
+    "text": "should",
+    "start": 0.99,
+    "end": 1.13
+  },
+  {
+    "text": "we",
+    "start": 1.13,
+    "end": 1.21
+  },
+  {
+    "text": "do",
+    "start": 1.21,
+    "end": 1.31
+  },
+  {
+    "text": "for",
+    "start": 1.31,
+    "end": 1.45
+  },
+  {
+    "text": "new",
+    "start": 1.45,
+    "end": 1.59
+  },
+  {
+    "text": "years?",
+    "start": 1.59,
+    "end": 1.83
+  },
+  {
+    "text": "What",
+    "start": 2.83,
+    "end": 3.23
+  },
+  {
+    "text": "should",
+    "start": 3.23,
+    "end": 3.37
+  },
+  {
+    "text": "I",
+    "start": 3.37,
+    "end": 3.47
+  },
+  {
+    "text": "do?",
+    "start": 3.47,
+    "end": 3.65,
+    "eos": true
+  },
+  {
+    "text": "What?",
+    "start": 6.27,
+    "end": 6.63
+  },
+  {
+    "text": "What",
+    "start": 6.85,
+    "end": 7.05
+  },
+  {
+    "text": "should",
+    "start": 7.05,
+    "end": 7.17
+  },
+  {
+    "text": "I",
+    "start": 7.17,
+    "end": 7.29
+  },
+  {
+    "text": "do",
+    "start": 7.29,
+    "end": 7.41
+  },
+  {
+    "text": "for",
+    "start": 7.41,
+    "end": 7.55
+  },
+  {
+    "text": "new",
+    "start": 7.55,
+    "end": 7.67
+  },
+  {
+    "text": "years?",
+    "start": 7.67,
+    "end": 7.89,
+    "eos": true
+  },
+  {
+    "text": "New",
+    "start": 9.81,
+    "end": 10.17
+  },
+  {
+    "text": "years!",
+    "start": 10.17,
+    "end": 10.53
+  },
+  {
+    "text": "Yeah!",
+    "start": 10.85,
+    "end": 11.03,
+    "eos": true
+  },
+  {
+    "text": "What?",
+    "start": 12.45,
+    "end": 12.81,
+    "eos": true
+  },
+  {
+    "text": "Like,",
+    "start": 14.53,
+    "end": 14.89
+  },
+  {
+    "text": "what",
+    "start": 14.89,
+    "end": 15.25
+  },
+  {
+    "text": "should",
+    "start": 15.25,
+    "end": 15.37
+  },
+  {
+    "text": "I",
+    "start": 15.37,
+    "end": 15.49
+  },
+  {
+    "text": "do",
+    "start": 15.49,
+    "end": 15.63
+  },
+  {
+    "text": "for",
+    "start": 15.63,
+    "end": 15.79
+  },
+  {
+    "text": "a",
+    "start": 15.79,
+    "end": 15.91
+  },
+  {
+    "text": "certain",
+    "start": 15.91,
+    "end": 16.01
+  },
+  {
+    "text": "new",
+    "start": 16.01,
+    "end": 16.23
+  },
+  {
+    "text": "year?",
+    "start": 16.23,
+    "end": 16.23,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 16.41,
+    "end": 16.77
+  },
+  {
+    "text": "that's",
+    "start": 19.39,
+    "end": 19.63
+  },
+  {
+    "text": "the",
+    "start": 19.63,
+    "end": 20.25
+  },
+  {
+    "text": "shout",
+    "start": 20.25,
+    "end": 20.39
+  },
+  {
+    "text": "right",
+    "start": 20.39,
+    "end": 20.59
+  },
+  {
+    "text": "there.",
+    "start": 20.59,
+    "end": 20.75
+  },
+  {
+    "text": "Whatever",
+    "start": 20.95,
+    "end": 21.15
+  }
+]

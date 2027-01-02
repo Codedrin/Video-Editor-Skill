@@ -1,0 +1,168 @@
+[
+  {
+    "text": "My",
+    "start": 0.25,
+    "end": 0.89
+  },
+  {
+    "text": "first,",
+    "start": 0.89,
+    "end": 1.15
+  },
+  {
+    "text": "what",
+    "start": 1.25,
+    "end": 1.45
+  },
+  {
+    "text": "else?",
+    "start": 1.45,
+    "end": 1.73,
+    "eos": true
+  },
+  {
+    "text": "Habibi.",
+    "start": 6.1,
+    "end": 6.4,
+    "eos": true
+  },
+  {
+    "text": "Habibi.",
+    "start": 8.22,
+    "end": 8.78,
+    "eos": true
+  },
+  {
+    "text": "What",
+    "start": 12.06,
+    "end": 12.56
+  },
+  {
+    "text": "a",
+    "start": 12.56,
+    "end": 12.68
+  },
+  {
+    "text": "performance.",
+    "start": 12.68,
+    "end": 13.12,
+    "eos": true
+  },
+  {
+    "text": "Honestly.",
+    "start": 15.58,
+    "end": 15.98,
+    "eos": true
+  },
+  {
+    "text": "Unbelievable.",
+    "start": 21.93,
+    "end": 22.49,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 24.96,
+    "end": 25.18
+  },
+  {
+    "text": "New",
+    "start": 25.18,
+    "end": 25.38
+  },
+  {
+    "text": "Year's,",
+    "start": 25.38,
+    "end": 25.72
+  },
+  {
+    "text": "man.",
+    "start": 25.72,
+    "end": 25.86,
+    "eos": true
+  },
+  {
+    "text": "Happy",
+    "start": 27.26,
+    "end": 27.82
+  },
+  {
+    "text": "New",
+    "start": 27.82,
+    "end": 28.0
+  },
+  {
+    "text": "Year's,",
+    "start": 28.0,
+    "end": 28.28
+  },
+  {
+    "text": "bro.",
+    "start": 28.28,
+    "end": 28.4,
+    "eos": true
+  },
+  {
+    "text": "I'm",
+    "start": 29.32,
+    "end": 29.68
+  },
+  {
+    "text": "about",
+    "start": 29.68,
+    "end": 29.8
+  },
+  {
+    "text": "to",
+    "start": 29.8,
+    "end": 29.88
+  },
+  {
+    "text": "cry.",
+    "start": 29.88,
+    "end": 30.14,
+    "eos": true
+  },
+  {
+    "text": "Another",
+    "start": 30.42,
+    "end": 30.68
+  },
+  {
+    "text": "great",
+    "start": 30.68,
+    "end": 30.9
+  },
+  {
+    "text": "year.",
+    "start": 30.9,
+    "end": 31.16,
+    "eos": true
+  },
+  {
+    "text": "Another",
+    "start": 31.44,
+    "end": 31.8
+  },
+  {
+    "text": "great",
+    "start": 31.8,
+    "end": 32.06
+  },
+  {
+    "text": "year,",
+    "start": 32.06,
+    "end": 32.24
+  },
+  {
+    "text": "right?",
+    "start": 32.36,
+    "end": 32.44,
+    "eos": true
+  },
+  {
+    "text": "Yeah,",
+    "start": 32.84,
+    "end": 32.98
+  }
+]

@@ -1,0 +1,43 @@
+"""Speed_2027_Message: plano (KAI narrator, pill captions, dilaw na quotes). Music: "Headlights (ultra slowed)" (11)."""
+import sys
+sys.path.insert(0, "/home/user/video-editor-skill/python")
+from editor.docplan import Doc, YEL, RED  # noqa: E402
+
+d = Doc("Speed_2027_Message", "/tmp/claude-0/s/821681030344/scratchpad/jan/goal_nar", None)
+d.hook(["SPEED'S MESSAGE", "FOR 2027"], emoji="🙏", colors={"2027": YEL})
+d.nar_all({"h": {"iShowSpeed": YEL, "message": YEL, "wish": YEL}, "n2": {"stopped": YEL, "joking": YEL},
+           "n3": {"wish": YEL}, "n4": {"wishes.": YEL}})
+d.quote(2, "Set a goal / out right now, man.", [444.4, 444.5, 444.6, 444.8, 445.0, 445.5, 445.8], 446.6)
+d.quote(2, "What do you want / to do this year?", [447.3, 447.4, 447.5, 447.6, 447.7, 447.8, 447.9, 448.1], 448.9)
+d.quote(2, "What do you want / to achieve?", [449.0, 449.1, 449.2, 449.3, 449.5, 449.6])
+d.quote(3, "This is a fresh / slate for you.", [451.4, 451.9, 452.4, 452.5, 452.8, 453.2, 453.4], 453.9)
+d.quote(3, "This is a new you.", [454.0, 454.5, 455.1, 455.2, 455.4], 456.4)
+d.quote(3, "This is a new / beginning for you.", [456.5, 456.7, 457.0, 457.2, 457.8, 458.1, 458.5])
+d.quote(4, "This is the 2027 / version of you.", [461.1, 461.5, 461.6, 461.7, 462.3, 462.9, 463.1], 463.8)
+d.quote(4, "What do you want / to become?", [463.9, 464.2, 464.3, 464.4, 464.5, 464.6], 465.6)
+d.quote(4, "What goals do you / want to achieve?", [465.7, 466.1, 466.4, 466.6, 466.7, 466.9, 467.1], 468.4)
+d.quote(4, "What do you / want to change?", [468.5, 469.0, 469.1, 469.1, 469.4, 469.5])
+d.quote(5, "Write it down.", [479.3, 479.8, 479.9], 482.0)
+d.quote(5, "Write it down / and focus on it.", [482.1, 482.6, 482.7, 483.1, 483.5, 484.3, 484.7], size=1.1)
+d.quote(6, "You made it to 2027.", [496.8, 496.9, 497.1, 497.2, 497.4], 498.8)
+d.quote(6, "You made it / past GTA 6.", [498.9, 499.4, 499.6, 499.7, 499.9, 500.3], size=1.1)
+d.quote(8, "Please, God, / give me a girlfriend.", [516.4, 516.7, 516.9, 517.0, 517.1, 517.3], size=1.15)
+d.quote(10, "I want to be / a good YouTuber.", [547.2, 547.6, 548.0, 548.0, 548.1, 549.1, 549.3], 549.8)
+d.quote(10, "Hopefully become / a good YouTuber.", [549.9, 550.0, 550.3, 550.5, 550.5])
+d.quote(11, "Be better at math.", [558.4, 558.6, 558.9, 559.1], 561.1)
+d.quote(11, "I want to be rich.", [561.2, 561.2, 561.4, 561.5, 561.6])
+d.quote(12, "I hope y'all / achieve y'all dream.", [565.2, 565.4, 567.1, 567.4, 567.8, 568.9], size=1.1)
+# KAI reaksyon
+d.gesture(1.0, "wave", 1.4)
+d.gesture(d.start(1) + 0.3, "think", 1.6)
+d.gesture(d.T(2, 447.3), "point", 1.4)
+d.gesture(d.T(4, 463.9), "think", 1.6)
+d.gesture(d.T(5, 482.1), "point", 1.4)
+d.gesture(d.T(6, 498.9), "laugh", 1.6)
+d.gesture(d.start(7) + 0.2, "think", 1.4)
+d.gesture(d.T(8, 516.4), "facepalm", 1.6)
+d.gesture(d.start(9) + 0.2, "point", 1.4)
+d.gesture(d.T(11, 558.4), "laugh", 1.4)
+d.gesture(d.T(12, 565.2), "wave", 1.6)
+sfx = [(d.T(8, 516.4), "pop_01", 0.3)]
+d.finish("*WRITE IT DOWN*", "🙏", "background-music/11_emotional_headlights-ultra-slowed.mp3", sfx=sfx)

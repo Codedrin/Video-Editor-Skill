@@ -1,0 +1,245 @@
+[
+  {
+    "text": "Oh,",
+    "start": 0.25,
+    "end": 0.65
+  },
+  {
+    "text": "it's",
+    "start": 0.71,
+    "end": 0.81
+  },
+  {
+    "text": "Jesky.",
+    "start": 0.81,
+    "end": 1.23
+  },
+  {
+    "text": "Wait,",
+    "start": 1.51,
+    "end": 1.73
+  },
+  {
+    "text": "is",
+    "start": 1.83,
+    "end": 1.95
+  },
+  {
+    "text": "that",
+    "start": 1.95,
+    "end": 2.07
+  },
+  {
+    "text": "a,",
+    "start": 2.07,
+    "end": 2.23
+  },
+  {
+    "text": "wait,",
+    "start": 2.23,
+    "end": 2.41
+  },
+  {
+    "text": "what",
+    "start": 2.55,
+    "end": 2.69
+  },
+  {
+    "text": "the",
+    "start": 2.69,
+    "end": 2.85
+  },
+  {
+    "text": "hell?",
+    "start": 2.85,
+    "end": 3.07
+  },
+  {
+    "text": "Is",
+    "start": 3.95,
+    "end": 4.09
+  },
+  {
+    "text": "she",
+    "start": 4.09,
+    "end": 4.25
+  },
+  {
+    "text": "like",
+    "start": 4.25,
+    "end": 4.51
+  },
+  {
+    "text": "hanging,",
+    "start": 4.51,
+    "end": 4.97
+  },
+  {
+    "text": "is",
+    "start": 5.33,
+    "end": 5.49,
+    "eos": true
+  },
+  {
+    "text": "that",
+    "start": 5.49,
+    "end": 5.61
+  },
+  {
+    "text": "a",
+    "start": 5.61,
+    "end": 5.71
+  },
+  {
+    "text": "girl",
+    "start": 5.71,
+    "end": 5.89
+  },
+  {
+    "text": "hanging",
+    "start": 5.89,
+    "end": 6.27
+  },
+  {
+    "text": "on",
+    "start": 6.27,
+    "end": 6.59
+  },
+  {
+    "text": "a,",
+    "start": 6.59,
+    "end": 6.79
+  },
+  {
+    "text": "okay.",
+    "start": 7.63,
+    "end": 8.09
+  },
+  {
+    "text": "Okay.",
+    "start": 10.87,
+    "end": 11.15
+  },
+  {
+    "text": "Yo.",
+    "start": 11.99,
+    "end": 12.21
+  },
+  {
+    "text": "Yeah,",
+    "start": 13.51,
+    "end": 13.95
+  },
+  {
+    "text": "but",
+    "start": 14.01,
+    "end": 14.29
+  },
+  {
+    "text": "anyways,",
+    "start": 14.29,
+    "end": 14.67
+  },
+  {
+    "text": "it's",
+    "start": 15.03,
+    "end": 15.45
+  },
+  {
+    "text": "about",
+    "start": 15.45,
+    "end": 15.59
+  },
+  {
+    "text": "to",
+    "start": 15.59,
+    "end": 15.71
+  },
+  {
+    "text": "be",
+    "start": 15.71,
+    "end": 15.83,
+    "eos": true
+  },
+  {
+    "text": "New",
+    "start": 15.83,
+    "end": 16.01
+  },
+  {
+    "text": "Year's",
+    "start": 16.01,
+    "end": 16.31
+  },
+  {
+    "text": "in",
+    "start": 16.31,
+    "end": 16.47
+  },
+  {
+    "text": "literally,",
+    "start": 16.47,
+    "end": 16.77
+  },
+  {
+    "text": "what,",
+    "start": 16.99,
+    "end": 17.15
+  },
+  {
+    "text": "nine",
+    "start": 17.31,
+    "end": 17.49
+  },
+  {
+    "text": "minutes?",
+    "start": 17.49,
+    "end": 17.89
+  },
+  {
+    "text": "Eight,",
+    "start": 18.11,
+    "end": 18.21
+  },
+  {
+    "text": "nine",
+    "start": 18.37,
+    "end": 18.63
+  },
+  {
+    "text": "minutes?",
+    "start": 18.63,
+    "end": 18.97
+  },
+  {
+    "text": "And",
+    "start": 19.51,
+    "end": 19.95
+  },
+  {
+    "text": "honestly,",
+    "start": 19.95,
+    "end": 20.33,
+    "eos": true
+  },
+  {
+    "text": "bro,",
+    "start": 20.45,
+    "end": 20.69
+  },
+  {
+    "text": "I",
+    "start": 21.23,
+    "end": 22.23
+  },
+  {
+    "text": "don't",
+    "start": 22.23,
+    "end": 22.41
+  },
+  {
+    "text": "care.",
+    "start": 22.41,
+    "end": 22.61
+  }
+]

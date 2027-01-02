@@ -1,0 +1,443 @@
+[
+  {
+    "text": "Stupid",
+    "start": 0.25,
+    "end": 0.61
+  },
+  {
+    "text": "crazy.",
+    "start": 0.61,
+    "end": 1.01
+  },
+  {
+    "text": "I",
+    "start": 1.61,
+    "end": 1.75
+  },
+  {
+    "text": "don't",
+    "start": 1.75,
+    "end": 1.83
+  },
+  {
+    "text": "know",
+    "start": 1.83,
+    "end": 1.93
+  },
+  {
+    "text": "how",
+    "start": 1.93,
+    "end": 2.11
+  },
+  {
+    "text": "I'm",
+    "start": 2.11,
+    "end": 2.19
+  },
+  {
+    "text": "gonna",
+    "start": 2.19,
+    "end": 2.27
+  },
+  {
+    "text": "get",
+    "start": 2.27,
+    "end": 2.39
+  },
+  {
+    "text": "100",
+    "start": 2.39,
+    "end": 2.61,
+    "eos": true
+  },
+  {
+    "text": "million",
+    "start": 2.61,
+    "end": 2.81
+  },
+  {
+    "text": "subs.",
+    "start": 2.81,
+    "end": 3.03
+  },
+  {
+    "text": "I",
+    "start": 3.15,
+    "end": 3.19
+  },
+  {
+    "text": "don't",
+    "start": 3.19,
+    "end": 3.23
+  },
+  {
+    "text": "even",
+    "start": 3.23,
+    "end": 3.31
+  },
+  {
+    "text": "know",
+    "start": 3.31,
+    "end": 3.41
+  },
+  {
+    "text": "why",
+    "start": 3.41,
+    "end": 3.57
+  },
+  {
+    "text": "I",
+    "start": 3.57,
+    "end": 3.67
+  },
+  {
+    "text": "said",
+    "start": 3.67,
+    "end": 3.81
+  },
+  {
+    "text": "that,",
+    "start": 3.81,
+    "end": 4.05
+  },
+  {
+    "text": "but",
+    "start": 4.25,
+    "end": 4.61
+  },
+  {
+    "text": "I'm",
+    "start": 4.61,
+    "end": 4.79
+  },
+  {
+    "text": "gonna",
+    "start": 4.79,
+    "end": 4.85
+  },
+  {
+    "text": "go",
+    "start": 4.85,
+    "end": 4.95
+  },
+  {
+    "text": "crazy.",
+    "start": 4.95,
+    "end": 5.33
+  },
+  {
+    "text": "We,",
+    "start": 6.45,
+    "end": 6.61
+  },
+  {
+    "text": "we",
+    "start": 6.81,
+    "end": 7.15,
+    "eos": true
+  },
+  {
+    "text": "know",
+    "start": 7.15,
+    "end": 7.33
+  },
+  {
+    "text": "we're",
+    "start": 7.33,
+    "end": 7.53
+  },
+  {
+    "text": "going",
+    "start": 7.53,
+    "end": 7.69
+  },
+  {
+    "text": "crazy",
+    "start": 7.69,
+    "end": 8.01
+  },
+  {
+    "text": "2027.",
+    "start": 8.01,
+    "end": 8.81
+  },
+  {
+    "text": "Um,",
+    "start": 9.73,
+    "end": 10.09
+  },
+  {
+    "text": "I'm",
+    "start": 10.67,
+    "end": 10.83
+  },
+  {
+    "text": "turning",
+    "start": 10.83,
+    "end": 11.53
+  },
+  {
+    "text": "22.",
+    "start": 11.53,
+    "end": 11.99
+  },
+  {
+    "text": "I",
+    "start": 12.95,
+    "end": 13.31
+  },
+  {
+    "text": "don't",
+    "start": 13.31,
+    "end": 13.43
+  },
+  {
+    "text": "even",
+    "start": 13.43,
+    "end": 13.57
+  },
+  {
+    "text": "know",
+    "start": 13.57,
+    "end": 13.75
+  },
+  {
+    "text": "what",
+    "start": 13.75,
+    "end": 13.85
+  },
+  {
+    "text": "to",
+    "start": 13.85,
+    "end": 13.97,
+    "eos": true
+  },
+  {
+    "text": "say,",
+    "start": 13.97,
+    "end": 14.15
+  },
+  {
+    "text": "chat.",
+    "start": 14.23,
+    "end": 14.41
+  },
+  {
+    "text": "Happy",
+    "start": 14.75,
+    "end": 14.93
+  },
+  {
+    "text": "New",
+    "start": 14.93,
+    "end": 15.23
+  },
+  {
+    "text": "Year's.",
+    "start": 15.23,
+    "end": 15.81
+  },
+  {
+    "text": "Yo,",
+    "start": 16.19,
+    "end": 16.39
+  },
+  {
+    "text": "can",
+    "start": 16.41,
+    "end": 16.57
+  },
+  {
+    "text": "you",
+    "start": 16.57,
+    "end": 16.67
+  },
+  {
+    "text": "say",
+    "start": 16.67,
+    "end": 16.87
+  },
+  {
+    "text": "something",
+    "start": 16.87,
+    "end": 17.11
+  },
+  {
+    "text": "to",
+    "start": 17.11,
+    "end": 17.25
+  },
+  {
+    "text": "them?",
+    "start": 17.25,
+    "end": 17.39
+  },
+  {
+    "text": "I",
+    "start": 17.47,
+    "end": 17.55
+  },
+  {
+    "text": "don't",
+    "start": 17.55,
+    "end": 17.63
+  },
+  {
+    "text": "even",
+    "start": 17.63,
+    "end": 17.75,
+    "eos": true
+  },
+  {
+    "text": "know",
+    "start": 17.75,
+    "end": 17.91
+  },
+  {
+    "text": "what",
+    "start": 17.91,
+    "end": 17.97
+  },
+  {
+    "text": "to",
+    "start": 17.97,
+    "end": 18.07
+  },
+  {
+    "text": "say.",
+    "start": 18.07,
+    "end": 18.33,
+    "eos": true
+  },
+  {
+    "text": "Bro,",
+    "start": 20.05,
+    "end": 20.41
+  },
+  {
+    "text": "this",
+    "start": 20.49,
+    "end": 20.59
+  },
+  {
+    "text": "year,",
+    "start": 20.59,
+    "end": 20.93
+  },
+  {
+    "text": "I'm",
+    "start": 21.71,
+    "end": 22.11
+  },
+  {
+    "text": "about",
+    "start": 22.11,
+    "end": 22.23
+  },
+  {
+    "text": "to",
+    "start": 22.23,
+    "end": 22.39
+  },
+  {
+    "text": "go",
+    "start": 22.39,
+    "end": 22.55
+  },
+  {
+    "text": "local,",
+    "start": 22.55,
+    "end": 23.01
+  },
+  {
+    "text": "man.",
+    "start": 23.29,
+    "end": 23.51
+  },
+  {
+    "text": "I'm",
+    "start": 24.59,
+    "end": 24.91
+  },
+  {
+    "text": "about",
+    "start": 24.91,
+    "end": 25.07
+  },
+  {
+    "text": "to",
+    "start": 25.07,
+    "end": 25.23
+  },
+  {
+    "text": "like,",
+    "start": 25.23,
+    "end": 25.53
+  },
+  {
+    "text": "I",
+    "start": 25.97,
+    "end": 26.09
+  },
+  {
+    "text": "don't",
+    "start": 26.09,
+    "end": 26.33
+  },
+  {
+    "text": "know,",
+    "start": 26.33,
+    "end": 26.49,
+    "eos": true
+  },
+  {
+    "text": "I",
+    "start": 27.39,
+    "end": 27.79
+  },
+  {
+    "text": "don't",
+    "start": 27.79,
+    "end": 27.91
+  },
+  {
+    "text": "know,",
+    "start": 27.91,
+    "end": 28.11
+  },
+  {
+    "text": "bro.",
+    "start": 28.17,
+    "end": 28.33
+  },
+  {
+    "text": "I",
+    "start": 28.47,
+    "end": 28.59
+  },
+  {
+    "text": "just,",
+    "start": 28.59,
+    "end": 28.85
+  },
+  {
+    "text": "I",
+    "start": 28.95,
+    "end": 29.23
+  },
+  {
+    "text": "don't",
+    "start": 29.23,
+    "end": 29.29
+  },
+  {
+    "text": "know,",
+    "start": 29.29,
+    "end": 29.45
+  },
+  {
+    "text": "bro.",
+    "start": 29.49,
+    "end": 29.69
+  }
+]
